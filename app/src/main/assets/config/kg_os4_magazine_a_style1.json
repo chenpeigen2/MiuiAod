@@ -1,0 +1,40 @@
+{
+  "version": 4,
+  "homeInfo": {
+    "followStatus": 2,
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/03_classic/classic03.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    }
+  },
+  "lockscreenInfo": {
+    "clockInfo": {
+      "templateId": "magazine_a",
+      "clockEffect": 1,
+      "primaryColor": -1,
+      "isAutoPrimaryColor": true,
+      "style": 1
+    },
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/03_classic/classic03.jpg",
+      "mask": "sysui_editor_wallpaper_group/03_classic/classic034_mask.jpg",
+      "magicType": 20000,
+      "supportSubject": true,
+      "resourceType": "image"
+    },
+    "signatureInfo": {
+      "templateId": "magazine_a",
+      "content": "Wild\nForest",
+      "isAutoPrimaryColor": true,
+      "templateFontType": 1,
+      "clockEffect": 1,
+      "alignment": 105,
+      "textSize": -1,
+      "lineSpaceValue": 0,
+      "letterSpaceValue": 0
+    },
+    "templateName": "kg_os4_magazine_a_style1",
+    "version": 4
+  }
+}

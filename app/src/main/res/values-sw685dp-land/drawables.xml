@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="kg_wallpaper_invalid_placeholder">@drawable/kg_wallpaper_invalid_placeholder_sw711dp_land</item>
+</resources>

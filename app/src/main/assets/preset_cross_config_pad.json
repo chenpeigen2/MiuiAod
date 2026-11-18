@@ -1,0 +1,141 @@
+[
+  {
+    "title": "kg_template_title_classic",
+    "desc": "kg_template_description_classic",
+    "templates": [
+      {
+        "templateName": "kg_all_in_one_max_style1",
+        "wallpaperPath": "sysui_editor_wallpaper_group/os3_classic/classic01.jpg",
+        "preload": true,
+        "loadingColor": -3889517
+      },
+      {
+        "templateName": "kg_all_in_one_max_style2",
+        "wallpaperPath": "sysui_editor_wallpaper_group/os3_classic/classic02.jpg",
+        "loadingColor": -3889517
+      },
+      {
+        "templateName": "kg_all_in_one_max_style3",
+        "wallpaperPath": "sysui_editor_wallpaper_group/os3_classic/classic03.jpg",
+        "loadingColor": -13662
+      },
+      {
+        "templateName": "kg_all_in_one_max_style4",
+        "wallpaperPath": "sysui_editor_wallpaper_group/os3_classic/classic04.jpg",
+        "loadingColor": -13662
+      },
+      {
+        "templateName": "kg_all_in_one_max_style5",
+        "wallpaperPath": "sysui_editor_wallpaper_group/os3_classic/classic05.jpg",
+        "loadingColor": -3889517
+      }
+    ]
+  },
+  {
+    "title": "kg_template_title_magazine_natural",
+    "desc": "kg_template_description_magazine_natural",
+    "templates": [
+      {
+        "templateName": "kg_all_in_one_oversize_a_style2",
+        "wallpaperPath": "sysui_editor_wallpaper_group/03_classic/classic03.jpg",
+        "loadingColor": -9931674,
+        "templateId": "all_in_one"
+      },
+      {
+        "templateName": "kg_all_in_one_oversize_b_style2",
+        "wallpaperPath": "sysui_editor_wallpaper_group/01_magazine/magazine06.jpg",
+        "loadingColor": -9931674,
+        "templateId": "all_in_one"
+      },
+      {
+        "templateName": "kg_all_in_one_oversize_d_style1",
+        "wallpaperPath": "sysui_editor_wallpaper_group/01_magazine/magazine01.jpg",
+        "loadingColor": -9931674,
+        "templateId": "all_in_one"
+      },
+      {
+        "templateName": "kg_all_in_one_oversize_c_style1",
+        "wallpaperPath": "sysui_editor_wallpaper_group/03_classic/classic01.jpg",
+        "loadingColor": -9931674,
+        "templateId": "all_in_one"
+      },
+      {
+        "templateName": "kg_all_in_one_magazine_style3",
+        "wallpaperPath": "sysui_editor_wallpaper_group/03_classic/classic05.jpg",
+        "loadingColor": -9931674,
+        "templateId": "all_in_one"
+      },
+      {
+        "templateName": "kg_all_in_one_plus2_style2",
+        "wallpaperPath": "sysui_editor_wallpaper_group/03_classic/classic04.jpg",
+        "loadingColor": -9931674,
+        "templateId": "all_in_one"
+      },
+      {
+        "templateName": "kg_all_in_one_plus1_style1",
+        "wallpaperPath": "sysui_editor_wallpaper_group/03_classic/classic02.jpg",
+        "loadingColor": -9931674,
+        "templateId": "all_in_one"
+      },
+
+      {
+        "templateName": "kg_os4_pad_c_style1",
+        "wallpaperPath": "sysui_editor_wallpaper_group/01_magazine/magazine08.jpg",
+        "loadingColor": -9931674,
+        "templateId": "pad_exclusive_c"
+      },
+      {
+        "templateName": "kg_os4_pad_b_style1",
+        "wallpaperPath": "sysui_editor_wallpaper_group/01_magazine/magazine09.jpg",
+        "loadingColor": -9931674,
+        "templateId": "pad_exclusive_b"
+      },
+      {
+        "templateName": "kg_os4_pad_a_style1",
+        "wallpaperPath": "sysui_editor_wallpaper_group/01_magazine/magazine10.jpg",
+        "loadingColor": -9931674,
+        "templateId": "pad_exclusive_a"
+      }
+    ]
+  },
+  {
+    "title": "kg_template_title_eastern_art",
+    "desc": "kg_template_description_eastern_art",
+    "templates": [
+      {
+        "templateName": "kg_os4_rhombus_style1",
+        "templateId": "rhombus",
+        "wallpaperPath": "sysui_editor_wallpaper_group/02_east/east01.jpg",
+        "loadingColor": -5201269
+      },
+      {
+        "templateName": "kg_os4_eastern_c1_style1",
+        "templateId": "eastern_c",
+        "wallpaperPath": "sysui_editor_wallpaper_group/02_east/east02.jpg",
+        "loadingColor": -9931674,
+        "hideFlag": 1
+      },
+      {
+        "templateName": "kg_os4_eastern_b_style1",
+        "templateId": "eastern_b",
+        "wallpaperPath": "sysui_editor_wallpaper_group/02_east/east03.jpg",
+        "depth": true,
+        "loadingColor": -9931674,
+        "hideFlag": 4
+      },
+      {
+        "templateName": "kg_os4_eastern_c2_style1",
+        "templateId": "eastern_c",
+        "wallpaperPath": "sysui_editor_wallpaper_group/02_east/east04.jpg",
+        "loadingColor": -9931674,
+        "hideFlag": 1
+      },
+      {
+        "templateName": "kg_os4_eastern_a_style2",
+        "templateId": "eastern_a",
+        "wallpaperPath": "sysui_editor_wallpaper_group/02_east/east05.jpg",
+        "loadingColor": -9931674
+      }
+    ]
+  }
+]

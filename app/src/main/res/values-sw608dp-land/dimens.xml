@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="classic_area_location_height">68.19998dip</dimen>
+    <dimen name="classic_time_area_text_size_chs">64.0dip</dimen>
+    <dimen name="classic_time_area_text_size_other">73.0dip</dimen>
+    <dimen name="kg_bottom_sheet_width_q18">628.0dip</dimen>
+    <dimen name="kg_classic_text_editor_max_height">246.0dip</dimen>
+    <dimen name="kg_clock_template_height">162.0dip</dimen>
+    <dimen name="kg_clock_template_image_height">150.0dip</dimen>
+    <dimen name="kg_clock_template_image_radius">14.0dip</dimen>
+    <dimen name="kg_clock_template_image_width">212.0dip</dimen>
+    <dimen name="kg_clock_template_row_height">218.0dip</dimen>
+    <dimen name="kg_clock_template_width">224.0dip</dimen>
+    <item type="dimen" name="kg_combine_edit_template_scale">0.57979</item>
+    <item type="dimen" name="kg_combine_edit_template_translate_y">0.0</item>
+    <dimen name="kg_divide_line_margin_start">5.0dip</dimen>
+    <dimen name="kg_editor_button_bar_margin_top_q18">54.0dip</dimen>
+    <dimen name="kg_editor_dialog_content_height_q18">314.0dip</dimen>
+    <item type="dimen" name="kg_fold_large_screen_template_gap_rate">0.02815</item>
+    <dimen name="kg_function_button_container_height">98.25dip</dimen>
+    <dimen name="kg_function_button_container_width">75.79999dip</dimen>
+    <dimen name="kg_function_button_margin_start">1.0dip</dimen>
+    <dimen name="kg_function_depth_preset_margin_right">201.0dip</dimen>
+    <dimen name="kg_main_internal_pager_margin_top">154.0dip</dimen>
+    <dimen name="kg_main_item_container_height">366.0dip</dimen>
+    <dimen name="kg_main_item_container_padding">7.0dip</dimen>
+    <dimen name="kg_main_item_container_width">511.0dip</dimen>
+    <dimen name="kg_main_item_container_width_minus">-511.0dip</dimen>
+    <dimen name="kg_main_item_content_drawable_height">352.0dip</dimen>
+    <dimen name="kg_main_item_content_drawable_width">497.0dip</dimen>
+    <dimen name="kg_main_item_floor_pager_margin_horizontal">8.5dip</dimen>
+    <dimen name="kg_main_item_floor_pager_margin_top">23.0dip</dimen>
+    <dimen name="kg_main_item_floor_title_bar_height">60.5dip</dimen>
+    <dimen name="kg_main_item_preview_radius">35.0dip</dimen>
+    <dimen name="kg_main_pager_margin_top">70.5dip</dimen>
+    <dimen name="kg_main_vertical_pager_offscreen_offset">20.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_aod_margin_start">68.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_notification_height">99.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_notification_margin_start">68.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_notification_margin_top">91.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_notification_width">285.04688dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_bo_text_size">40.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_date_margin_top">295.75dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_date_notsupport_margin_top">268.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_date_soundmark_margin_top">295.75dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_height">263.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_margin_start">68.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_margin_top">91.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_notification_date_week_margin_top">188.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_notsupport_text_size">56.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_text_size">122.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_time_margin_bottom">18.5dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_week_bo_margin_top">96.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_week_margin_top">195.25dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_week_notsupport_margin_top">97.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_week_soundmark_margin_top">195.25dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_width">285.04688dip</dimen>
+</resources>

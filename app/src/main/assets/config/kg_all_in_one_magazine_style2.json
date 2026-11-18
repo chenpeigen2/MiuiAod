@@ -1,0 +1,43 @@
+{
+  "version": 4,
+  "homeInfo": {
+    "followStatus": 2,
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/01_magazine/magazine09.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    }
+  },
+  "lockscreenInfo": {
+    "clockInfo": {
+      "templateId": "all_in_one",
+      "clockEffect": 5,
+      "blendColor": -3866625,
+      "secondaryBlendColor": -3866625,
+      "primaryFontColorPanelId": 13,
+      "secondaryFontColorPanelId": 13,
+      "primaryColor": -3866625,
+      "secondaryColor": -3866625,
+      "style": 6,
+      "hollowStyle": 1,
+      "fontStyle": 21,
+      "clockWeight": 700,
+      "classicLine1": 103,
+      "glassTransparency": 0.15
+    },
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/01_magazine/magazine09.jpg",
+      "mask": "sysui_editor_wallpaper_group/01_magazine/magazine09_mask.jpg",
+      "magicType": 20000,
+      "resourceType": "image",
+      "supportSubject": true,
+      "largeScreenHierarchyEnable": {
+        "largeScreenPortHierarchyEnableInDualClock": false,
+        "largeScreenLandHierarchyEnableInDualClock": false,
+        "smallScreenHierarchyEnableInDualClock": false
+      }
+    },
+    "templateName": "kg_all_in_one_magazine_style1",
+    "version": 4
+  }
+}

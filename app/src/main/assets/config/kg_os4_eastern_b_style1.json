@@ -1,0 +1,34 @@
+{
+  "version": 4,
+  "homeInfo": {
+    "followStatus": 2,
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/02_east/east03.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    }
+  },
+  "lockscreenInfo": {
+    "clockInfo": {
+      "templateId": "eastern_b",
+      "clockEffect": 1,
+      "isAutoPrimaryColor": true,
+      "isAutoSecondaryColor": true,
+      "enableDiffusion": false,
+      "primaryColor": -1,
+      "style": 2
+    },
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/02_east/east03.jpg",
+      "magicType": 0,
+      "resourceType": "image",
+      "largeScreenHierarchyEnable": {
+        "smallScreenWithNotificationHierarchyEnable": false,
+        "largeScreenPortWithNotificationHierarchyEnable": false,
+        "largeScreenLandWithNotificationHierarchyEnable": false
+      }
+    },
+    "templateName": "kg_os4_eastern_b_style1",
+    "version": 4
+  }
+}

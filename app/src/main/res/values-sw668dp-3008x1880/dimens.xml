@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="miui_eastern_art_cursive_single_margin_top">100.0dip</dimen>
+    <dimen name="miui_eastern_art_cursive_single_notification_time_margin_top">15.0dip</dimen>
+    <dimen name="miui_eastern_art_cursive_time_big_text_size">212.0dip</dimen>
+    <dimen name="miui_eastern_art_cursive_time_small_text_size">122.0dip</dimen>
+    <dimen name="miui_eastern_art_single_margin_top">101.0dip</dimen>
+    <dimen name="miui_rhombus_small_clock_margin_top">100.0dip</dimen>
+</resources>

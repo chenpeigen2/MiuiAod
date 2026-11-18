@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <miuix.nestedheader.widget.NestedHeaderLayout android:id="@id/nested_header_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" app:headerView="@id/dual_tip" app:maskBackground="@android:color/transparent" app:rangeOffset="100.0dip" app:scrollableView="@id/spring_back_layout"
+      xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+        <com.miui.aod.widget.DualClockMessageView android:textColor="@color/miuix_appcompat_message_view_text_color_light" android:id="@id/dual_tip" android:background="@drawable/miuix_appcompat_message_view_bg_guide" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/dual_clock_tip" android:paddingStart="@dimen/list_margin_start" android:paddingEnd="@dimen/list_margin_start" android:layout_marginStart="@dimen/list_margin_start" android:layout_marginEnd="@dimen/list_margin_start" />
+        <miuix.springback.view.SpringBackLayout android:id="@id/spring_back_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="0.0dip" android:layout_marginBottom="42.0dip" app:scrollableView="@id/categories_container">
+            <com.miui.aod.components.view.CategoriesItemRecyclerView android:id="@id/categories_container" android:paddingBottom="28.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:contentDescription="@null" android:importantForAccessibility="no" />
+        </miuix.springback.view.SpringBackLayout>
+    </miuix.nestedheader.widget.NestedHeaderLayout>
+    <TextView android:textSize="@dimen/miuix_preference_normal_text_size" android:textColor="@color/miuix_color_blue_dark_primary_default" android:gravity="center" android:layout_gravity="bottom|center" android:id="@id/aod_find_more" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/aod_online_find_more_height" android:layout_marginBottom="@dimen/aod_online_find_more_bottom_margin" android:text="@string/aod_find_more" android:includeFontPadding="false" android:layout_marginHorizontal="@dimen/aod_online_find_more_horizontal_margin" />
+</FrameLayout>

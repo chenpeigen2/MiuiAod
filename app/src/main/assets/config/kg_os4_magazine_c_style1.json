@@ -1,0 +1,41 @@
+{
+  "version": 4,
+  "homeInfo": {
+    "followStatus": 2,
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/01_magazine/magazine03.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    }
+  },
+  "lockscreenInfo": {
+    "clockInfo": {
+      "templateId": "magazine_c",
+      "clockEffect": 1,
+      "blendColor": -1610,
+      "secondaryBlendColor": -12977,
+      "primaryFontColorPanelId": 13,
+      "secondaryFontColorPanelId": 13,
+      "primaryColor": -3974,
+      "secondaryColor": -12977,
+      "style": 5
+    },
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/01_magazine/magazine03.jpg",
+      "mask": "sysui_editor_wallpaper_group/01_magazine/magazine03_mask.jpg",
+      "magicType": 20000,
+      "resourceType": "image",
+      "supportSubject": true,
+      "largeScreenHierarchyEnable": {
+        "largeScreenPortHierarchyEnableInDualClock": false,
+        "largeScreenPortWithNotificationHierarchyEnable": false,
+        "largeScreenLandHierarchyEnableInDualClock": false,
+        "largeScreenLandWithNotificationHierarchyEnable": false,
+        "smallScreenHierarchyEnableInDualClock": false,
+        "smallScreenWithNotificationHierarchyEnable": false
+      }
+    },
+    "templateName": "kg_os4_magazine_c_style1",
+    "version": 4
+  }
+}

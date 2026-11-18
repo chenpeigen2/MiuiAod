@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="168.0dip" android:width="150.0dip" android:viewportWidth="150.0" android:viewportHeight="168.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/kg_apply_dialog_item_placeholder_sw696dp__0" android:pathData="M0,0h150v168h-150z" />
+    <group>
+        <clip-path android:pathData="M62,71h26v26h-26z" />
+        <path android:fillColor="?indicatorColorNormal" android:pathData="M88,84C88,91.18 82.18,97 75,97C67.82,97 62,91.18 62,84C62,76.82 67.82,71 75,71C82.18,71 88,76.82 88,84ZM85.5,84C85.5,89.8 80.8,94.5 75,94.5C69.2,94.5 64.5,89.8 64.5,84C64.5,78.2 69.2,73.5 75,73.5C80.8,73.5 85.5,78.2 85.5,84ZM69.5,86.5C70.88,86.5 72,85.38 72,84C72,82.62 70.88,81.5 69.5,81.5C68.12,81.5 67,82.62 67,84C67,85.38 68.12,86.5 69.5,86.5Z" android:fillType="evenOdd" />
+    </group>
+</vector>

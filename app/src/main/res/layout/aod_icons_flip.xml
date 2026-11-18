@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.miui.aod.widget.notification.NotificationContainer android:orientation="vertical" android:id="@id/aod_icons_container" android:paddingTop="@dimen/icon_container_margin_start" android:paddingBottom="@dimen/icon_container_margin_start" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/fn_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:layout_gravity="left" android:orientation="horizontal" android:id="@id/icons" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/first" android:visibility="invisible" android:layout_width="@dimen/icon_size_flip" android:layout_height="@dimen/icon_size_flip" android:src="@drawable/ic_moreicon" android:scaleType="fitCenter" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/second" android:visibility="invisible" android:layout_width="@dimen/icon_size_flip" android:layout_height="@dimen/icon_size_flip" android:layout_marginLeft="@dimen/icon_margin_start" android:scaleType="fitCenter" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/third" android:visibility="invisible" android:layout_width="@dimen/icon_size_flip" android:layout_height="@dimen/icon_size_flip" android:layout_marginLeft="@dimen/icon_margin_start" android:scaleType="fitCenter" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/forth" android:visibility="invisible" android:layout_width="@dimen/icon_size_flip" android:layout_height="@dimen/icon_size_flip" android:layout_marginLeft="@dimen/icon_margin_start" android:scaleType="fitCenter" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/more_notification_icon" android:visibility="invisible" android:layout_width="@dimen/icon_size_flip" android:layout_height="@dimen/icon_size_flip" android:layout_marginLeft="@dimen/icon_margin_start" android:src="@drawable/ic_moreicon" android:scaleType="fitCenter" />
+    </LinearLayout>
+</com.miui.aod.widget.notification.NotificationContainer>

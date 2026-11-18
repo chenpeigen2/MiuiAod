@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="miui_eastern_art_b_horizontal_below_notification_data_margin_top">84.73999dip</dimen>
+    <dimen name="miui_eastern_art_b_horizontal_below_notification_time_margin_top">140.5dip</dimen>
+    <dimen name="miui_eastern_art_b_horizontal_below_time_notifycation_margin_top">123.5dip</dimen>
+    <dimen name="miui_eastern_art_cursive_single_margin_top">100.0dip</dimen>
+    <dimen name="miui_eastern_art_cursive_single_notification_time_margin_top">15.0dip</dimen>
+    <dimen name="miui_eastern_art_cursive_time_big_text_size">212.0dip</dimen>
+    <dimen name="miui_eastern_art_cursive_time_small_text_size">122.0dip</dimen>
+    <dimen name="miui_eastern_art_single_margin_top">101.0dip</dimen>
+    <dimen name="miui_magazine_a_clock_margin_bottom">215.0dip</dimen>
+    <dimen name="miui_magazine_a_clock_notification_margin_top">80.0dip</dimen>
+    <dimen name="miui_magazine_a_clock_notification_middle_style_margin_top">80.0dip</dimen>
+    <dimen name="miui_magazine_b_clock_margin_end">70.0dip</dimen>
+    <dimen name="miui_magazine_b_clock_margin_start">70.0dip</dimen>
+    <dimen name="miui_magazine_b_clock_notification_margin_end">54.0dip</dimen>
+    <dimen name="miui_magazine_b_clock_notification_margin_start">54.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_notification_margin_top">103.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style1_margin_top">103.0dip</dimen>
+    <dimen name="miui_magazine_c_clock_style2_margin_top">103.5dip</dimen>
+    <dimen name="miui_rhombus_small_clock_margin_top">100.0dip</dimen>
+    <dimen name="miui_smart_frame_clock_margin_start">31.0dip</dimen>
+    <dimen name="miui_smart_frame_clock_margin_top">174.0dip</dimen>
+    <dimen name="miui_smart_frame_clock_width">556.0dip</dimen>
+    <dimen name="notification_bottom_magazine_a">240.0dip</dimen>
+    <dimen name="notification_bottom_magazine_c">235.0dip</dimen>
+    <dimen name="notification_bottom_rhombus">230.0dip</dimen>
+    <dimen name="notification_bottom_smart_frame">359.0dip</dimen>
+    <dimen name="miui_pad_exclusive_b_parent_height">906.3047dip</dimen>
+    <dimen name="miui_pad_exclusive_b_parent_width">645.1953dip</dimen>
+</resources>

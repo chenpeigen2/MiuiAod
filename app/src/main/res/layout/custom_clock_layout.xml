@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.miui.aod.settings.CustomClockView android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/custom_clock" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/custom_clock_msg_text_size" android:gravity="center_horizontal" android:id="@id/big_msg_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/aod_notification_msg_margin_bottom" android:maxLines="1" android:includeFontPadding="false" />
+    <TextView android:textSize="@dimen/custom_clock_time_text_size" android:gravity="center_horizontal" android:id="@id/time_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" />
+    <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_aod_notification" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/aod_notification_image_margin_bottom" android:scaleType="fitXY" />
+</com.miui.aod.settings.CustomClockView>

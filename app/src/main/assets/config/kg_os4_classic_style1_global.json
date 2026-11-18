@@ -1,0 +1,34 @@
+{
+  "version": 4,
+  "homeInfo": {
+    "followStatus": 2,
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/03_classic/classic05.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    }
+  },
+  "lockscreenInfo": {
+    "clockInfo": {
+      "templateId": "classic",
+      "clockEffect": 1,
+      "isAutoPrimaryColor": true,
+      "isAutoSecondaryColor": true,
+      "primaryColor": -1,
+      "secondaryColor": -1,
+      "enableDiffusion": false,
+      "style": 21,
+      "classicLine1": 404,
+      "classicLine2": 300,
+      "classicLine3": 202,
+      "classicLine4": 400
+    },
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/03_classic/classic05.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    },
+    "templateName": "kg_os4_classic_style1",
+    "version": 4
+  }
+}

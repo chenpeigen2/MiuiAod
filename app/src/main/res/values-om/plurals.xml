@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a_hour_ago">
+        <item quantity="other">Sa’aatii 1 dura</item>
+        <item quantity="one">Sa’aatii 1 dura</item>
+    </plurals>
+    <plurals name="abbrev_a_hour_ago">
+        <item quantity="other">Sa’aatii %d dura</item>
+        <item quantity="one">Sa’aatii %d dura</item>
+    </plurals>
+    <plurals name="abbrev_half_hour_ago">
+        <item quantity="other">Half an hour ago</item>
+        <item quantity="one">Half an hour ago</item>
+    </plurals>
+    <plurals name="abbrev_in_a_hour">
+        <item quantity="other">Sa’aatii %d keessatti</item>
+        <item quantity="one">Sa’aatii %d keessatti</item>
+    </plurals>
+    <plurals name="abbrev_in_half_hour">
+        <item quantity="other">In half an hour</item>
+        <item quantity="one">In half an hour</item>
+    </plurals>
+    <plurals name="abbrev_in_less_than_one_minute">
+        <item quantity="other">Immediately</item>
+        <item quantity="one">Immediately</item>
+    </plurals>
+    <plurals name="abbrev_in_num_minutes">
+        <item quantity="other">Daqiiqaawwan %d keessatti</item>
+        <item quantity="one">Daqiiqaa %d keessatti</item>
+    </plurals>
+    <plurals name="abbrev_less_than_one_minute_ago">
+        <item quantity="other">Just now</item>
+        <item quantity="one">Just now</item>
+    </plurals>
+    <plurals name="abbrev_num_minutes_ago">
+        <item quantity="other">Daqiiqaawwan %d dura</item>
+        <item quantity="one">Daqiiqaa %d dura</item>
+    </plurals>
+    <plurals name="aod_dual_togother_city">
+        <item quantity="other">" %1$sSa’aatiiwwan %2$s"</item>
+        <item quantity="one">" %1$sSa’aatii %2$s"</item>
+    </plurals>
+    <plurals name="atmospheric_pressure_desc">
+        <item quantity="other">Dhiibbaa atimoosferii: %s heektoopaskaaliiwwan</item>
+        <item quantity="one">Dhiibbaa atimoosferii: %s heektoopaaskaalii</item>
+    </plurals>
+    <plurals name="character_pitch_minus">
+        <item quantity="other">Gargar fageenya qubee hir’ate. Gargar fageenya qubee %s.</item>
+        <item quantity="one">Gargar fageenya qubee hir’ate. Gargar fageenya qubee %s.</item>
+    </plurals>
+    <plurals name="character_pitch_plus">
+        <item quantity="other">Gargar fageenya qubee dabale. Gargar fageenya qubee %s.</item>
+        <item quantity="one">Gargar fageenya qubee dabale. Gargar fageenya qubee %s.</item>
+    </plurals>
+    <plurals name="choose_long_gif_limit_toast_tip">
+        <item quantity="other">"Turtii taphachuu animeshiinii sekondiiwwan %d caalu hin danda’u.
+Animeshiinii dheeraan yeroo kanatti ni dhaabatu."</item>
+        <item quantity="one">"Turtiin taphachuu animeshiinii sekondii %d caalu hin danda’u.
+Animeshiiniin dheeraan yeroo kanatti ni dhaabatu."</item>
+    </plurals>
+    <plurals name="count_selected">
+        <item quantity="other">Wantoota %d filataman</item>
+        <item quantity="one">Wanta %d filatame</item>
+    </plurals>
+    <plurals name="half_hour_ago">
+        <item quantity="other">Walakkaa sa’aatii dura</item>
+        <item quantity="one">Walakkaa sa’aatii dura</item>
+    </plurals>
+    <plurals name="health_chart_calories_burned_schedule_format_desc">
+        <item quantity="other">Kaalooriiwwan %1$s gubateera</item>
+        <item quantity="one">Kaaloorii %1$s gubateera</item>
+    </plurals>
+    <plurals name="health_chart_calories_goal_schedule_format_desc">
+        <item quantity="other">Galma kaaloorii: %1$s Kaalooriiwwan</item>
+        <item quantity="one">Galma kaaloorii: %1$s Kaaloorii</item>
+    </plurals>
+    <plurals name="health_chart_calories_schedule_format">
+        <item quantity="other">%1$s/%2$s kcal</item>
+        <item quantity="one">%1$s/%2$s kcal</item>
+    </plurals>
+    <plurals name="health_chart_sport_time_current_schedule_format_desc">
+        <item quantity="other">Sa’aatii sochii: daqiiqaawwan %1$s</item>
+        <item quantity="one">Sa’aatii sochii: daqiiqaa %1$s</item>
+    </plurals>
+    <plurals name="health_chart_sport_time_goal_schedule_format_desc">
+        <item quantity="other">Galma sochii: daqiiqaawwan %1$s</item>
+        <item quantity="one">Galma sochii: daqiiqaa %1$s</item>
+    </plurals>
+    <plurals name="health_chart_sport_time_schedule_format">
+        <item quantity="other">daqiiqaawwan %1$s/%2$s</item>
+        <item quantity="one">daqiiqaa %1$s/%2$s</item>
+    </plurals>
+    <plurals name="health_chart_stand_count_schedule_format_desc">
+        <item quantity="other">Sa’aatiiwwan %1$s keessatti dhaabbate</item>
+        <item quantity="one">Sa’aatii %1$s keessatti dhaabbate</item>
+    </plurals>
+    <plurals name="health_chart_stand_goal_schedule_format_desc">
+        <item quantity="other">Galma dhaabbii: sa’aatiiwwan %1$s</item>
+        <item quantity="one">Galma dhaabbii: sa’aatii %1$s</item>
+    </plurals>
+    <plurals name="health_chart_stand_schedule_format">
+        <item quantity="other">sa’aatiiwwan %1$s/%2$s</item>
+        <item quantity="one">sa’aatii %1$s/%2$s</item>
+    </plurals>
+    <plurals name="health_chart_step_count_current_schedule_format_desc">
+        <item quantity="other">Lakkoofsa tarkaanfii ammaa: %1$s tarkaanfiiwwan</item>
+        <item quantity="one">Lakkoofsa tarkaanfii ammaa: %1$s tarkaanfii</item>
+    </plurals>
+    <plurals name="health_chart_step_count_goal_schedule_format_desc">
+        <item quantity="other">Galma tarkaanfii: %1$s tarkaanfiiwwan</item>
+        <item quantity="one">Galma tarkaanfii: %1$s tarkaanfii</item>
+    </plurals>
+    <plurals name="health_chart_step_count_schedule_format">
+        <item quantity="other">%1$s/%2$s tarkaanfiiwwan</item>
+        <item quantity="one">%1$s/%2$s tarkaanfii</item>
+    </plurals>
+    <plurals name="in_a_hour">
+        <item quantity="other">Sa’aatii 1 keessatti</item>
+        <item quantity="one">Sa’aatii 1 keessatti</item>
+    </plurals>
+    <plurals name="in_half_hour">
+        <item quantity="other">Walakkaa sa’aatii keessatti</item>
+        <item quantity="one">Walakkaa sa’aatii keessatti</item>
+    </plurals>
+    <plurals name="in_less_than_one_minute">
+        <item quantity="other">Battaluma</item>
+        <item quantity="one">Battaluma</item>
+    </plurals>
+    <plurals name="in_num_minutes">
+        <item quantity="other">daqiiqaawwan %d keessatti</item>
+        <item quantity="one">daqiiqaa 1 keessatti</item>
+    </plurals>
+    <plurals name="kg_history_count_selected">
+        <item quantity="other">Wantoota %d filataman</item>
+        <item quantity="one">Wanta %d filatame</item>
+    </plurals>
+    <plurals name="kg_history_delete_tip_title">
+        <item quantity="other">Meeshaalee %d amma balleessuu barbaaddaa?</item>
+        <item quantity="one">Meeshaa %d amma balleessuu barbaaddaa?</item>
+    </plurals>
+    <plurals name="less_than_one_minute_ago">
+        <item quantity="other">Amma</item>
+        <item quantity="one">Amma</item>
+    </plurals>
+    <plurals name="line_spacing_puls">
+        <item quantity="other">Gargar fageenya sararaa dabale. Gargar fageenya sararaa %s.</item>
+        <item quantity="one">Gargar fageenya sararaa dabale. Gargar fageenya sararaa %s.</item>
+    </plurals>
+    <plurals name="lines_pacing_minus">
+        <item quantity="other">Gargar fageenya sararaa hir’ate. Gargar fageenya sararaa %s.</item>
+        <item quantity="one">Gargar fageenya sararaa hir’ate. Gargar fageenya sararaa %s.</item>
+    </plurals>
+    <plurals name="miuix_appcompat_items_selected">
+        <item quantity="other">Wantoonni %d filamaniiru</item>
+        <item quantity="one">Wanti %d filameera</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">Daqiiqaawwan %d dura</item>
+        <item quantity="one">Daqiiqaa 1 dura</item>
+    </plurals>
+    <plurals name="weather_temperature_desc">
+        <item quantity="other">Tempireechara: %1$s digriiwwan, %2$s</item>
+        <item quantity="one">Tempireechara: %1$s digirii, %2$s</item>
+    </plurals>
+</resources>

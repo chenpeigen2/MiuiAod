@@ -1,0 +1,40 @@
+{
+  "version": 4,
+  "homeInfo": {
+    "followStatus": 2,
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/03_classic/classic03.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    }
+  },
+  "lockscreenInfo": {
+    "clockInfo": {
+      "templateId": "all_in_one",
+      "clockEffect": 1,
+      "blendColor": -3802637,
+      "secondaryBlendColor": -2622985,
+      "primaryFontColorPanelId": 13,
+      "secondaryFontColorPanelId": 13,
+      "primaryColor": -3802637,
+      "secondaryColor": -2622985,
+      "style": 4,
+      "hollowStyle": 1,
+      "fontStyle": 21,
+      "clockWeight": 700,
+      "classicLine1": 103
+    },
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/03_classic/classic03.jpg",
+      "magicType": 0,
+      "resourceType": "image",
+      "largeScreenHierarchyEnable": {
+        "largeScreenPortHierarchyEnableInDualClock": false,
+        "largeScreenLandHierarchyEnableInDualClock": false,
+        "smallScreenHierarchyEnableInDualClock": false
+      }
+    },
+    "templateName": "kg_all_in_one_oversize_a_style2",
+    "version": 4
+  }
+}

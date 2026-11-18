@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set android:ordering="together"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator android:interpolator="@drawable/aod_clock_time_style_2_4__4" android:duration="58980" android:startOffset="0" android:repeatCount="infinite" android:valueFrom="0.55" android:valueTo="1.55" android:valueType="floatType" android:propertyName="trimPathOffset" />
+</set>

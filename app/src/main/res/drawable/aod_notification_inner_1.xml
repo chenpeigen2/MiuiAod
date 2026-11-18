@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="0.0dip" android:bottom="@dimen/aod_notification_inner_bar_offset_2">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/aod_notification_inner_bar_color" />
+            <corners android:radius="@dimen/aod_notification_inner_bar_radius" />
+            <size android:height="@dimen/aod_notification_inner_bar_height" android:width="@dimen/aod_notification_width" />
+        </shape>
+    </item>
+    <item android:top="@dimen/aod_notification_inner_bar_offset_1" android:bottom="@dimen/aod_notification_inner_bar_offset_1">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/aod_notification_inner_bar_color" />
+            <corners android:radius="@dimen/aod_notification_inner_bar_radius" />
+            <size android:height="@dimen/aod_notification_inner_bar_height" android:width="@dimen/aod_notification_width" />
+        </shape>
+    </item>
+    <item android:top="@dimen/aod_notification_inner_bar_offset_2" android:bottom="0.0dip">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/aod_notification_inner_bar_color" />
+            <corners android:radius="@dimen/aod_notification_inner_bar_radius" />
+            <size android:height="@dimen/aod_notification_inner_bar_height" android:width="@dimen/aod_notification_width" />
+        </shape>
+    </item>
+</layer-list>

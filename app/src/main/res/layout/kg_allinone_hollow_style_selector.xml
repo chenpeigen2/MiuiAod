@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/hollow_style_container" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/hollow_style_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/kg_allinone_hollow_style_title_margin_top" android:text="@string/kg_allinone_hollow_style_title" style="@style/kgEditorFilterGroupTitleFont" />
+    <com.miui.keyguard.editor.edit.view.StyleSelectorHorizontalView android:id="@id/hollow_style_selector" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginVertical="@dimen/kg_font_title_margin_vertical" app:labelVisible="false" app:layoutManagerType="linearLayoutManager" />
+</LinearLayout>

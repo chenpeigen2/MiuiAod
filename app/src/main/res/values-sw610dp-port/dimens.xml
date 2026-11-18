@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="kg_clock_template_height">172.0dip</dimen>
+    <dimen name="kg_clock_template_image_height">161.0dip</dimen>
+    <dimen name="kg_clock_template_image_width">100.0dip</dimen>
+    <dimen name="kg_clock_template_row_height">230.0dip</dimen>
+    <dimen name="kg_clock_template_width">112.0dip</dimen>
+    <dimen name="kg_function_depth_preset_margin_bottom">70.0dip</dimen>
+    <dimen name="kg_function_depth_preset_margin_right">160.0dip</dimen>
+    <dimen name="kg_main_internal_pager_margin_top">170.1dip</dimen>
+    <dimen name="kg_main_item_container_height">614.59375dip</dimen>
+    <dimen name="kg_main_item_container_width">389.41406dip</dimen>
+    <dimen name="kg_main_item_container_width_minus">-389.41406dip</dimen>
+    <dimen name="kg_main_item_content_drawable_height">614.59375dip</dimen>
+    <dimen name="kg_main_item_content_drawable_width">389.41406dip</dimen>
+    <dimen name="kg_main_item_floor_pager_margin_horizontal">15.849976dip</dimen>
+    <dimen name="kg_main_item_floor_pager_margin_top">23.699982dip</dimen>
+    <dimen name="kg_main_item_floor_title_bar_height">63.19998dip</dimen>
+    <dimen name="kg_main_item_preview_radius">19.299988dip</dimen>
+    <dimen name="kg_main_pager_margin_top">83.349976dip</dimen>
+    <dimen name="kg_main_vertical_pager_offscreen_offset">98.099976dip</dimen>
+</resources>

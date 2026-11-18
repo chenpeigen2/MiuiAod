@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "homeInfo": {
+    "followStatus": 2,
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/01_magazine/magazine09.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    }
+  },
+  "lockscreenInfo": {
+    "clockInfo": {
+      "templateId": "pad_exclusive_b",
+      "primaryColor": -602596,
+      "primaryFontColorPanelId": 13,
+      "style": 1,
+      "enableDiffusion": false
+    },
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/01_magazine/magazine09.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    },
+    "templateName": "kg_os4_pad_b_style1",
+    "version": 4
+  }
+}

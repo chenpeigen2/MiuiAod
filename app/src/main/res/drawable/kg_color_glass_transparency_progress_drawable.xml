@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:startColor="#29666666" android:endColor="#ff666666" />
+    <corners android:radius="@dimen/kg_color_value_editor_seekbar_radius" />
+</shape>

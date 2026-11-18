@@ -1,0 +1,31 @@
+{
+  "version": 4,
+  "homeInfo": {
+    "followStatus": 2,
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/01_magazine/magazine10.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    }
+  },
+  "lockscreenInfo": {
+    "clockInfo": {
+      "templateId": "pad_exclusive_a",
+      "primaryColor": -848,
+      "secondaryColor": -6123,
+      "primaryFontColorPanelId": 13,
+      "secondaryFontColorPanelId": 13,
+      "enableDiffusion": false,
+      "signatureLine1": "Beijing",
+      "signatureLine2": "Qinghe, Haidian",
+      "signatureLine3": "ALWAYS BELIEVE THAT SOMETHINGS WONDERFUL IS\nABOUT TO HAPPEN"
+    },
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/01_magazine/magazine10.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    },
+    "templateName": "kg_os4_pad_a_style1",
+    "version": 4
+  }
+}

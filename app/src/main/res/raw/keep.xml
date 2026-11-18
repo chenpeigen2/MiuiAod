@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:shrinkMode="strict"
+    tools:keep="@layout/*,@drawable/*,@mipmap/*,@color/*,@dimen/*,@string/*,@style/*,@anim/*,@font/*"
+    />

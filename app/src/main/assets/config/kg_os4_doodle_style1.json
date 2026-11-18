@@ -1,0 +1,36 @@
+{
+  "version": 4,
+  "homeInfo": {
+    "followStatus": 2,
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/01_magazine/magazine08.jpg",
+      "magicType": 0,
+      "resourceType": "image"
+    }
+  },
+  "lockscreenInfo": {
+    "clockInfo": {
+      "templateId": "doodle",
+      "style": 2,
+      "primaryColor": -4917,
+      "primaryFontColorPanelId": 13,
+      "isDarkClockArea": true
+    },
+    "wallpaperInfo": {
+      "source": "sysui_editor_wallpaper_group/01_magazine/magazine08.jpg",
+      "mask": "sysui_editor_wallpaper_group/01_magazine/magazine08_mask.jpg",
+      "magicType": 20000,
+      "resourceType": "image",
+      "supportSubject": true
+    },
+    "doodle": {
+      "solidColor": -5400450,
+      "isAutoSolidColor": false,
+      "ribbonColor1": -7818,
+      "ribbonColor2": -3779313,
+      "primaryFontColorPanelId": 13
+    },
+    "templateName": "kg_os4_doodle_style1",
+    "version": 4
+  }
+}

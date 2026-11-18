@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="@dimen/notification_animation_drawable_item_width" android:layout_height="@dimen/notification_animation_drawable_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <miuix.smooth.SmoothFrameLayout2 android:id="@id/icon_container" android:background="@color/aod_notification_item_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/aod_notification_item_margin" android:scaleType="center" android:radius="@dimen/aod_notification_item_radius">
+        <ImageView android:layout_gravity="center" android:id="@id/rect_icon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+    </miuix.smooth.SmoothFrameLayout2>
+</LinearLayout>

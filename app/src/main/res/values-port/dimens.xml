@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="kg_pad_a_style_time_clock_frame_extra_margin_bottom">80.0dip</dimen>
+    <dimen name="kg_pad_a_style_time_clock_frame_extra_margin_top">80.0dip</dimen>
+</resources>

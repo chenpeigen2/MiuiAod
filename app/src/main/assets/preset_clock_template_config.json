@@ -1,0 +1,326 @@
+[
+  {
+    "titleId": "kg_template_title_classic",
+    "templates": [
+      {
+        "templateRes": "kg_clock_template_all_in_one_max",
+        "templateConfig": {
+          "templateName": "all_in_one",
+          "clockInfo": {
+            "templateId": "all_in_one",
+            "style": 1,
+            "classicLine1": 103,
+            "clockWeight": 420,
+            "fontStyle": 21
+          }
+        }
+      },
+
+      {
+        "templateRes": "kg_clock_template_all_in_one_oversize_b",
+        "hideFlag": 32,
+        "templateConfig": {
+          "templateName": "all_in_one",
+          "clockInfo": {
+            "templateId": "all_in_one",
+            "style": 5,
+            "classicLine1": 103,
+            "clockWeight": 450,
+            "fontStyle": 22
+          }
+        }
+      },
+
+      {
+        "templateRes": "kg_clock_template_all_in_one_magazine",
+        "hideFlag": 32,
+        "templateConfig": {
+          "templateName": "all_in_one",
+          "clockInfo": {
+            "templateId": "all_in_one",
+            "style": 6,
+            "classicLine1": 103,
+            "clockWeight": 700,
+            "fontStyle": 21
+          }
+        }
+      },
+
+      {
+        "templateRes": "kg_clock_template_all_in_one_oversize_a",
+        "hideFlag": 32,
+        "templateConfig": {
+          "templateName": "all_in_one",
+          "clockInfo": {
+            "templateId": "all_in_one",
+            "style": 4,
+            "classicLine1": 103,
+            "clockWeight": 700,
+            "fontStyle": 21
+          }
+        }
+      },
+
+      {
+        "templateRes": "kg_clock_template_all_in_one_oversize_d",
+        "hideFlag": 32,
+        "templateConfig": {
+          "templateName": "all_in_one",
+          "clockInfo": {
+            "templateId": "all_in_one",
+            "style": 8,
+            "classicLine1": 103,
+            "clockWeight": 630,
+            "fontStyle": 23
+          }
+        }
+      },
+
+      {
+        "templateRes": "kg_clock_template_all_in_one_oversize_c",
+        "templateConfig": {
+          "templateName": "all_in_one",
+          "clockInfo": {
+            "templateId": "all_in_one",
+            "style": 7,
+            "classicLine1": 103,
+            "clockWeight": 450,
+            "fontStyle": 22
+          }
+        }
+      },
+
+      {
+        "templateRes": "kg_clock_template_all_in_one_plus1",
+        "templateConfig": {
+          "templateName": "all_in_one",
+          "clockInfo": {
+            "templateId": "all_in_one",
+            "style": 2,
+            "classicLine1": 103,
+            "clockWeight": 378,
+            "fontStyle": 21
+          }
+        }
+      },
+
+      {
+        "templateRes": "kg_clock_template_all_in_one_plus2",
+        "templateConfig": {
+          "templateName": "all_in_one",
+          "clockInfo": {
+            "templateId": "all_in_one",
+            "style": 3,
+            "classicLine1": 103,
+            "clockWeight": 420,
+            "fontStyle": 21
+          }
+        }
+      }
+    ]
+  },
+
+
+  {
+    "titleId": "kg_template_title_oriental_aesthetics",
+    "hideFlag": 128,
+    "templates": [
+      {
+        "templateRes": "kg_clock_template_rhombus_style1",
+        "templateConfig": {
+          "templateName": "rhombus",
+          "clockInfo": {
+            "templateId": "rhombus",
+            "style": 4
+          }
+        }
+      },
+      {
+        "templateRes": "kg_clock_template_eastern_c_style1",
+        "templateConfig": {
+          "templateName": "eastern_c",
+          "clockInfo": {
+            "templateId": "eastern_c",
+            "style": 1
+          }
+        }
+      },
+      {
+        "templateRes": "kg_clock_template_eastern_a_style1",
+        "templateConfig": {
+          "templateName": "eastern_a",
+          "clockInfo": {
+            "templateId": "eastern_a",
+            "style": 1
+          }
+        }
+      },
+      {
+        "templateRes": "kg_clock_template_eastern_b_style1",
+        "templateConfig": {
+          "templateName": "eastern_b",
+          "clockInfo": {
+            "templateId": "eastern_b",
+            "style": 2
+          }
+        }
+      }
+    ]
+  },
+
+  {
+    "titleId": "kg_template_title_magazine",
+    "templates": [
+      {
+        "templateRes": "kg_clock_template_magazine_a_style1",
+        "hideFlag": 168,
+        "templateConfig": {
+          "templateName": "magazine_a",
+          "clockInfo": {
+            "templateId": "magazine_a",
+            "style": 3
+          },
+          "signatureInfo": {
+            "templateId": "magazine_a",
+            "content": "SMILE",
+            "alignment": 104,
+            "textSize": -1,
+            "templateFontType": 0,
+            "lineSpaceValue": 0,
+            "letterSpaceValue": 0
+          }
+        }
+      },
+      {
+        "templateRes": "kg_clock_template_magazine_b_style1",
+        "hideFlag": 168,
+        "templateConfig": {
+          "templateName": "magazine_b",
+          "clockInfo": {
+            "templateId": "magazine_b"
+          },
+          "signatureInfo": {
+            "templateId": "magazine_b",
+            "content": "Urban\nStories",
+            "alignment": 104,
+            "templateFontType": 1,
+            "textSize": -1,
+            "lineSpaceValue": 0,
+            "letterSpaceValue": 0
+          }
+        }
+      },
+      {
+        "templateRes": "kg_clock_template_magazine_c_style1",
+        "hideFlag": 40,
+        "templateConfig": {
+          "templateName": "magazine_c",
+          "clockInfo": {
+            "templateId": "magazine_c",
+            "style": 5
+          }
+        }
+      },
+
+      {
+        "templateRes": "kg_clock_template_pad_c_style1",
+        "hideFlag": 64,
+        "templateConfig": {
+          "templateName": "pad_exclusive_c",
+          "clockInfo": {
+            "templateId": "pad_exclusive_c",
+            "style": 1
+          }
+        }
+      },
+      {
+        "templateRes": "kg_clock_template_pad_a_style1",
+        "hideFlag": 64,
+        "templateConfig": {
+          "templateName": "pad_exclusive_a",
+          "clockInfo": {
+            "templateId": "pad_exclusive_a",
+            "signatureLine1": "Beijing",
+            "signatureLine2": "Qinghe, Haidian",
+            "signatureLine3": "ALWAYS BELIEVE THAT SOMETHINGS WONDERFUL IS\nABOUT TO HAPPEN"
+          }
+        }
+      },
+      {
+        "templateRes": "kg_clock_template_pad_b_style1",
+        "hideFlag": 64,
+        "templateConfig": {
+          "templateName": "pad_exclusive_b",
+          "clockInfo": {
+            "templateId": "pad_exclusive_b",
+            "style": 1
+          }
+        }
+      },
+      {
+        "templateRes": "kg_clock_template_classic_style1",
+        "templateConfig": {
+          "templateName": "classic",
+          "clockInfo": {
+            "templateId": "classic",
+            "style": 21,
+            "classicLine1": 0,
+            "classicLine2": 300,
+            "classicLine3": 202,
+            "classicLine4": 400
+          }
+        }
+      }
+    ]
+  },
+  {
+    "titleId": "kg_template_title_graffiti_lock",
+    "hideFlag": 168,
+    "templates": [
+      {
+        "templateRes": "kg_clock_template_doodle_style2",
+        "templateConfig": {
+          "templateName": "doodle_style2",
+          "clockInfo": {
+            "templateId": "doodle",
+            "style": 2
+          },
+          "doodle": {
+            "solidColor": 11376766,
+            "isAutoSolidColor": false,
+            "ribbonColor1": -13662,
+            "ribbonColor2": -2590698,
+            "primaryFontColorPanelId": 13
+          }
+        }
+      },
+      {
+        "templateRes": "kg_clock_template_doodle_style1",
+        "templateConfig": {
+          "templateName": "doodle_style1",
+          "clockInfo": {
+            "templateId": "doodle",
+            "style": 1
+          },
+          "doodle": {
+            "solidColor": 11376766,
+            "isAutoSolidColor": false,
+            "ribbonColor1": -13662,
+            "ribbonColor2": -2590698,
+            "primaryFontColorPanelId": 13
+          }
+        }
+      },
+      {
+        "templateRes": "kg_clock_template_pets_style1",
+        "hideFlag": 16,
+        "templateConfig": {
+          "templateName": "pets_style1",
+          "clockInfo": {
+            "templateId": "depth_pets"
+          }
+        }
+      }
+    ]
+  }
+]
