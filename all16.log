@@ -1,0 +1,1230 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.9.0) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiWallpaperManagerCallback.java:14: error: Default is not abstract and does not override abstract method onWallpaperFirstFrameRendered(int) in IMiuiWallpaperManagerCallback
+    public static class Default implements IMiuiWallpaperManagerCallback {
+                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiWallpaperManagerCallback.java:78: error: Proxy is not abstract and does not override abstract method onWallpaperFirstFrameRendered(int) in IMiuiWallpaperManagerCallback
+        public static class Proxy implements IMiuiWallpaperManagerCallback {
+                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\ElementGroup.java:367: error: cannot find symbol
+        this.mTouched = onTouch;
+                        ^
+  symbol:   variable onTouch
+  location: class ElementGroup
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\ElementGroup.java:368: error: cannot find symbol
+        return onTouch;
+               ^
+  symbol:   variable onTouch
+  location: class ElementGroup
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\animation\BaseAnimation.java:191: error: cannot find symbol
+        this.mHasName = !TextUtils.isEmpty(r0);
+                                           ^
+  symbol:   variable r0
+  location: class BaseAnimation
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\animation\BaseAnimation.java:215: error: cannot find symbol
+            this.mRealTimeRange = this.mItems.get(r8.size() - 2).mTime;
+                                                  ^
+  symbol:   variable r8
+  location: class BaseAnimation
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\ScreenContext.java:93: error: incompatible types: ObjectFactory cannot be converted to T
+                t = hashMap.get(str);
+                               ^
+  where T is a type-variable:
+    T extends ObjectFactory declared in method <T>getObjectFactory(String)
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\data\ContentProviderBinder.java:252: error: non-static variable mList cannot be referenced from a static context
+                        ContentProviderBinder.mList.addItems(arrayList);
+                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\data\ContentProviderBinder.java:539: error: incompatible types: Boolean cannot be converted to ContentQueryTask
+            super.onPostExecute((ContentQueryTask) bool);
+                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\ImageScreenElement.java:547: error: cannot find symbol
+                    this.mMeshVertsScale[i] = scale(r5[i]);
+                                                    ^
+  symbol:   variable r5
+  location: class ImageScreenElement
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\FramerateController.java:135: error: cannot find symbol
+                        requestFramerate(r9.mFramerate);
+                                         ^
+  symbol:   variable r9
+  location: class FramerateController
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\GestureSlideUpHelper.java:93: error: cannot find symbol
+            if (gestureSlideUpCallbackStack == null || !(!r2.isEmpty())) {
+                                                          ^
+  symbol:   variable r2
+  location: class GestureSlideUpHelper
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\GestureSlideUpHelper.java:140: error: cannot find symbol
+                if (gestureSlideUpCallbackStack == null || !(!r3.isEmpty()) || weakReference == null || (gestureSlideUpCallback2 = (GestureSlideUpCallback) weakReference.get()) == null || gestureSlideUpCallback2.isAvailable()) {
+                                                              ^
+  symbol:   variable r3
+  location: class GestureSlideUpHelper
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\FloorViewHolder.java:156: error: method does not override or implement a method from a supertype
+    @Override // com.miui.keyguard.editor.homepage.view.adapter.BaseViewHolder
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\BaseAdapter.java:109: error: method does not override or implement a method from a supertype
+    @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\CustomButtonView.java:49: error: getWidth() in CustomButtonView cannot override getWidth() in View
+    public final float getWidth() {
+                       ^
+  overridden method is final
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\CustomButtonView.java:48: error: method does not override or implement a method from a supertype
+    @Override // android.view.View
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\KgVisualCheckBox.java:97: error: cannot find symbol
+                        KgVisualCheckBox.this.setChecked(!r1.isChecked());
+                                                          ^
+  symbol: variable r1
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\ImageWallpaperRenderer.java:101: error: cannot find symbol
+                            if (r1.getWidth() / this.mBitmap.getHeight() != this.mDimensions.width() / this.mDimensions.height()) {
+                                ^
+  symbol:   variable r1
+  location: class WallpaperTexture
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\HierarchyImageView.java:153: error: cannot find symbol
+            float sqrt = (float) Math.sqrt(r1.getMAX_BITMAP_BYTE_COUNT() / bitmap.getByteCount());
+                                           ^
+  symbol:   variable r1
+  location: class HierarchyImageView
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\HierarchyImageView.java:223: error: method onImageViewLayout in class HierarchyImageAvoidController cannot be applied to given types;
+        HierarchyImageAvoidController.onImageViewLayout(hierarchyImageAvoidController, i, i2, i3, i4, false);
+                                     ^
+  required: int,int,int,int,boolean
+  found:    HierarchyImageAvoidController,int,int,int,int,boolean
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\CalculateWorker.java:297: error: no suitable method found for createBitmap(BitmapCreator,int,int,Config,boolean,boolean)
+                this.rectBitmap = BitmapCreator.createBitmap(bitmapCreator, width2, height2, config, wideColorGamutManager.isWideColorBitmap(depthVideoParam4 != null ? depthVideoParam4.getBitmap() : null), false);
+                                               ^
+    method BitmapCreator.createBitmap(Bitmap,int,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method BitmapCreator.createBitmap(Bitmap,int,int,int,int,Matrix,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    method BitmapCreator.createBitmap(int,int,Config,boolean,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\videodownload\IVideoDownloadCallback.java:13: error: Default is not abstract and does not override abstract method onDownloadstatechanged(int,Bundle) in IVideoDownloadCallback
+    public static class Default implements IVideoDownloadCallback {
+                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\videodownload\IVideoDownloadCallback.java:60: error: Proxy is not abstract and does not override abstract method onDownloadstatechanged(int,Bundle) in IVideoDownloadCallback
+        public static class Proxy implements IVideoDownloadCallback {
+                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\WallpaperController.java:493: error: cannot find symbol
+        if (this._supportPreviewEffectList != null && (!r0.isEmpty())) {
+                                                        ^
+  symbol:   variable r0
+  location: class WallpaperController
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\EditorDialogNoTitleBarView.java:48: error: incompatible types: bad type in conditional expression
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                         ^
+    int cannot be converted to DefaultConstructorMarker
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\EditorDialogNoTitleBarView.java:48: error: incomparable types: int and boolean
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\Debouncer.java:41: error: not an enclosing class: Function0
+                Function0.this.invoke();
+                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\StyleSelectorView.java:24: error: incompatible types: bad type in conditional expression
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                         ^
+    int cannot be converted to DefaultConstructorMarker
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\StyleSelectorView.java:24: error: incomparable types: int and boolean
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\EasternArtBStyleEditor$createDrawableAdapter$1.java:91: error: no suitable method found for updateLayout(PopupLayerView,<null>)
+                PopupLayerView.updateLayout(popupLayerView, null);
+                              ^
+    method PopupLayerView.updateLayout(PopupConfig) is not applicable
+      (actual and formal argument lists differ in length)
+    method PopupLayerView.updateLayout(View,View,PopupConfig) is not applicable
+      (actual and formal argument lists differ in length)
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\EasternArtBStyleEditor.java:26: error: method setTitle in class EditorDialogTitleView cannot be applied to given types;
+        EditorDialogTitleView.setTitle(container, string, getContext().getString(R.string.kg_title_font_name), 0);
+                             ^
+  required: String,String,int
+  found:    EditorDialogTitleView,String,String,int
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\EasternArtCStyleEditor$createDrawableAdapter$1.java:120: error: no suitable method found for updateLayout(PopupLayerView,<null>)
+                PopupLayerView.updateLayout(popupLayerView, null);
+                              ^
+    method PopupLayerView.updateLayout(PopupConfig) is not applicable
+      (actual and formal argument lists differ in length)
+    method PopupLayerView.updateLayout(View,View,PopupConfig) is not applicable
+      (actual and formal argument lists differ in length)
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\EasternArtCStyleEditor.java:26: error: method setTitle in class EditorDialogTitleView cannot be applied to given types;
+        EditorDialogTitleView.setTitle(container, string, getContext().getString(R.string.kg_title_font_name), 0);
+                             ^
+  required: String,String,int
+  found:    EditorDialogTitleView,String,String,int
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\MagazineAStyleEditor$createDrawableAdapter$1.java:114: error: no suitable method found for updateLayout(PopupLayerView,<null>)
+                PopupLayerView.updateLayout(popupLayerView, null);
+                              ^
+    method PopupLayerView.updateLayout(PopupConfig) is not applicable
+      (actual and formal argument lists differ in length)
+    method PopupLayerView.updateLayout(View,View,PopupConfig) is not applicable
+      (actual and formal argument lists differ in length)
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\MagazineAStyleEditor.java:35: error: method setTitle in class EditorDialogTitleView cannot be applied to given types;
+        EditorDialogTitleView.setTitle(container, string, getContext().getString(R.string.kg_title_font_name), 0);
+                             ^
+  required: String,String,int
+  found:    EditorDialogTitleView,String,String,int
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\MagazineCStyleEditor.java:31: error: method setTitle in class EditorDialogTitleView cannot be applied to given types;
+        EditorDialogTitleView.setTitle(container, string, getContext().getString(R.string.kg_title_font_name), 0);
+                             ^
+  required: String,String,int
+  found:    EditorDialogTitleView,String,String,int
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\MagazineCStyleEditor.java:41: error: <anonymous com.miui.keyguard.editor.edit.style.MagazineCStyleEditor$1> is not abstract and does not override abstract method onBindViewHolder(ViewHolder,int) in Adapter
+        StyleSelectorAdapter<Integer> styleSelectorAdapter = new StyleSelectorAdapter<Integer>(list) { // from class: com.miui.keyguard.editor.edit.style.MagazineCStyleEditor$createDrawableAdapter$1
+                                                                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\OversizeAStyleEditor$createDrawableAdapter$1.java:76: error: no suitable method found for updateLayout(PopupLayerView,<null>)
+                PopupLayerView.updateLayout(popupLayerView, null);
+                              ^
+    method PopupLayerView.updateLayout(PopupConfig) is not applicable
+      (actual and formal argument lists differ in length)
+    method PopupLayerView.updateLayout(View,View,PopupConfig) is not applicable
+      (actual and formal argument lists differ in length)
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\OversizeAStyleEditor.java:31: error: method setTitle in class EditorDialogTitleView cannot be applied to given types;
+        EditorDialogTitleView.setTitle(container, string, getContext().getString(R.string.kg_title_font_name), 0);
+                             ^
+  required: String,String,int
+  found:    EditorDialogTitleView,String,String,int
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\ClassicSelectorContainer.java:27: error: incompatible types: bad type in conditional expression
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                         ^
+    int cannot be converted to DefaultConstructorMarker
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\ClassicSelectorContainer.java:27: error: incomparable types: int and boolean
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\ClassicTextStyleSelectorAdapter.java:153: error: method setClassicClockTextAreaStyle in class ClockUtil cannot be applied to given types;
+                ClockUtil.setClassicClockTextAreaStyle(ClockUtil.INSTANCE, classicTextAreaView, this.color, classicSelectorBean, false);
+                         ^
+  required: ClassicTextAreaView,int,ClassicSelectorBean,boolean
+  found:    ClockUtil,ClassicTextAreaView,int,ClassicSelectorBean,boolean
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\FontSelectAdapter.java:36: error: cannot find symbol
+        super(r0);
+              ^
+  symbol:   variable r0
+  location: class FontSelectAdapter
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\HighTextContrastCompatContainer.java:30: error: incompatible types: bad type in conditional expression
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                         ^
+    int cannot be converted to DefaultConstructorMarker
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\HighTextContrastCompatContainer.java:30: error: incomparable types: int and boolean
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\gemini\GetEditorState.java:169: error: cannot find symbol
+        for (Map.Entry entry : (Set<Map.Entry>) map.entrySet()) {
+                                ^
+  symbol:   class Set
+  location: class GetEditorState
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\gemini\GetEditorState.java:172: error: cannot find symbol
+        for (Map.Entry entry2 : (Set<Map.Entry>) map2.entrySet()) {
+                                 ^
+  symbol:   class Set
+  location: class GetEditorState
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\guidance\GuidanceAdapter.java:20: error: GuidanceAdapter is not abstract and does not override abstract method onBindViewHolder(ViewHolder,int) in Adapter
+public final class GuidanceAdapter extends RecyclerView.Adapter<GuidanceViewHolder> {
+             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\guidance\GuidanceAdapter.java:73: error: method does not override or implement a method from a supertype
+    @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment$deleteTemplates$1$1.java:196: error: cannot find symbol
+            return Boxing.boxBoolean(TemplateApi.DefaultImpls.deleteHistoryTemplate(TemplateApi.Companion.getInstance(context), history, false, false));
+                                                             ^
+  symbol:   method deleteHistoryTemplate(TemplateApi,TemplateHistoryConfig,boolean,boolean)
+  location: class DefaultImpls
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:355: error: incompatible types: Object cannot be converted to TemplateItemBean
+                for (TemplateItemBean templateItemBean2 : ((FloorItemBean) it.next()).getItems()) {
+                                                                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:780: error: cannot find symbol
+        boolean z = getContext() != null ? !DeviceUtil.INSTANCE.isFullScreenGestureNav(r1) : false;
+                                                                                       ^
+  symbol:   variable r1
+  location: class HistoryFragment
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:811: error: cannot find symbol
+                    initView$lambda$30$lambda$25 = HistoryFragment.initView$lambda$30$lambda$25(mHistoryAdapter_delegate$lambda$0, this, ((Integer) obj).intValue(), (View) obj2);
+                                                                                                ^
+  symbol: variable mHistoryAdapter_delegate$lambda$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:827: error: cannot find symbol
+                    initView$lambda$30$lambda$29 = HistoryFragment.initView$lambda$30$lambda$29(mHistoryAdapter_delegate$lambda$0, this, ((Integer) obj).intValue(), (View) obj2);
+                                                                                                ^
+  symbol: variable mHistoryAdapter_delegate$lambda$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:913: error: method trackUsedTemplate in class SettingsTrackHelper cannot be applied to given types;
+                SettingsTrackHelper.trackUsedTemplate(SettingsTrackHelper.INSTANCE, context, "我的搭配页", "新建搭配", null);
+                                   ^
+  required: Context,String,String,String
+  found:    SettingsTrackHelper,Context,String,String,<null>
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:948: error: method trackUsedTemplate in class SettingsTrackHelper cannot be applied to given types;
+            SettingsTrackHelper.trackUsedTemplate(settingsTrackHelper, context, "我的搭配页", String.valueOf((kgEditHistoryFragmentBinding == null || (button = kgEditHistoryFragmentBinding.historyMore) == null) ? null : button.getText()), null);
+                               ^
+  required: Context,String,String,String
+  found:    SettingsTrackHelper,Context,String,String,<null>
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:993: error: incompatible types: bad type in conditional expression
+                appCompatImageView3.setImageResource((editHistoryViewModel3 == null || (nightMode2 = editHistoryViewModel3.getNightMode()) == null) ? false : Intrinsics.areEqual(nightMode2.getValue(), Boolean.TRUE) ? R.drawable.kg_icon_history_cancel_dark : R.drawable.kg_icon_history_cancel_light);
+                                                                                                                                                    ^
+    INT#1 cannot be converted to int
+  where INT#1,INT#2 are intersection types:
+    INT#1 extends Object,Serializable,Comparable<? extends INT#2>
+    INT#2 extends Object,Serializable,Comparable<?>
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:998: error: incompatible types: bad type in conditional expression
+                appCompatImageView4.setImageResource((editHistoryViewModel4 == null || (nightMode = editHistoryViewModel4.getNightMode()) == null) ? false : Intrinsics.areEqual(nightMode.getValue(), Boolean.TRUE) ? R.drawable.kg_icon_history_select_all_dark : R.drawable.kg_icon_history_select_all_light);
+                                                                                                                                                   ^
+    INT#1 cannot be converted to int
+  where INT#1,INT#2 are intersection types:
+    INT#1 extends Object,Serializable,Comparable<? extends INT#2>
+    INT#2 extends Object,Serializable,Comparable<?>
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:1152: error: cannot find symbol
+        boolean z = getContext() != null ? !DeviceUtil.INSTANCE.isFullScreenGestureNav(r0) : false;
+                                                                                       ^
+  symbol:   variable r0
+  location: class HistoryFragment
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\BlankViewHolder.java:23: error: method does not override or implement a method from a supertype
+    @Override // com.miui.keyguard.editor.homepage.view.adapter.BaseViewHolder
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\FontFilterColorAdapter.java:27: error: FontFilterColorAdapter is not abstract and does not override abstract method onBindViewHolder(ViewHolder,int) in Adapter
+public final class FontFilterColorAdapter extends RecyclerView.Adapter<FilterColorViewHolder> {
+             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\FontFilterColorAdapter.java:77: error: method does not override or implement a method from a supertype
+    @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\FontFilterTitleAdapter.java:20: error: FontFilterTitleAdapter is not abstract and does not override abstract method onBindViewHolder(ViewHolder,int) in Adapter
+public final class FontFilterTitleAdapter extends RecyclerView.Adapter<FilterTitleViewHolder> {
+             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\FontFilterTitleAdapter.java:64: error: method does not override or implement a method from a supertype
+    @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\MyFloorViewHolder.java:63: error: method does not override or implement a method from a supertype
+    @Override // com.miui.keyguard.editor.homepage.view.adapter.BaseViewHolder
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\transformer\PagerMarginTransformer.java:57: error: cannot find symbol
+        this(r0);
+             ^
+  symbol:   variable r0
+  location: class PagerMarginTransformer
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsNegativeViewHolder.java:84: error: method does not override or implement a method from a supertype
+    @Override // com.miui.keyguard.editor.homepage.view.adapter.BaseViewHolder
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsPagerDeleteAnimTransformer.java:53: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+        Folme.useAt(view).state().setEase(showAlphaEase, new FloatProperty[0]).setTo(animState.add(viewProperty, TextStyleCategoryInfo.MAX_TEXTSIZE, new long[0])).to(new AnimState().add(viewProperty, 1.0f, new long[0]), null);
+                                                                                                                                                                                                                            ^
+  cast to AnimConfig for a varargs call
+  cast to AnimConfig[] for a non-varargs call and to suppress this warning
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsPagerDeleteAnimTransformer.java:58: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+        Folme.useAt(view).state().setEase(showScaleEase, new FloatProperty[0]).setTo(add.add(viewProperty3, 0.8f, new long[0])).to(new AnimState().add(viewProperty2, 1.0f, new long[0]).add(viewProperty3, 1.0f, new long[0]), null);
+                                                                                                                                                                                                                                ^
+  cast to AnimConfig for a varargs call
+  cast to AnimConfig[] for a non-varargs call and to suppress this warning
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsPagerDeleteAnimTransformer.java:69: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+        Folme.useAt(view).state().setEase(hideEase, new FloatProperty[0]).setTo(add2.add(viewProperty3, 1.0f, new long[0])).to(new AnimState().add(viewProperty, TextStyleCategoryInfo.MAX_TEXTSIZE, new long[0]).add(viewProperty2, 0.8f, new long[0]).add(viewProperty3, 0.8f, new long[0]), null);
+                                                                                                                                                                                                                                                                                               ^
+  cast to AnimConfig for a varargs call
+  cast to AnimConfig[] for a non-varargs call and to suppress this warning
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsPagerMarginTransformer.java:65: error: cannot find symbol
+        float provideSettingsTemplateSpacing = width - settingsResourceProvider.provideSettingsTemplateSpacing(r3);
+                                                                                                               ^
+  symbol:   variable r3
+  location: class SettingsPagerMarginTransformer
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateAdapter.java:17: error: SettingsTemplateAdapter is not abstract and does not override abstract method onBindViewHolder(ViewHolder,int) in Adapter
+public final class SettingsTemplateAdapter extends BaseAdapter<TemplateItemBean, CrossViewPagerCallback> {
+             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateAdapter.java:37: error: cannot find symbol
+            return r0.hashCode();
+                   ^
+  symbol:   variable r0
+  location: class SettingsTemplateAdapter
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateApplyingLayer.java:41: error: incompatible types: bad type in conditional expression
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                         ^
+    int cannot be converted to DefaultConstructorMarker
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateApplyingLayer.java:41: error: incomparable types: int and boolean
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateDeleteLayer.java:60: error: incompatible types: bad type in conditional expression
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                         ^
+    int cannot be converted to DefaultConstructorMarker
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateDeleteLayer.java:60: error: incomparable types: int and boolean
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\TemplateHistoryViewHolder.java:49: error: cannot find symbol
+        this.previewWidth = (int) (settingsResourceProvider.provideTemplateContainerWidth(r7) * 0.8d);
+                                                                                          ^
+  symbol:   variable r7
+  location: class TemplateHistoryViewHolder
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\TemplateHistoryViewHolder.java:51: error: cannot find symbol
+        this.previewHeight = (int) (settingsResourceProvider.provideTemplateContainerHeight(r7) * 0.8d);
+                                                                                            ^
+  symbol:   variable r7
+  location: class TemplateHistoryViewHolder
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\track\TrackerUtil.java:1226: error: cannot find symbol
+        List historyTemplates$default = TemplateApi.DefaultImpls.getHistoryTemplates(TemplateApi.Companion.getInstance(context), false);
+                                                                ^
+  symbol:   method getHistoryTemplates(TemplateApi,boolean)
+  location: class DefaultImpls
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\track\TrackHelper.java:282: error: not an enclosing class: TemplateItemBean
+                TrackHelper.trackDeleteHistoryTemplate$lambda$19(TemplateItemBean.this, i, context);
+                                                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\track\TrackHelper.java:762: error: not an enclosing class: AodTrackMapData
+                TrackHelper.trackApplyWallpaper$lambda$37(AodTrackMapData.this, type, source, i, resourceType, category, context);
+                                                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\TemplateRadiusAnimationListener.java:89: error: cannot find symbol
+            fArr[i] = (z ? this.radii[i] : this.radius) + ((float) ((Math.abs(d - d2) / Math.abs(d2 - d3)) * ((z ? this.radius : this.radii[i]) - r4)));
+                                                                                                                                                  ^
+  symbol:   variable r4
+  location: class TemplateRadiusAnimationListener
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AlignSelectView.java:31: error: incompatible types: bad type in conditional expression
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                         ^
+    int cannot be converted to DefaultConstructorMarker
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AlignSelectView.java:31: error: incomparable types: int and boolean
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\ClockTemplateItemViewHolder.java:50: error: not an enclosing class: Function2
+                ClockTemplateItemViewHolder.bindTemplateItemView$lambda$0(Function2.this, clockTemplateItem, i, view);
+                                                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\ClockTemplatesViewHolder.java:67: error: cannot assign a value to final variable i
+                i = -1;
+                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\ClockTemplatesViewHolder.java:72: error: cannot assign a value to final variable i
+                i++;
+                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\SwitchView.java:36: error: incompatible types: bad type in conditional expression
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                         ^
+    int cannot be converted to DefaultConstructorMarker
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\SwitchView.java:36: error: incomparable types: int and boolean
+        this(context, null, 2, 0 == true ? 1 : 0);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\viewmodel\EditHistoryViewModel$loadHistoryData$1.java:121: error: not an enclosing class: EditHistoryViewModel
+                    EditHistoryViewModel$loadHistoryData$1.invokeSuspend$lambda$1(EditHistoryViewModel.this, (List) obj2);
+                                                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\BaseTextView.java:212: error: cannot find symbol
+        return Math.round(r1.getResources().getDimensionPixelSize(i) * VerticalTextViewUtils.calculateScale(getContext().getApplicationContext() == null ? getContext() : getContext().getApplicationContext()));
+                          ^
+  symbol:   variable r1
+  location: class BaseTextView
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\utils\FontUtils.java:55: error: incompatible types: <anonymous Function1<String,HashMap<String,Typeface>>> cannot be converted to FontUtils$Companion$getMiSans$1
+                    final FontUtils$Companion$getMiSans$1 fontUtils$Companion$getMiSans$1 = new Function1<String, HashMap<String, Typeface>>() { // from class: com.miui.lockscreeninfo.utils.FontUtils$Companion$getMiSans$1
+                                                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\utils\FontUtils.java:70: error: not an enclosing class: Function1
+                            miSans$lambda$0 = FontUtils.Companion.getMiSans$lambda$0(Function1.this, obj);
+                                                                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\LargeIconConfigFile.java:58: error: cannot find symbol
+            for (String str2 : (Set<String>) hashMap.keySet()) {
+                                ^
+  symbol:   class Set
+  location: class LargeIconConfigFile
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\data\BaseFunctions.java:344: error: cannot find symbol
+                return expressionArr[0].evaluateStr() == null ? BaseStyleSelectView.COLLAPSE_SLIDE_VALUE : r10.length();
+                                                                                                           ^
+  symbol:   variable r10
+  location: class BaseFunctions
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\data\DateTimeVariableUpdater.java:255: error: incomparable types: int and boolean
+                if (this.mCurrentTime != timeInMillis || this.mTimeFormat != is24HourFormat) {
+                                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\data\RootExpression.java:42: error: cannot find symbol
+            return this.mIsNumber ? this.mIndex : (-r1) - 1;
+                                                    ^
+  symbol:   variable r1
+  location: class VarVersion
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\AdvancedSlider.java:333: error: cannot find symbol
+            return (long) (this.mTotalDistance * this.mInterpolator.get(j / r0));
+                                                                            ^
+  symbol:   variable r0
+  location: class AdvancedSlider.InterpolatorController
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\AdvancedSlider.java:533: error: cannot find symbol
+            int i2 = AnonymousClass1.$SwitchMap$com$miui$maml$elements$AdvancedSlider$State[state.ordinal()];
+                                    ^
+  symbol:   variable $SwitchMap$com$miui$maml$elements$AdvancedSlider$State
+  location: class AnonymousClass1
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\AdvancedSlider.java:587: error: cannot find symbol
+            int[] iArr = AnonymousClass1.$SwitchMap$com$miui$maml$elements$AdvancedSlider$State;
+                                        ^
+  symbol:   variable $SwitchMap$com$miui$maml$elements$AdvancedSlider$State
+  location: class AnonymousClass1
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\AdvancedSlider.java:672: error: cannot find symbol
+            int i = AnonymousClass1.$SwitchMap$com$miui$maml$elements$AdvancedSlider$State[state2.ordinal()];
+                                   ^
+  symbol:   variable $SwitchMap$com$miui$maml$elements$AdvancedSlider$State
+  location: class AnonymousClass1
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\AdvancedSlider.java:1006: error: cannot find symbol
+            if (AnonymousClass1.$SwitchMap$com$miui$maml$elements$AdvancedSlider$State[state2.ordinal()] == 3) {
+                               ^
+  symbol:   variable $SwitchMap$com$miui$maml$elements$AdvancedSlider$State
+  location: class AnonymousClass1
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\widget\SpectrumVisualizer.java:149: error: cannot find symbol
+        this.INDEX_SCALE_FACTOR = (float) Math.log(r9 / 3);
+                                                   ^
+  symbol:   variable r9
+  location: class SpectrumVisualizer
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\widget\SpectrumVisualizer.java:289: error: Alternatives in a multi-catch statement cannot be related by subclassing
+        } catch (IllegalStateException | RuntimeException unused) {
+                                         ^
+  Alternative IllegalStateException is a subclass of alternative RuntimeException
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\pag\PagElement.java:319: error: <anonymous com.miui.maml.elements.pag.PagElement$2> is not abstract and does not override abstract method onLoad(PAGFile) in LoadListener
+            this.mPagView.setPathAsync(str, new PAGFile.LoadListener() { // from class: com.miui.maml.elements.pag.PagElement$$ExternalSyntheticLambda0
+                                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\pag\PagElement.java:353: error: incompatible types: String cannot be converted to PagElement.PagAsyncTask
+            super.onPostExecute((PagAsyncTask) str);
+                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\MamlMediaDataSource.java:128: error: cannot find symbol
+            throw th;
+                  ^
+  symbol:   variable th
+  location: class MamlMediaDataSource
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\FolderResourceLoader.java:70: error: cannot find symbol
+                e = e2;
+                ^
+  symbol:   variable e
+  location: class FolderResourceLoader
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\LargeIconResourceLoader.java:47: error: cannot find symbol
+                e = e2;
+                ^
+  symbol:   variable e
+  location: class LargeIconResourceLoader
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\net\CloudCoder.java:70: error: incompatible types: Object cannot be converted to Entry
+            for (Map.Entry entry : new TreeMap(map).entrySet()) {
+                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\ReflectionHelper.java:84: error: method valueOf in class Enum<E> cannot be applied to given types;
+                return Enum.valueOf(Class.forName(str), str2);
+                           ^
+  required: Class<T>,String
+  found:    Class<CAP#1>,String
+  reason: inference variable T has incompatible bounds
+    equality constraints: CAP#2
+    upper bounds: Enum<T>
+  where T,E are type-variables:
+    T extends Enum<T> declared in method <T>valueOf(Class<T>,String)
+    E extends Enum<E> declared in class Enum
+  where CAP#1,CAP#2 are fresh type-variables:
+    CAP#1 extends Object from capture of ?
+    CAP#2 extends Object from capture of ?
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\ReflectionHelper.java:133: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+        return (Constructor) sGetDeclaredConstructorMethod.invoke(obj, clsArr);
+                                                                       ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiKeyguardWallpaperCallback.java:13: error: Default is not abstract and does not override abstract method onRemoteViewChange(RemoteViews,RemoteViews) in IMiuiKeyguardWallpaperCallback
+    public static class Default implements IMiuiKeyguardWallpaperCallback {
+                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiKeyguardWallpaperCallback.java:57: error: Proxy is not abstract and does not override abstract method onRemoteViewChange(RemoteViews,RemoteViews) in IMiuiKeyguardWallpaperCallback
+        public static class Proxy implements IMiuiKeyguardWallpaperCallback {
+                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiWallpaperManagerService.java:28: error: Default is not abstract and does not override abstract method updateVideoWallpaperFrame(int) in IMiuiWallpaperManagerService
+    public static class Default implements IMiuiWallpaperManagerService {
+                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiWallpaperManagerService.java:590: error: Proxy is not abstract and does not override abstract method updateVideoWallpaperFrame(int) in IMiuiWallpaperManagerService
+        public static class Proxy implements IMiuiWallpaperManagerService {
+                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IRemoteAnimationFinishedCallback.java:11: error: Default is not abstract and does not override abstract method onAnimationFinished() in IRemoteAnimationFinishedCallback
+    public static class Default implements IRemoteAnimationFinishedCallback {
+                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IRemoteAnimationFinishedCallback.java:53: error: Proxy is not abstract and does not override abstract method onAnimationFinished() in IRemoteAnimationFinishedCallback
+        public static class Proxy implements IRemoteAnimationFinishedCallback {
+                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\keyguard\IMiuiKeyguardWallpaperService.java:12: error: Default is not abstract and does not override abstract method updateKeyguardWallpaperState(boolean) in IMiuiKeyguardWallpaperService
+    public static class Default implements IMiuiKeyguardWallpaperService {
+                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\keyguard\IMiuiKeyguardWallpaperService.java:62: error: Proxy is not abstract and does not override abstract method updateKeyguardWallpaperState(boolean) in IMiuiKeyguardWallpaperService
+        public static class Proxy implements IMiuiKeyguardWallpaperService {
+                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\material\utils\PartRectColorUtils.java:400: error: cannot find symbol
+        for (Map.Entry entry : (Set<Map.Entry>) map.entrySet()) {
+                                ^
+  symbol:   class Set
+  location: class PartRectColorUtils
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\guass\BlurGlassAnimGLProgram.java:217: error: incompatible types: int cannot be converted to boolean
+            z = z2 ? 1 : 0;
+                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\guass\UpSamplingAnimGLProgram.java:80: error: cannot find symbol
+            GLES30.glUniform2f(this.mUpSamplingAnimGLWallpaper.uResolution, r0.getWidth(), this.mFBO1.getHeight());
+                                                                            ^
+  symbol:   variable r0
+  location: class UpSamplingAnimGLProgram
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\mix\MixScaleTextureProgram.java:12: error: constructor GlassAnimGLProgram in class GlassAnimGLProgram cannot be applied to given types;
+public class MixScaleTextureProgram extends GlassAnimGLProgram {
+       ^
+  required: Context
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\mix\MixScaleTextureProgram.java:91: error: cannot find symbol
+        float width = r0.getWidth() / this.mBitmap.getHeight();
+                      ^
+  symbol:   variable r0
+  location: class MixScaleTextureProgram
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\mix\MixTextureAnimator.java:10: error: constructor GlassAnimatorProgram in class GlassAnimatorProgram cannot be applied to given types;
+public class MixTextureAnimator extends GlassAnimatorProgram {
+       ^
+  required: GlassAnimGLProgram
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\mix\MixTextureProgram.java:11: error: constructor GlassAnimGLProgram in class GlassAnimGLProgram cannot be applied to given types;
+public class MixTextureProgram extends GlassAnimGLProgram {
+       ^
+  required: Context
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\zoomblur\ZoomBlurAnimatorProgram.java:6: error: constructor GlassAnimatorProgram in class GlassAnimatorProgram cannot be applied to given types;
+public class ZoomBlurAnimatorProgram extends GlassAnimatorProgram {
+       ^
+  required: GlassAnimGLProgram
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\zoomblur\ZoomBlurAnimGLProgram.java:7: error: constructor GlassAnimGLProgram in class GlassAnimGLProgram cannot be applied to given types;
+public class ZoomBlurAnimGLProgram extends GlassAnimGLProgram {
+       ^
+  required: Context
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+127 errors
+4 warnings
+
+> Task :app:compileDebugJavaWithJavac FAILED
+
+[Incubating] Problems report is available at: file:///D:/code/MiuiAod/MiuiAod/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsPagerDeleteAnimTransformer.java:53: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+          Folme.useAt(view).state().setEase(showAlphaEase, new FloatProperty[0]).setTo(animState.add(viewProperty, TextStyleCategoryInfo.MAX_TEXTSIZE, new long[0])).to(new AnimState().add(viewProperty, 1.0f, new long[0]), null);
+                                                                                                                                                                                                                              ^
+    cast to AnimConfig for a varargs call
+    cast to AnimConfig[] for a non-varargs call and to suppress this warning
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsPagerDeleteAnimTransformer.java:58: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+          Folme.useAt(view).state().setEase(showScaleEase, new FloatProperty[0]).setTo(add.add(viewProperty3, 0.8f, new long[0])).to(new AnimState().add(viewProperty2, 1.0f, new long[0]).add(viewProperty3, 1.0f, new long[0]), null);
+                                                                                                                                                                                                                                  ^
+    cast to AnimConfig for a varargs call
+    cast to AnimConfig[] for a non-varargs call and to suppress this warning
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsPagerDeleteAnimTransformer.java:69: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+          Folme.useAt(view).state().setEase(hideEase, new FloatProperty[0]).setTo(add2.add(viewProperty3, 1.0f, new long[0])).to(new AnimState().add(viewProperty, TextStyleCategoryInfo.MAX_TEXTSIZE, new long[0]).add(viewProperty2, 0.8f, new long[0]).add(viewProperty3, 0.8f, new long[0]), null);
+                                                                                                                                                                                                                                                                                                 ^
+    cast to AnimConfig for a varargs call
+    cast to AnimConfig[] for a non-varargs call and to suppress this warning
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\ReflectionHelper.java:133: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+          return (Constructor) sGetDeclaredConstructorMethod.invoke(obj, clsArr);
+                                                                         ^
+    cast to Object for a varargs call
+    cast to Object[] for a non-varargs call and to suppress this warning
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\HierarchyImageView.java:223: error: method onImageViewLayout in class HierarchyImageAvoidController cannot be applied to given types;
+          HierarchyImageAvoidController.onImageViewLayout(hierarchyImageAvoidController, i, i2, i3, i4, false);
+                                       ^
+    required: int,int,int,int,boolean
+    found:    HierarchyImageAvoidController,int,int,int,int,boolean
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\EasternArtBStyleEditor.java:26: error: method setTitle in class EditorDialogTitleView cannot be applied to given types;
+          EditorDialogTitleView.setTitle(container, string, getContext().getString(R.string.kg_title_font_name), 0);
+                               ^
+    required: String,String,int
+    found:    EditorDialogTitleView,String,String,int
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\EasternArtCStyleEditor.java:26: error: method setTitle in class EditorDialogTitleView cannot be applied to given types;
+          EditorDialogTitleView.setTitle(container, string, getContext().getString(R.string.kg_title_font_name), 0);
+                               ^
+    required: String,String,int
+    found:    EditorDialogTitleView,String,String,int
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\MagazineAStyleEditor.java:35: error: method setTitle in class EditorDialogTitleView cannot be applied to given types;
+          EditorDialogTitleView.setTitle(container, string, getContext().getString(R.string.kg_title_font_name), 0);
+                               ^
+    required: String,String,int
+    found:    EditorDialogTitleView,String,String,int
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\MagazineCStyleEditor.java:31: error: method setTitle in class EditorDialogTitleView cannot be applied to given types;
+          EditorDialogTitleView.setTitle(container, string, getContext().getString(R.string.kg_title_font_name), 0);
+                               ^
+    required: String,String,int
+    found:    EditorDialogTitleView,String,String,int
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\OversizeAStyleEditor.java:31: error: method setTitle in class EditorDialogTitleView cannot be applied to given types;
+          EditorDialogTitleView.setTitle(container, string, getContext().getString(R.string.kg_title_font_name), 0);
+                               ^
+    required: String,String,int
+    found:    EditorDialogTitleView,String,String,int
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\ClassicTextStyleSelectorAdapter.java:153: error: method setClassicClockTextAreaStyle in class ClockUtil cannot be applied to given types;
+                  ClockUtil.setClassicClockTextAreaStyle(ClockUtil.INSTANCE, classicTextAreaView, this.color, classicSelectorBean, false);
+                           ^
+    required: ClassicTextAreaView,int,ClassicSelectorBean,boolean
+    found:    ClockUtil,ClassicTextAreaView,int,ClassicSelectorBean,boolean
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:913: error: method trackUsedTemplate in class SettingsTrackHelper cannot be applied to given types;
+                  SettingsTrackHelper.trackUsedTemplate(SettingsTrackHelper.INSTANCE, context, "我的搭配页", "新建搭配", null);
+                                     ^
+    required: Context,String,String,String
+    found:    SettingsTrackHelper,Context,String,String,<null>
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:948: error: method trackUsedTemplate in class SettingsTrackHelper cannot be applied to given types;
+              SettingsTrackHelper.trackUsedTemplate(settingsTrackHelper, context, "我的搭配页", String.valueOf((kgEditHistoryFragmentBinding == null || (button = kgEditHistoryFragmentBinding.historyMore) == null) ? null : button.getText()), null);
+                                 ^
+    required: Context,String,String,String
+    found:    SettingsTrackHelper,Context,String,String,<null>
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\ReflectionHelper.java:84: error: method valueOf in class Enum<E> cannot be applied to given types;
+                  return Enum.valueOf(Class.forName(str), str2);
+                             ^
+    required: Class<T>,String
+    found:    Class<CAP#1>,String
+    reason: inference variable T has incompatible bounds
+      equality constraints: CAP#2
+      upper bounds: Enum<T>
+    where T,E are type-variables:
+      T extends Enum<T> declared in method <T>valueOf(Class<T>,String)
+      E extends Enum<E> declared in class Enum
+    where CAP#1,CAP#2 are fresh type-variables:
+      CAP#1 extends Object from capture of ?
+      CAP#2 extends Object from capture of ?
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\mix\MixScaleTextureProgram.java:12: error: constructor GlassAnimGLProgram in class GlassAnimGLProgram cannot be applied to given types;
+  public class MixScaleTextureProgram extends GlassAnimGLProgram {
+         ^
+    required: Context
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\mix\MixTextureAnimator.java:10: error: constructor GlassAnimatorProgram in class GlassAnimatorProgram cannot be applied to given types;
+  public class MixTextureAnimator extends GlassAnimatorProgram {
+         ^
+    required: GlassAnimGLProgram
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\mix\MixTextureProgram.java:11: error: constructor GlassAnimGLProgram in class GlassAnimGLProgram cannot be applied to given types;
+  public class MixTextureProgram extends GlassAnimGLProgram {
+         ^
+    required: Context
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\zoomblur\ZoomBlurAnimatorProgram.java:6: error: constructor GlassAnimatorProgram in class GlassAnimatorProgram cannot be applied to given types;
+  public class ZoomBlurAnimatorProgram extends GlassAnimatorProgram {
+         ^
+    required: GlassAnimGLProgram
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\zoomblur\ZoomBlurAnimGLProgram.java:7: error: constructor GlassAnimGLProgram in class GlassAnimGLProgram cannot be applied to given types;
+  public class ZoomBlurAnimGLProgram extends GlassAnimGLProgram {
+         ^
+    required: Context
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\CalculateWorker.java:297: error: no suitable method found for createBitmap(BitmapCreator,int,int,Config,boolean,boolean)
+                  this.rectBitmap = BitmapCreator.createBitmap(bitmapCreator, width2, height2, config, wideColorGamutManager.isWideColorBitmap(depthVideoParam4 != null ? depthVideoParam4.getBitmap() : null), false);
+                                                 ^
+      method BitmapCreator.createBitmap(Bitmap,int,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method BitmapCreator.createBitmap(Bitmap,int,int,int,int,Matrix,boolean) is not applicable
+        (actual and formal argument lists differ in length)
+      method BitmapCreator.createBitmap(int,int,Config,boolean,boolean) is not applicable
+        (actual and formal argument lists differ in length)
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\EasternArtBStyleEditor$createDrawableAdapter$1.java:91: error: no suitable method found for updateLayout(PopupLayerView,<null>)
+                  PopupLayerView.updateLayout(popupLayerView, null);
+                                ^
+      method PopupLayerView.updateLayout(PopupConfig) is not applicable
+        (actual and formal argument lists differ in length)
+      method PopupLayerView.updateLayout(View,View,PopupConfig) is not applicable
+        (actual and formal argument lists differ in length)
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\EasternArtCStyleEditor$createDrawableAdapter$1.java:120: error: no suitable method found for updateLayout(PopupLayerView,<null>)
+                  PopupLayerView.updateLayout(popupLayerView, null);
+                                ^
+      method PopupLayerView.updateLayout(PopupConfig) is not applicable
+        (actual and formal argument lists differ in length)
+      method PopupLayerView.updateLayout(View,View,PopupConfig) is not applicable
+        (actual and formal argument lists differ in length)
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\MagazineAStyleEditor$createDrawableAdapter$1.java:114: error: no suitable method found for updateLayout(PopupLayerView,<null>)
+                  PopupLayerView.updateLayout(popupLayerView, null);
+                                ^
+      method PopupLayerView.updateLayout(PopupConfig) is not applicable
+        (actual and formal argument lists differ in length)
+      method PopupLayerView.updateLayout(View,View,PopupConfig) is not applicable
+        (actual and formal argument lists differ in length)
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\OversizeAStyleEditor$createDrawableAdapter$1.java:76: error: no suitable method found for updateLayout(PopupLayerView,<null>)
+                  PopupLayerView.updateLayout(popupLayerView, null);
+                                ^
+      method PopupLayerView.updateLayout(PopupConfig) is not applicable
+        (actual and formal argument lists differ in length)
+      method PopupLayerView.updateLayout(View,View,PopupConfig) is not applicable
+        (actual and formal argument lists differ in length)
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\Debouncer.java:41: error: not an enclosing class: Function0
+                  Function0.this.invoke();
+                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\track\TrackHelper.java:282: error: not an enclosing class: TemplateItemBean
+                  TrackHelper.trackDeleteHistoryTemplate$lambda$19(TemplateItemBean.this, i, context);
+                                                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\track\TrackHelper.java:762: error: not an enclosing class: AodTrackMapData
+                  TrackHelper.trackApplyWallpaper$lambda$37(AodTrackMapData.this, type, source, i, resourceType, category, context);
+                                                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\ClockTemplateItemViewHolder.java:50: error: not an enclosing class: Function2
+                  ClockTemplateItemViewHolder.bindTemplateItemView$lambda$0(Function2.this, clockTemplateItem, i, view);
+                                                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\viewmodel\EditHistoryViewModel$loadHistoryData$1.java:121: error: not an enclosing class: EditHistoryViewModel
+                      EditHistoryViewModel$loadHistoryData$1.invokeSuspend$lambda$1(EditHistoryViewModel.this, (List) obj2);
+                                                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\utils\FontUtils.java:70: error: not an enclosing class: Function1
+                              miSans$lambda$0 = FontUtils.Companion.getMiSans$lambda$0(Function1.this, obj);
+                                                                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\ClockTemplatesViewHolder.java:67: error: cannot assign a value to final variable i
+                  i = -1;
+                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\ClockTemplatesViewHolder.java:72: error: cannot assign a value to final variable i
+                  i++;
+                  ^
+  Note: Recompile with -Xlint:deprecation for details.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\ElementGroup.java:367: error: cannot find symbol
+          this.mTouched = onTouch;
+                          ^
+    symbol:   variable onTouch
+    location: class ElementGroup
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\ElementGroup.java:368: error: cannot find symbol
+          return onTouch;
+                 ^
+    symbol:   variable onTouch
+    location: class ElementGroup
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\animation\BaseAnimation.java:191: error: cannot find symbol
+          this.mHasName = !TextUtils.isEmpty(r0);
+                                             ^
+    symbol:   variable r0
+    location: class BaseAnimation
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\animation\BaseAnimation.java:215: error: cannot find symbol
+              this.mRealTimeRange = this.mItems.get(r8.size() - 2).mTime;
+                                                    ^
+    symbol:   variable r8
+    location: class BaseAnimation
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\ImageScreenElement.java:547: error: cannot find symbol
+                      this.mMeshVertsScale[i] = scale(r5[i]);
+                                                      ^
+    symbol:   variable r5
+    location: class ImageScreenElement
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\FramerateController.java:135: error: cannot find symbol
+                          requestFramerate(r9.mFramerate);
+                                           ^
+    symbol:   variable r9
+    location: class FramerateController
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\GestureSlideUpHelper.java:93: error: cannot find symbol
+              if (gestureSlideUpCallbackStack == null || !(!r2.isEmpty())) {
+                                                            ^
+    symbol:   variable r2
+    location: class GestureSlideUpHelper
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\GestureSlideUpHelper.java:140: error: cannot find symbol
+                  if (gestureSlideUpCallbackStack == null || !(!r3.isEmpty()) || weakReference == null || (gestureSlideUpCallback2 = (GestureSlideUpCallback) weakReference.get()) == null || gestureSlideUpCallback2.isAvailable()) {
+                                                                ^
+    symbol:   variable r3
+    location: class GestureSlideUpHelper
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\ImageWallpaperRenderer.java:101: error: cannot find symbol
+                              if (r1.getWidth() / this.mBitmap.getHeight() != this.mDimensions.width() / this.mDimensions.height()) {
+                                  ^
+    symbol:   variable r1
+    location: class WallpaperTexture
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\HierarchyImageView.java:153: error: cannot find symbol
+              float sqrt = (float) Math.sqrt(r1.getMAX_BITMAP_BYTE_COUNT() / bitmap.getByteCount());
+                                             ^
+    symbol:   variable r1
+    location: class HierarchyImageView
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\WallpaperController.java:493: error: cannot find symbol
+          if (this._supportPreviewEffectList != null && (!r0.isEmpty())) {
+                                                          ^
+    symbol:   variable r0
+    location: class WallpaperController
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\FontSelectAdapter.java:36: error: cannot find symbol
+          super(r0);
+                ^
+    symbol:   variable r0
+    location: class FontSelectAdapter
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\gemini\GetEditorState.java:169: error: cannot find symbol
+          for (Map.Entry entry : (Set<Map.Entry>) map.entrySet()) {
+                                  ^
+    symbol:   class Set
+    location: class GetEditorState
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\gemini\GetEditorState.java:172: error: cannot find symbol
+          for (Map.Entry entry2 : (Set<Map.Entry>) map2.entrySet()) {
+                                   ^
+    symbol:   class Set
+    location: class GetEditorState
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:780: error: cannot find symbol
+          boolean z = getContext() != null ? !DeviceUtil.INSTANCE.isFullScreenGestureNav(r1) : false;
+                                                                                         ^
+    symbol:   variable r1
+    location: class HistoryFragment
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:1152: error: cannot find symbol
+          boolean z = getContext() != null ? !DeviceUtil.INSTANCE.isFullScreenGestureNav(r0) : false;
+                                                                                         ^
+    symbol:   variable r0
+    location: class HistoryFragment
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\transformer\PagerMarginTransformer.java:57: error: cannot find symbol
+          this(r0);
+               ^
+    symbol:   variable r0
+    location: class PagerMarginTransformer
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsPagerMarginTransformer.java:65: error: cannot find symbol
+          float provideSettingsTemplateSpacing = width - settingsResourceProvider.provideSettingsTemplateSpacing(r3);
+                                                                                                                 ^
+    symbol:   variable r3
+    location: class SettingsPagerMarginTransformer
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateAdapter.java:37: error: cannot find symbol
+              return r0.hashCode();
+                     ^
+    symbol:   variable r0
+    location: class SettingsTemplateAdapter
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\TemplateHistoryViewHolder.java:49: error: cannot find symbol
+          this.previewWidth = (int) (settingsResourceProvider.provideTemplateContainerWidth(r7) * 0.8d);
+                                                                                            ^
+    symbol:   variable r7
+    location: class TemplateHistoryViewHolder
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\TemplateHistoryViewHolder.java:51: error: cannot find symbol
+          this.previewHeight = (int) (settingsResourceProvider.provideTemplateContainerHeight(r7) * 0.8d);
+                                                                                              ^
+    symbol:   variable r7
+    location: class TemplateHistoryViewHolder
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\TemplateRadiusAnimationListener.java:89: error: cannot find symbol
+              fArr[i] = (z ? this.radii[i] : this.radius) + ((float) ((Math.abs(d - d2) / Math.abs(d2 - d3)) * ((z ? this.radius : this.radii[i]) - r4)));
+                                                                                                                                                    ^
+    symbol:   variable r4
+    location: class TemplateRadiusAnimationListener
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\BaseTextView.java:212: error: cannot find symbol
+          return Math.round(r1.getResources().getDimensionPixelSize(i) * VerticalTextViewUtils.calculateScale(getContext().getApplicationContext() == null ? getContext() : getContext().getApplicationContext()));
+                            ^
+    symbol:   variable r1
+    location: class BaseTextView
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\LargeIconConfigFile.java:58: error: cannot find symbol
+              for (String str2 : (Set<String>) hashMap.keySet()) {
+                                  ^
+    symbol:   class Set
+    location: class LargeIconConfigFile
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\data\BaseFunctions.java:344: error: cannot find symbol
+                  return expressionArr[0].evaluateStr() == null ? BaseStyleSelectView.COLLAPSE_SLIDE_VALUE : r10.length();
+                                                                                                             ^
+    symbol:   variable r10
+    location: class BaseFunctions
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\data\RootExpression.java:42: error: cannot find symbol
+              return this.mIsNumber ? this.mIndex : (-r1) - 1;
+                                                      ^
+    symbol:   variable r1
+    location: class VarVersion
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\AdvancedSlider.java:333: error: cannot find symbol
+              return (long) (this.mTotalDistance * this.mInterpolator.get(j / r0));
+                                                                              ^
+    symbol:   variable r0
+    location: class AdvancedSlider.InterpolatorController
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\AdvancedSlider.java:533: error: cannot find symbol
+              int i2 = AnonymousClass1.$SwitchMap$com$miui$maml$elements$AdvancedSlider$State[state.ordinal()];
+                                      ^
+    symbol:   variable $SwitchMap$com$miui$maml$elements$AdvancedSlider$State
+    location: class AnonymousClass1
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\AdvancedSlider.java:587: error: cannot find symbol
+              int[] iArr = AnonymousClass1.$SwitchMap$com$miui$maml$elements$AdvancedSlider$State;
+                                          ^
+    symbol:   variable $SwitchMap$com$miui$maml$elements$AdvancedSlider$State
+    location: class AnonymousClass1
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\AdvancedSlider.java:672: error: cannot find symbol
+              int i = AnonymousClass1.$SwitchMap$com$miui$maml$elements$AdvancedSlider$State[state2.ordinal()];
+                                     ^
+    symbol:   variable $SwitchMap$com$miui$maml$elements$AdvancedSlider$State
+    location: class AnonymousClass1
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\AdvancedSlider.java:1006: error: cannot find symbol
+              if (AnonymousClass1.$SwitchMap$com$miui$maml$elements$AdvancedSlider$State[state2.ordinal()] == 3) {
+                                 ^
+    symbol:   variable $SwitchMap$com$miui$maml$elements$AdvancedSlider$State
+    location: class AnonymousClass1
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\widget\SpectrumVisualizer.java:149: error: cannot find symbol
+          this.INDEX_SCALE_FACTOR = (float) Math.log(r9 / 3);
+                                                     ^
+    symbol:   variable r9
+    location: class SpectrumVisualizer
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\MamlMediaDataSource.java:128: error: cannot find symbol
+              throw th;
+                    ^
+    symbol:   variable th
+    location: class MamlMediaDataSource
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\FolderResourceLoader.java:70: error: cannot find symbol
+                  e = e2;
+                  ^
+    symbol:   variable e
+    location: class FolderResourceLoader
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\LargeIconResourceLoader.java:47: error: cannot find symbol
+                  e = e2;
+                  ^
+    symbol:   variable e
+    location: class LargeIconResourceLoader
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\material\utils\PartRectColorUtils.java:400: error: cannot find symbol
+          for (Map.Entry entry : (Set<Map.Entry>) map.entrySet()) {
+                                  ^
+    symbol:   class Set
+    location: class PartRectColorUtils
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\guass\UpSamplingAnimGLProgram.java:80: error: cannot find symbol
+              GLES30.glUniform2f(this.mUpSamplingAnimGLWallpaper.uResolution, r0.getWidth(), this.mFBO1.getHeight());
+                                                                              ^
+    symbol:   variable r0
+    location: class UpSamplingAnimGLProgram
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\mix\MixScaleTextureProgram.java:91: error: cannot find symbol
+          float width = r0.getWidth() / this.mBitmap.getHeight();
+                        ^
+    symbol:   variable r0
+    location: class MixScaleTextureProgram
+  Note: Recompile with -Xlint:unchecked for details.
+  Note: Some input files use or override a deprecated API.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\FloorViewHolder.java:156: error: method does not override or implement a method from a supertype
+      @Override // com.miui.keyguard.editor.homepage.view.adapter.BaseViewHolder
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\BaseAdapter.java:109: error: method does not override or implement a method from a supertype
+      @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\CustomButtonView.java:48: error: method does not override or implement a method from a supertype
+      @Override // android.view.View
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\guidance\GuidanceAdapter.java:73: error: method does not override or implement a method from a supertype
+      @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\BlankViewHolder.java:23: error: method does not override or implement a method from a supertype
+      @Override // com.miui.keyguard.editor.homepage.view.adapter.BaseViewHolder
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\FontFilterColorAdapter.java:77: error: method does not override or implement a method from a supertype
+      @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\FontFilterTitleAdapter.java:64: error: method does not override or implement a method from a supertype
+      @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\MyFloorViewHolder.java:63: error: method does not override or implement a method from a supertype
+      @Override // com.miui.keyguard.editor.homepage.view.adapter.BaseViewHolder
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsNegativeViewHolder.java:84: error: method does not override or implement a method from a supertype
+      @Override // com.miui.keyguard.editor.homepage.view.adapter.BaseViewHolder
+      ^
+  Note: Some input files use unchecked or unsafe operations.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment$deleteTemplates$1$1.java:196: error: cannot find symbol
+              return Boxing.boxBoolean(TemplateApi.DefaultImpls.deleteHistoryTemplate(TemplateApi.Companion.getInstance(context), history, false, false));
+                                                               ^
+    symbol:   method deleteHistoryTemplate(TemplateApi,TemplateHistoryConfig,boolean,boolean)
+    location: class DefaultImpls
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\track\TrackerUtil.java:1226: error: cannot find symbol
+          List historyTemplates$default = TemplateApi.DefaultImpls.getHistoryTemplates(TemplateApi.Companion.getInstance(context), false);
+                                                                  ^
+    symbol:   method getHistoryTemplates(TemplateApi,boolean)
+    location: class DefaultImpls
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\CustomButtonView.java:49: error: getWidth() in CustomButtonView cannot override getWidth() in View
+      public final float getWidth() {
+                         ^
+    overridden method is final
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\widget\SpectrumVisualizer.java:289: error: Alternatives in a multi-catch statement cannot be related by subclassing
+          } catch (IllegalStateException | RuntimeException unused) {
+                                           ^
+    Alternative IllegalStateException is a subclass of alternative RuntimeException
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\EditorDialogNoTitleBarView.java:48: error: incomparable types: int and boolean
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\StyleSelectorView.java:24: error: incomparable types: int and boolean
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\ClassicSelectorContainer.java:27: error: incomparable types: int and boolean
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\HighTextContrastCompatContainer.java:30: error: incomparable types: int and boolean
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateApplyingLayer.java:41: error: incomparable types: int and boolean
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateDeleteLayer.java:60: error: incomparable types: int and boolean
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AlignSelectView.java:31: error: incomparable types: int and boolean
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\SwitchView.java:36: error: incomparable types: int and boolean
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\data\DateTimeVariableUpdater.java:255: error: incomparable types: int and boolean
+                  if (this.mCurrentTime != timeInMillis || this.mTimeFormat != is24HourFormat) {
+                                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\ScreenContext.java:93: error: incompatible types: ObjectFactory cannot be converted to T
+                  t = hashMap.get(str);
+                                 ^
+    where T is a type-variable:
+      T extends ObjectFactory declared in method <T>getObjectFactory(String)
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\data\ContentProviderBinder.java:539: error: incompatible types: Boolean cannot be converted to ContentQueryTask
+              super.onPostExecute((ContentQueryTask) bool);
+                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\EditorDialogNoTitleBarView.java:48: error: incompatible types: bad type in conditional expression
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                           ^
+      int cannot be converted to DefaultConstructorMarker
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\StyleSelectorView.java:24: error: incompatible types: bad type in conditional expression
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                           ^
+      int cannot be converted to DefaultConstructorMarker
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\ClassicSelectorContainer.java:27: error: incompatible types: bad type in conditional expression
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                           ^
+      int cannot be converted to DefaultConstructorMarker
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\view\HighTextContrastCompatContainer.java:30: error: incompatible types: bad type in conditional expression
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                           ^
+      int cannot be converted to DefaultConstructorMarker
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:355: error: incompatible types: Object cannot be converted to TemplateItemBean
+                  for (TemplateItemBean templateItemBean2 : ((FloorItemBean) it.next()).getItems()) {
+                                                                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:993: error: incompatible types: bad type in conditional expression
+                  appCompatImageView3.setImageResource((editHistoryViewModel3 == null || (nightMode2 = editHistoryViewModel3.getNightMode()) == null) ? false : Intrinsics.areEqual(nightMode2.getValue(), Boolean.TRUE) ? R.drawable.kg_icon_history_cancel_dark : R.drawable.kg_icon_history_cancel_light);
+                                                                                                                                                      ^
+      INT#1 cannot be converted to int
+    where INT#1,INT#2 are intersection types:
+      INT#1 extends Object,Serializable,Comparable<? extends INT#2>
+      INT#2 extends Object,Serializable,Comparable<?>
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:998: error: incompatible types: bad type in conditional expression
+                  appCompatImageView4.setImageResource((editHistoryViewModel4 == null || (nightMode = editHistoryViewModel4.getNightMode()) == null) ? false : Intrinsics.areEqual(nightMode.getValue(), Boolean.TRUE) ? R.drawable.kg_icon_history_select_all_dark : R.drawable.kg_icon_history_select_all_light);
+                                                                                                                                                     ^
+      INT#1 cannot be converted to int
+    where INT#1,INT#2 are intersection types:
+      INT#1 extends Object,Serializable,Comparable<? extends INT#2>
+      INT#2 extends Object,Serializable,Comparable<?>
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateApplyingLayer.java:41: error: incompatible types: bad type in conditional expression
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                           ^
+      int cannot be converted to DefaultConstructorMarker
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateDeleteLayer.java:60: error: incompatible types: bad type in conditional expression
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                           ^
+      int cannot be converted to DefaultConstructorMarker
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AlignSelectView.java:31: error: incompatible types: bad type in conditional expression
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                           ^
+      int cannot be converted to DefaultConstructorMarker
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\SwitchView.java:36: error: incompatible types: bad type in conditional expression
+          this(context, null, 2, 0 == true ? 1 : 0);
+                                           ^
+      int cannot be converted to DefaultConstructorMarker
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\utils\FontUtils.java:55: error: incompatible types: <anonymous Function1<String,HashMap<String,Typeface>>> cannot be converted to FontUtils$Companion$getMiSans$1
+                      final FontUtils$Companion$getMiSans$1 fontUtils$Companion$getMiSans$1 = new Function1<String, HashMap<String, Typeface>>() { // from class: com.miui.lockscreeninfo.utils.FontUtils$Companion$getMiSans$1
+                                                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\pag\PagElement.java:353: error: incompatible types: String cannot be converted to PagElement.PagAsyncTask
+              super.onPostExecute((PagAsyncTask) str);
+                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\util\net\CloudCoder.java:70: error: incompatible types: Object cannot be converted to Entry
+              for (Map.Entry entry : new TreeMap(map).entrySet()) {
+                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\opengl\guass\BlurGlassAnimGLProgram.java:217: error: incompatible types: int cannot be converted to boolean
+              z = z2 ? 1 : 0;
+                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiWallpaperManagerCallback.java:14: error: Default is not abstract and does not override abstract method onWallpaperFirstFrameRendered(int) in IMiuiWallpaperManagerCallback
+      public static class Default implements IMiuiWallpaperManagerCallback {
+                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiWallpaperManagerCallback.java:78: error: Proxy is not abstract and does not override abstract method onWallpaperFirstFrameRendered(int) in IMiuiWallpaperManagerCallback
+          public static class Proxy implements IMiuiWallpaperManagerCallback {
+                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\videodownload\IVideoDownloadCallback.java:13: error: Default is not abstract and does not override abstract method onDownloadstatechanged(int,Bundle) in IVideoDownloadCallback
+      public static class Default implements IVideoDownloadCallback {
+                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\videodownload\IVideoDownloadCallback.java:60: error: Proxy is not abstract and does not override abstract method onDownloadstatechanged(int,Bundle) in IVideoDownloadCallback
+          public static class Proxy implements IVideoDownloadCallback {
+                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\style\MagazineCStyleEditor.java:41: error: <anonymous com.miui.keyguard.editor.edit.style.MagazineCStyleEditor$1> is not abstract and does not override abstract method onBindViewHolder(ViewHolder,int) in Adapter
+          StyleSelectorAdapter<Integer> styleSelectorAdapter = new StyleSelectorAdapter<Integer>(list) { // from class: com.miui.keyguard.editor.edit.style.MagazineCStyleEditor$createDrawableAdapter$1
+                                                                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\guidance\GuidanceAdapter.java:20: error: GuidanceAdapter is not abstract and does not override abstract method onBindViewHolder(ViewHolder,int) in Adapter
+  public final class GuidanceAdapter extends RecyclerView.Adapter<GuidanceViewHolder> {
+               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\FontFilterColorAdapter.java:27: error: FontFilterColorAdapter is not abstract and does not override abstract method onBindViewHolder(ViewHolder,int) in Adapter
+  public final class FontFilterColorAdapter extends RecyclerView.Adapter<FilterColorViewHolder> {
+               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\FontFilterTitleAdapter.java:20: error: FontFilterTitleAdapter is not abstract and does not override abstract method onBindViewHolder(ViewHolder,int) in Adapter
+  public final class FontFilterTitleAdapter extends RecyclerView.Adapter<FilterTitleViewHolder> {
+               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateAdapter.java:17: error: SettingsTemplateAdapter is not abstract and does not override abstract method onBindViewHolder(ViewHolder,int) in Adapter
+  public final class SettingsTemplateAdapter extends BaseAdapter<TemplateItemBean, CrossViewPagerCallback> {
+               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\elements\pag\PagElement.java:319: error: <anonymous com.miui.maml.elements.pag.PagElement$2> is not abstract and does not override abstract method onLoad(PAGFile) in LoadListener
+              this.mPagView.setPathAsync(str, new PAGFile.LoadListener() { // from class: com.miui.maml.elements.pag.PagElement$$ExternalSyntheticLambda0
+                                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiKeyguardWallpaperCallback.java:13: error: Default is not abstract and does not override abstract method onRemoteViewChange(RemoteViews,RemoteViews) in IMiuiKeyguardWallpaperCallback
+      public static class Default implements IMiuiKeyguardWallpaperCallback {
+                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiKeyguardWallpaperCallback.java:57: error: Proxy is not abstract and does not override abstract method onRemoteViewChange(RemoteViews,RemoteViews) in IMiuiKeyguardWallpaperCallback
+          public static class Proxy implements IMiuiKeyguardWallpaperCallback {
+                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiWallpaperManagerService.java:28: error: Default is not abstract and does not override abstract method updateVideoWallpaperFrame(int) in IMiuiWallpaperManagerService
+      public static class Default implements IMiuiWallpaperManagerService {
+                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IMiuiWallpaperManagerService.java:590: error: Proxy is not abstract and does not override abstract method updateVideoWallpaperFrame(int) in IMiuiWallpaperManagerService
+          public static class Proxy implements IMiuiWallpaperManagerService {
+                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IRemoteAnimationFinishedCallback.java:11: error: Default is not abstract and does not override abstract method onAnimationFinished() in IRemoteAnimationFinishedCallback
+      public static class Default implements IRemoteAnimationFinishedCallback {
+                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\IRemoteAnimationFinishedCallback.java:53: error: Proxy is not abstract and does not override abstract method onAnimationFinished() in IRemoteAnimationFinishedCallback
+          public static class Proxy implements IRemoteAnimationFinishedCallback {
+                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\keyguard\IMiuiKeyguardWallpaperService.java:12: error: Default is not abstract and does not override abstract method updateKeyguardWallpaperState(boolean) in IMiuiKeyguardWallpaperService
+      public static class Default implements IMiuiKeyguardWallpaperService {
+                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\keyguard\IMiuiKeyguardWallpaperService.java:62: error: Proxy is not abstract and does not override abstract method updateKeyguardWallpaperState(boolean) in IMiuiKeyguardWallpaperService
+          public static class Proxy implements IMiuiKeyguardWallpaperService {
+                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\maml\data\ContentProviderBinder.java:252: error: non-static variable mList cannot be referenced from a static context
+                          ContentProviderBinder.mList.addItems(arrayList);
+                                               ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\KgVisualCheckBox.java:97: error: cannot find symbol
+                          KgVisualCheckBox.this.setChecked(!r1.isChecked());
+                                                            ^
+    symbol: variable r1
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:811: error: cannot find symbol
+                      initView$lambda$30$lambda$25 = HistoryFragment.initView$lambda$30$lambda$25(mHistoryAdapter_delegate$lambda$0, this, ((Integer) obj).intValue(), (View) obj2);
+                                                                                                  ^
+    symbol: variable mHistoryAdapter_delegate$lambda$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment.java:827: error: cannot find symbol
+                      initView$lambda$30$lambda$29 = HistoryFragment.initView$lambda$30$lambda$29(mHistoryAdapter_delegate$lambda$0, this, ((Integer) obj).intValue(), (View) obj2);
+                                                                                                  ^
+    symbol: variable mHistoryAdapter_delegate$lambda$0
+  127 errors
+  4 warnings
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 12s
+15 actionable tasks: 1 executed, 14 up-to-date

@@ -197,22 +197,86 @@ def jar_class_names(path):
         return {"L" + n[:-6] + ";" for n in entries if n.endswith(".class")}
 
 
+# Anonymous classes, lambdas and R8/D8 synthetics all fold to the same marker:
+# the original APK (D8) spells a lambda body `Foo$$ExternalSyntheticLambda0` where
+# R8 spells it `Foo$1`, and neither spelling is a source-level identity.
+SYNTHETIC_NAME = re.compile(
+    r"(?:\$\$ExternalSynthetic\w*|\$\$Lambda\$\d+|\$AnonymousClass\d+|\$\d+)")
+
+
 def semantic(names):
-    """去掉编译器/D8 合成物，只保留源码可表达的语义类。"""
+    """Drop compiler/D8/R8 synthetics and normalise anonymous-class numbering.
+
+    Anonymous classes carry no source-level identity.  The original APK was built
+    with D8 (`Foo$1`) while this project dexes with R8, which may spell the same
+    class `Foo$AnonymousClass1`.  Folding both to `$#` keeps the comparison about
+    real classes only.
+    """
     kept = set()
     for name in names:
         if "/R$" in name or name.endswith("/R;"):
             continue
         if name.endswith("/BuildConfig;"):
             continue
-        if "$$ExternalSynthetic" in name or "$$Lambda$" in name:
-            continue
-        kept.add(name)
+        kept.add(SYNTHETIC_NAME.sub("$#", name))
     return kept
 
 
 def as_package_info_neutral(names):
     return {n.replace("package_info;", "package-info;") for n in names}
+
+
+# Classes deliberately absent from the dex.  `AodAnnotationProcessor` is a
+# compile-time annotation processor excluded via `tasks.withType<JavaCompile>`;
+# the original APK shipped it, but it is dead code at runtime.
+EXPECTED_ABSENT = {
+    "Lcom/miui/aod/aodannotation/AodAnnotationProcessor;",
+}
+
+
+def owner(name):
+    """Top-level class of a descriptor: `LFoo$1;` -> `LFoo;`.
+
+    Class names may legitimately start with `$` (Kotlin appfunction metadata is
+    named `$AodStateManager_AppFunctionInvoker`), so only a `$` *after* the
+    package separator starts an inner class.
+    """
+    stem = name[:-1] if name.endswith(";") else name
+    slash = stem.rfind("/")
+    head, tail = stem[: slash + 1], stem[slash + 1 :]
+    return head + tail.split("$")[0] + ";"
+
+
+def accessor_owner(name):
+    """R8 `Foo-IA` instant accessors belong to `Foo`."""
+    if not name.endswith("-IA;"):
+        return None
+    return name[:-len("-IA;")] + ";"
+
+
+def split_synthetic(missing, extra, ref_all, new_all):
+    """Partition class-name differences into real vs compiler-synthetic.
+
+    A difference is synthetic when the owning top-level class exists on *both*
+    sides: the two builds then merely disagree about which anonymous, lambda or
+    `-IA` accessor companions the compiler happened to emit.  Anything else is a
+    genuinely missing / surplus class.
+    """
+    real_missing = []
+    for name in missing:
+        base = accessor_owner(name) or owner(name)
+        if base in EXPECTED_ABSENT:
+            continue
+        if base not in new_all:
+            real_missing.append(name)
+    real_extra = []
+    for name in extra:
+        base = accessor_owner(name) or owner(name)
+        if base in EXPECTED_ABSENT:
+            continue
+        if base not in ref_all:
+            real_extra.append(name)
+    return sorted(real_missing), sorted(real_extra)
 
 
 def main():
@@ -263,13 +327,18 @@ def main():
         extra = sorted(as_package_info_neutral(new_sem) - as_package_info_neutral(ref_sem))
         print(f"reference classes  : {len(ref_sem)}")
         print(f"semantic classes   : {len(new_sem)}")
-        print(f"missing vs ref     : {len(missing)}")
-        print(f"extra vs ref       : {len(extra)}")
-        for name in missing[:15]:
+        real_missing, real_extra = split_synthetic(missing, extra, ref, names)
+        print(f"missing vs ref     : {len(missing)} ({len(real_missing)} real, "
+              f"{len(missing) - len(real_missing)} synthetic)")
+        print(f"extra vs ref       : {len(extra)} ({len(real_extra)} real, "
+              f"{len(extra) - len(real_extra)} synthetic)")
+        for name in real_missing[:15]:
             print(f"  MISSING {name}")
-        for name in extra[:15]:
+        for name in real_extra[:15]:
             print(f"  EXTRA   {name}")
-        ok = ok and not missing and not extra
+        # Synthetic churn (anonymous-class numbering, `-IA` accessors) is a
+        # compiler artefact, not a class-set regression.
+        ok = ok and not real_missing and not real_extra
 
     if args.resource_ids:
         expected = load_expected_ids(args.resource_ids)

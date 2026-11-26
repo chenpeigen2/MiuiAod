@@ -1,0 +1,1115 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.9.0) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.
+> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :app:checkDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:mergeDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+
+> Task :app:processDebugMainManifest
+package="com.miui.aod" found in source AndroidManifest.xml: D:\code\MiuiAod\MiuiAod\app\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.miui.aod" from the source AndroidManifest.xml: D:\code\MiuiAod\MiuiAod\app\src\main\AndroidManifest.xml.
+D:\code\MiuiAod\MiuiAod\app\src\main\AndroidManifest.xml:46:293-325 Warning:
+	android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
+The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
+
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugResources
+
+> Task :app:compileDebugJavaWithJavac
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$$ExternalSyntheticLambda3.java:10: error: not a statement
+      MiuiClockController.$r8$lambda$-8PjrWcVHYu_YSd1Z9mTysYgQG4(this.f$0, this.f$1);
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$$ExternalSyntheticLambda3.java:10: error: ';' expected
+      MiuiClockController.$r8$lambda$-8PjrWcVHYu_YSd1Z9mTysYgQG4(this.f$0, this.f$1);
+                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$$ExternalSyntheticLambda6.java:9: error: not a statement
+      MiuiClockController.$r8$lambda$nxfqtFmCliL0OBbAk6WIWWZ-zFE(this.f$0);
+                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$$ExternalSyntheticLambda7.java:11: error: not a statement
+      MiuiClockController.$r8$lambda$0fQvnI02SByRtVaIWie-KtVDzhs(this.f$0);
+                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$11$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$11$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$-L-0NVBRNF0HD0ZJQicA98_w-NQ(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$11$$ExternalSyntheticLambda0.java:9: error: not a statement
+      <unrepresentable>.$r8$lambda$-L-0NVBRNF0HD0ZJQicA98_w-NQ(this.f$0);
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$11$$ExternalSyntheticLambda0.java:9: error: ';' expected
+      <unrepresentable>.$r8$lambda$-L-0NVBRNF0HD0ZJQicA98_w-NQ(this.f$0);
+                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$11$$ExternalSyntheticLambda0.java:9: error: not a statement
+      <unrepresentable>.$r8$lambda$-L-0NVBRNF0HD0ZJQicA98_w-NQ(this.f$0);
+                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$12$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$12$$ExternalSyntheticLambda0.java:10: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$PfJTPfJX6uzNxv6wdQXpDNP8gwY(this.f$0, this.f$1);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$13$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$13$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$RFXJTx9T5cvJJQ3Ati8oV4rFA98(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$2$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$2$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$grxj0Zci_TwwH4THX-0-Y0KLdAw(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$2$$ExternalSyntheticLambda0.java:9: error: not a statement
+      <unrepresentable>.$r8$lambda$grxj0Zci_TwwH4THX-0-Y0KLdAw(this.f$0);
+                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$3$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$3$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$hLXm4KOODzvMh3E-cApQYdoLR7w(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$3$$ExternalSyntheticLambda0.java:9: error: not a statement
+      <unrepresentable>.$r8$lambda$hLXm4KOODzvMh3E-cApQYdoLR7w(this.f$0);
+                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$4$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$4$$ExternalSyntheticLambda0.java:11: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$wBxgIicrE7sXs7kbFThljmYIs1I(this.f$0, this.f$1, this.f$2);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$4$$ExternalSyntheticLambda1.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$4$$ExternalSyntheticLambda1.java:11: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$XetduBGZ5sC6lDgWemqtqNq6eoM(this.f$0, this.f$1, this.f$2);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$8$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$8$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$l-nrAgWtMv_gvyh_3u1OTTZMrqI(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$8$$ExternalSyntheticLambda0.java:9: error: not a statement
+      <unrepresentable>.$r8$lambda$l-nrAgWtMv_gvyh_3u1OTTZMrqI(this.f$0);
+                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiDualClock$$ExternalSyntheticLambda0.java:9: error: not a statement
+      MiuiDualClock.$r8$lambda$xh2gEaYmBqKr-TQz10unT2rY1H0(this.f$0, var1);
+                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiDualClock$$ExternalSyntheticLambda1.java:9: error: not a statement
+      MiuiDualClock.$r8$lambda$Wh-O7bJNuu4Q43z9Hej6EIqn6Rc(this.f$0, var1);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:1: error: ';' expected
+package com.miui.keyguard.editor.data.preset
+                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:3: error: ';' expected
+import kotlin.coroutines.Continuation
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:4: error: ';' expected
+import kotlin.coroutines.jvm.internal.DebugMetadata
+                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:5: error: ';' expected
+import kotlin.coroutines.jvm.internal.SuspendLambda
+                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:6: error: ';' expected
+import kotlin.jvm.functions.Function2
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:7: error: ';' expected
+import kotlin.jvm.internal.SourceDebugExtension
+                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:8: error: ';' expected
+import kotlinx.coroutines.CoroutineScope
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:10: error: illegal start of expression
+@DebugMetadata(c = "com.miui.keyguard.editor.data.preset.FontFilterSelectInfo$resetAllModifyColor$1", f = "FontFilter.kt", l = [2261], m = "invokeSuspend")
+                                                                                                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:13: error: class, interface, enum, or record expected
+internal class `FontFilterSelectInfo$resetAllModifyColor$1` : SuspendLambda, Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:13: error: illegal character: '`'
+internal class `FontFilterSelectInfo$resetAllModifyColor$1` : SuspendLambda, Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:13: error: illegal character: '`'
+internal class `FontFilterSelectInfo$resetAllModifyColor$1` : SuspendLambda, Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:13: error: class, interface, enum, or record expected
+internal class `FontFilterSelectInfo$resetAllModifyColor$1` : SuspendLambda, Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+                                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:14: error: implicitly declared classes are not supported in -source 17
+   open public int I$0;
+               ^
+  (use -source 25 or higher to enable implicitly declared classes)
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:15: error: class, interface, enum, or record expected
+   open public int I$1;
+   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:16: error: class, interface, enum, or record expected
+   open public long J$0;
+   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:17: error: class, interface, enum, or record expected
+   open public Object L$0;
+   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:18: error: class, interface, enum, or record expected
+   open public Object L$1;
+   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:19: error: class, interface, enum, or record expected
+   open public Object L$2;
+   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:20: error: class, interface, enum, or record expected
+   open public int label;
+   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:23: error: illegal character: '`'
+   fun `FontFilterSelectInfo$resetAllModifyColor$1`(var1: FontFilterSelectInfo, var2: Continuation) {
+       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:23: error: illegal character: '`'
+   fun `FontFilterSelectInfo$resetAllModifyColor$1`(var1: FontFilterSelectInfo, var2: Continuation) {
+                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:25: error: class, interface, enum, or record expected
+      this.this$0 = var1;
+      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:26: error: class, interface, enum, or record expected
+   }
+   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:28: error: <identifier> expected
+   override final fun create(var1: Any, var2: Continuation): Continuation {
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:32: error: <identifier> expected
+   fun invoke(var1: CoroutineScope, var2: Continuation): Any {
+                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:33: error: ')' expected
+      return (this.create(var1, var2) as FontFilterSelectInfo$resetAllModifyColor$1).invokeSuspend(Unit.INSTANCE);
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:33: error: ';' expected
+      return (this.create(var1, var2) as FontFilterSelectInfo$resetAllModifyColor$1).invokeSuspend(Unit.INSTANCE);
+                                                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:35: error: class, interface, enum, or record expected
+}
+^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:1: error: compact source file should not have package declaration
+package com.miui.keyguard.editor.data.preset
+^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda17.java:15: error: ';' expected
+      return TemplateApiImpl.$r8$lambda$uqQghjGnhr-3RMN-3pF1qmGhs4o(this.f$0, this.f$1, this.f$2, this.f$3, (WallpaperInfo)var1);
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda17.java:15: error: not a statement
+      return TemplateApiImpl.$r8$lambda$uqQghjGnhr-3RMN-3pF1qmGhs4o(this.f$0, this.f$1, this.f$2, this.f$3, (WallpaperInfo)var1);
+                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda17.java:15: error: ';' expected
+      return TemplateApiImpl.$r8$lambda$uqQghjGnhr-3RMN-3pF1qmGhs4o(this.f$0, this.f$1, this.f$2, this.f$3, (WallpaperInfo)var1);
+                                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda25.java:19: error: not a statement
+      TemplateApiImpl.$r8$lambda$4gQD-jlce0p3kqsVg0g_Bkv28fY(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, this.f$5, this.f$6);
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda7.java:17: error: ';' expected
+      return TemplateApiImpl.$r8$lambda$QNqA-qpTWJI-8BT5W5C9-E0SXWo(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda7.java:17: error: not a statement
+      return TemplateApiImpl.$r8$lambda$QNqA-qpTWJI-8BT5W5C9-E0SXWo(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda0.java:12: error: not a statement
+      AllInOneTemplateView.$r8$lambda$wiHEc43-9hpE6oUwE-Y0xI4tgyI(this.f$0, this.f$1);
+                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda0.java:12: error: ';' expected
+      AllInOneTemplateView.$r8$lambda$wiHEc43-9hpE6oUwE-Y0xI4tgyI(this.f$0, this.f$1);
+                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda0.java:12: error: not a statement
+      AllInOneTemplateView.$r8$lambda$wiHEc43-9hpE6oUwE-Y0xI4tgyI(this.f$0, this.f$1);
+                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda1.java:13: error: not a statement
+      AllInOneTemplateView.$r8$lambda$fU4mTfsyv3p4T-zBph3z3Jv_acM(this.f$0, var1);
+                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda10.java:14: error: not a statement
+      AllInOneTemplateView.$r8$lambda$QArX65B1wcMdyIj-TB8YK-o1YlA(this.f$0, this.f$1, var1, var2);
+                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda11.java:9: error: not a statement
+      AllInOneTemplateView.$r8$lambda$hlFB7AjTtqdgDsG6WzEAgR-Y4xc(this.f$0);
+                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\BaseClockView$$ExternalSyntheticLambda3.java:13: error: not a statement
+      BaseClockView.$r8$lambda$ZIT2pdvC86VyMVZsd7LkhZz-hYo(this.f$0, this.f$1);
+                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\BaseClockView$$ExternalSyntheticLambda4.java:15: error: not a statement
+      BaseClockView.$r8$lambda$3lDcd6o1Ak1ukuSASiyksPI_U-s(this.f$0, this.f$1, this.f$2);
+                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView$$ExternalSyntheticLambda1.java:12: error: not a statement
+      EffectsTemplateView.$r8$lambda$ZT5T5Hvk-wHllK8ApX0y4YdysHE(this.f$0, var1);
+                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView$$ExternalSyntheticLambda10.java:12: error: not a statement
+      EffectsTemplateView.$r8$lambda$n6Y-ZejTAoAmO6okAMIwLeljhOw(this.f$0, var1);
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView$$ExternalSyntheticLambda5.java:12: error: not a statement
+      EffectsTemplateView.$r8$lambda$IHs-asN7GtpATy8AGLYAYft9iS4(this.f$0, this.f$1);
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView$onEdited$9$$ExternalSyntheticLambda0.java:13: error: illegal start of expression
+      return <unrepresentable>.$r8$lambda$dbcfV8CaMx3U4bP6800YgmyZOec(this.f$0, this.f$1);
+                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView$updateAiGenerateBtnStatus$1$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$wj1RuPVSiDXFtBiQJCeTp_c1qRs(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FunctionButtonBar$$ExternalSyntheticLambda3.java:11: error: ';' expected
+      return FunctionButtonBar.$r8$lambda$fsT4jO6dZ--Aiis4X5RpL1gIyic(this.f$0);
+                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\HomeTemplateView$$ExternalSyntheticLambda0.java:12: error: not a statement
+      HomeTemplateView.$r8$lambda$sWiph-gomH3cBmR34FGRv0Nu10w(this.f$0, var1);
+                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\HomeTemplateView$$ExternalSyntheticLambda4.java:12: error: not a statement
+      HomeTemplateView.$r8$lambda$hHv59Z229k-BWKG-EvogfGEie6Q(this.f$0, var1);
+                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$$ExternalSyntheticLambda1.java:18: error: not a statement
+      TemplateApplier.$r8$lambda$let8hjXOijt67I-8XoHy7pLUSZ0(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, var1, var2);
+                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$$ExternalSyntheticLambda1.java:18: error: ';' expected
+      TemplateApplier.$r8$lambda$let8hjXOijt67I-8XoHy7pLUSZ0(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, var1, var2);
+                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$$ExternalSyntheticLambda5.java:14: error: not a statement
+      TemplateApplier.$r8$lambda$1qRgK-GZIXyIeVyqI5PygiatYrU(this.f$0, this.f$1, var1, var2);
+                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$onApplyTemplate$applyJob$1$$ExternalSyntheticLambda0.java:14: error: illegal start of expression
+      return <unrepresentable>.$r8$lambda$Hy5RuP7uT9yblQtxcjTqeFcraHA(this.f$0, this.f$1, this.f$2);
+                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$onApplyTemplate$applyJob$1$$ExternalSyntheticLambda1.java:12: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$I2qK1tBSD6s3QUi5JUmSY0U-ShQ(this.f$0, (Unit)var1);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$onApplyTemplate$applyJob$1$$ExternalSyntheticLambda1.java:12: error: not a statement
+      <unrepresentable>.$r8$lambda$I2qK1tBSD6s3QUi5JUmSY0U-ShQ(this.f$0, (Unit)var1);
+                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$showDialogIfGalleryAvailable$1$1$$ExternalSyntheticLambda0.java:18: error: illegal start of expression
+      return <unrepresentable>.$r8$lambda$ESrELQviFWu0mUkdKJfHnFGsbSQ(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, (DialogInterface)var1, (Integer)var2);
+                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$showDialogIfGalleryAvailable$1$1$$ExternalSyntheticLambda1.java:12: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$8C_nhBl-EGaNLFWi5LY8wB4fbHM(this.f$0, var1);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$showDialogIfGalleryAvailable$1$1$$ExternalSyntheticLambda1.java:12: error: not a statement
+      <unrepresentable>.$r8$lambda$8C_nhBl-EGaNLFWi5LY8wB4fbHM(this.f$0, var1);
+                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\WallpaperEditor$$ExternalSyntheticLambda2.java:10: error: not a statement
+      WallpaperEditor.$r8$lambda$ccYUhC3R_ZPOjoIfB01-LKvGGio(var1, var2);
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView$$ExternalSyntheticLambda0.java:10: error: not a statement
+      CombinedWallpaperView.$r8$lambda$eUcU_-IkUOH7EPWI-LrOezijkcw(this.f$0);
+                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView$$ExternalSyntheticLambda10.java:9: error: ';' expected
+      CombinedWallpaperView.$r8$lambda$yQT4F5syLf--tQBlZcRGqkZmXAQ(this.f$0);
+                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView$$ExternalSyntheticLambda5.java:13: error: not a statement
+      CombinedWallpaperView.$r8$lambda$CrvoWn57w76eRrZ-dElUvN9z-nQ(this.f$0, this.f$1);
+                                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView$$ExternalSyntheticLambda9.java:9: error: not a statement
+      CombinedWallpaperView.$r8$lambda$pW6M0RDZlKEG1_Kffm-kk-AHxhM(this.f$0);
+                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$$ExternalSyntheticLambda1.java:9: error: not a statement
+      GLTextureView.$r8$lambda$2FqNM_lWzWqtZSh5BNvCiL-XKxM(this.f$0);
+                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$$ExternalSyntheticLambda4.java:10: error: not a statement
+      GLTextureView.$r8$lambda$RVIcuxiqY-5lFVNQ2MKI0MeeEm4(this.f$0, this.f$1);
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$$ExternalSyntheticLambda4.java:10: error: ';' expected
+      GLTextureView.$r8$lambda$RVIcuxiqY-5lFVNQ2MKI0MeeEm4(this.f$0, this.f$1);
+                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$3$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$3$$ExternalSyntheticLambda0.java:10: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$CLH1rTtoa-foIuNdFauBreRDsG0(this.f$0, this.f$1);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$3$$ExternalSyntheticLambda0.java:10: error: not a statement
+      <unrepresentable>.$r8$lambda$CLH1rTtoa-foIuNdFauBreRDsG0(this.f$0, this.f$1);
+                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment$$ExternalSyntheticLambda17.java:12: error: not a statement
+      HistoryFragment.$r8$lambda$Y4fNrGCnHfrqwMjE-jEqljEVs4c(this.f$0, var1, var2);
+                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$$ExternalSyntheticLambda1.java:9: error: not a statement
+      MainFragment.$r8$lambda$vg55isjhHgbwGN9795Yu5-c4rNg(this.f$0);
+                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$$ExternalSyntheticLambda13.java:12: error: not a statement
+      MainFragment.$r8$lambda$9uUe3wV-e2FvcF1E7Seocljgx58(this.f$0, (List)var1);
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$$ExternalSyntheticLambda15.java:12: error: not a statement
+      MainFragment.$r8$lambda$x9RbqJxOEHcIea0whJP7Rrz-2jE(this.f$0, this.f$1);
+                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$$ExternalSyntheticLambda15.java:12: error: ';' expected
+      MainFragment.$r8$lambda$x9RbqJxOEHcIea0whJP7Rrz-2jE(this.f$0, this.f$1);
+                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$$ExternalSyntheticLambda5.java:21: error: not a statement
+      MainFragment.$r8$lambda$z_0uIXSWxUgk9vZ-tCEVK6EIFrE(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, this.f$5, this.f$6, this.f$7, this.f$8, var1, var2);
+                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$loadAllData$1$1$$ExternalSyntheticLambda0.java:13: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$ocpfKrJ7CJkX6mLl7MErHLnimSY(this.f$0, (List)var1);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$reloadAllData$1$1$$ExternalSyntheticLambda0.java:13: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$gUfZBt_bFKKJ55qy4JTMPCckLuk(this.f$0, (List)var1);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$$ExternalSyntheticLambda1.java:19: error: not a statement
+      TemplateApplyController.$r8$lambda$JSKogI6qKhCYZhYOkzl-AOG4G8U(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, this.f$5, this.f$6, var1, var2);
+                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$$ExternalSyntheticLambda13.java:13: error: ';' expected
+      return TemplateApplyController.$r8$lambda$vOLTmiA7JNT_mqOJKyTl-5XsZhI(this.f$0, this.f$1);
+                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$$ExternalSyntheticLambda15.java:22: error: not a statement
+      TemplateApplyController.$r8$lambda$toAf5-MPEytvf9sLWiYHDa0pe4s(
+                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$$ExternalSyntheticLambda16.java:15: error: ';' expected
+      return TemplateApplyController.$r8$lambda$Ou5NiK90NeFrSHB5Mopdh-8Gd8Q(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$$ExternalSyntheticLambda19.java:19: error: not a statement
+      TemplateApplyController.$r8$lambda$DWFAqUQFbEFfBWe-Dbf3dmDYZVc(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, this.f$5, var1, var2);
+                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$screenshotWithCurrentPreview$1$$ExternalSyntheticLambda0.java:17: error: illegal start of expression
+      return <unrepresentable>.$r8$lambda$Qz-cXNZQ7hySizbkEF5z_ocOKmo(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, (Screenshots)var1);
+                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$screenshotWithCurrentPreview$1$$ExternalSyntheticLambda0.java:17: error: not a statement
+      return <unrepresentable>.$r8$lambda$Qz-cXNZQ7hySizbkEF5z_ocOKmo(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, (Screenshots)var1);
+                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\BaseItemViewHolder$$ExternalSyntheticLambda1.java:12: error: not a statement
+      BaseItemViewHolder.$r8$lambda$1YT6XvMgUy1CMtlX-fHX7QvILfM(this.f$0, var1);
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\BaseItemViewHolder$$ExternalSyntheticLambda2.java:12: error: not a statement
+      BaseItemViewHolder.$r8$lambda$ShJsotE4J0w8RK-zTg6fKGlC8Hw(this.f$0, var1);
+                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\BaseItemViewHolder$$ExternalSyntheticLambda3.java:10: error: not a statement
+      BaseItemViewHolder.$r8$lambda$3vGkOXKas6vYnAc1b-J4-Fw70XE(var1, var2);
+                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\DeviceScreenshotHelper$$ExternalSyntheticLambda6.java:12: error: not a statement
+      DeviceScreenshotHelper.$r8$lambda$VIy0JeVJiv8xOl-OdXz46mAlMgQ(this.f$0, this.f$1);
+                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\ViewUtil$$ExternalSyntheticLambda0.java:15: error: not a statement
+      ViewUtil.$r8$lambda$q7wF-ndL_Dh-8uvnC3gebdsA1Fs(this.f$0, this.f$1, this.f$2, var1);
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\ViewUtil$$ExternalSyntheticLambda0.java:15: error: ';' expected
+      ViewUtil.$r8$lambda$q7wF-ndL_Dh-8uvnC3gebdsA1Fs(this.f$0, this.f$1, this.f$2, var1);
+                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\ViewUtil$$ExternalSyntheticLambda3.java:15: error: not a statement
+      ViewUtil.$r8$lambda$8XP6wdvcflLM7T6uCVy9-9cTJd8(this.f$0, this.f$1, this.f$2);
+                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\ViewUtil$$ExternalSyntheticLambda3.java:15: error: ';' expected
+      ViewUtil.$r8$lambda$8XP6wdvcflLM7T6uCVy9-9cTJd8(this.f$0, this.f$1, this.f$2);
+                                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda10.java:10: error: not a statement
+      FontFilterView.$r8$lambda$tRLUDFouB40CleqkfG7WC13-k-8(var1);
+                                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda10.java:10: error: ';' expected
+      FontFilterView.$r8$lambda$tRLUDFouB40CleqkfG7WC13-k-8(var1);
+                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda10.java:10: error: not a statement
+      FontFilterView.$r8$lambda$tRLUDFouB40CleqkfG7WC13-k-8(var1);
+                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda10.java:10: error: ';' expected
+      FontFilterView.$r8$lambda$tRLUDFouB40CleqkfG7WC13-k-8(var1);
+                                                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda4.java:16: error: not a statement
+      FontFilterView.$r8$lambda$wGOvt5y0JrHyq205rHY-0W2JFi4(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda4.java:16: error: ';' expected
+      FontFilterView.$r8$lambda$wGOvt5y0JrHyq205rHY-0W2JFi4(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda5.java:16: error: not a statement
+      FontFilterView.$r8$lambda$4vstYQvCvKZxwvjb8g-dyUL0ZdE(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda6.java:10: error: not a statement
+      FontFilterView.$r8$lambda$q-03F6ZnAOH-VnHmcuNiAkRRNVI(var1);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda6.java:10: error: ';' expected
+      FontFilterView.$r8$lambda$q-03F6ZnAOH-VnHmcuNiAkRRNVI(var1);
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda6.java:10: error: not a statement
+      FontFilterView.$r8$lambda$q-03F6ZnAOH-VnHmcuNiAkRRNVI(var1);
+                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda7.java:10: error: not a statement
+      FontFilterView.$r8$lambda$-kq2A81wJkq4n2fC2HXEaZDH3Ik(var1);
+                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\LockScreenTransformerLayer$$ExternalSyntheticLambda2.java:9: error: not a statement
+      LockScreenTransformerLayer.$r8$lambda$Lc_-QKKDNQK6CJJdaepsD_PqzGE(this.f$0);
+                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\LockScreenTransformerLayer$$ExternalSyntheticLambda7.java:15: error: not a statement
+      LockScreenTransformerLayer.$r8$lambda$W-2tXzz9LULyHCeLm2CoPrjoZjg(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4);
+                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\LockScreenTransformerLayer$$ExternalSyntheticLambda7.java:15: error: ';' expected
+      LockScreenTransformerLayer.$r8$lambda$W-2tXzz9LULyHCeLm2CoPrjoZjg(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4);
+                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\LockScreenTransformerLayer$$ExternalSyntheticLambda9.java:14: error: not a statement
+      LockScreenTransformerLayer.$r8$lambda$fgyezC0dq-1jb76lU1n4xCfQtBk(this.f$0, this.f$1, var1);
+                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\LockScreenTransformerLayer$$ExternalSyntheticLambda9.java:14: error: ';' expected
+      LockScreenTransformerLayer.$r8$lambda$fgyezC0dq-1jb76lU1n4xCfQtBk(this.f$0, this.f$1, var1);
+                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$$ExternalSyntheticLambda2.java:9: error: not a statement
+      ShortcutOccludedAnimController.$r8$lambda$7TPcn79-tRLpeIJ47MfWK_PHPCM(this.f$0);
+                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$$ExternalSyntheticLambda4.java:12: error: not a statement
+      ShortcutOccludedAnimController.$r8$lambda$aWRu-qFpo15jRKsMEaUccWQc0k4(this.f$0, this.f$1);
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$$ExternalSyntheticLambda5.java:9: error: not a statement
+      ShortcutOccludedAnimController.$r8$lambda$SlxMzpGhiRB-2keysiSONSQra5s(this.f$0);
+                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$$ExternalSyntheticLambda5.java:9: error: ';' expected
+      ShortcutOccludedAnimController.$r8$lambda$SlxMzpGhiRB-2keysiSONSQra5s(this.f$0);
+                                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForDefault$1$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$UGnqBb6hWFHNTBV63GwWBdneiJw(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForDefault$1$$ExternalSyntheticLambda1.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$CbbsxFkVMPaPlHPYUO--Z-3B__8(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForDefault$1$$ExternalSyntheticLambda1.java:9: error: ';' expected
+      <unrepresentable>.$r8$lambda$CbbsxFkVMPaPlHPYUO--Z-3B__8(this.f$0);
+                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForDefault$1$$ExternalSyntheticLambda1.java:9: error: not a statement
+      <unrepresentable>.$r8$lambda$CbbsxFkVMPaPlHPYUO--Z-3B__8(this.f$0);
+                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForDefault$1$$ExternalSyntheticLambda1.java:9: error: ';' expected
+      <unrepresentable>.$r8$lambda$CbbsxFkVMPaPlHPYUO--Z-3B__8(this.f$0);
+                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForShortcut$1$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$14cGpZAXcSDbtQ4cOqTeA3rlkgg(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForShortcut$1$$ExternalSyntheticLambda1.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$tQKdzJIS5NsRjC-I1l6Xxmj2U5M(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForShortcut$1$$ExternalSyntheticLambda1.java:9: error: not a statement
+      <unrepresentable>.$r8$lambda$tQKdzJIS5NsRjC-I1l6Xxmj2U5M(this.f$0);
+                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$$ExternalSyntheticLambda0.java:12: error: not a statement
+      LockScreenShortcutsSettingsActivity.$r8$lambda$CQ3Z6ZtOVtgHVa2-YOYQSDd5RaY(this.f$0, var1);
+                                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$$ExternalSyntheticLambda1.java:12: error: not a statement
+      LockScreenShortcutsSettingsActivity.$r8$lambda$nKA3Rbr4NFK9BVaYowC-kCmRTtM(this.f$0, var1);
+                                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$initWallpaperManager$1$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$8qd65q7EKYeDn6I6juJEYJjVSkc(this.f$0, var1);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$initWallpaperManager$1$1$1$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+      return <unrepresentable>.$r8$lambda$OfAu_vNgcv8PCByLjWN5RLH_7rQ(this.f$0, (Bitmap)var1);
+                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$$ExternalSyntheticLambda0.java:10: error: <identifier> expected
+   public final <unrepresentable> f$2;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$$ExternalSyntheticLambda0.java:14: error: illegal start of expression
+      return <unrepresentable>.$r8$lambda$tpey4S0Wq9VQEgMfdmhSC828FdU(this.f$0, this.f$1, this.f$2);
+                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$wallpaperCallback$1$onWallpaperChanged$1$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+      return <unrepresentable>.$r8$lambda$hxTbLxKZ0FkQmfQ2J3pUqVi6Y5g(this.f$0, (Bitmap)var1);
+                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1$$ExternalSyntheticLambda0.java:8: error: <identifier> expected
+   public final <unrepresentable> f$1;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+      return <unrepresentable>.$r8$lambda$nNX9tz7dxaDWGt7VgCEgF40-6A8(this.f$0, this.f$1);
+                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1$$ExternalSyntheticLambda0.java:12: error: not a statement
+      return <unrepresentable>.$r8$lambda$nNX9tz7dxaDWGt7VgCEgF40-6A8(this.f$0, this.f$1);
+                                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1$$ExternalSyntheticLambda0.java:12: error: ';' expected
+      return <unrepresentable>.$r8$lambda$nNX9tz7dxaDWGt7VgCEgF40-6A8(this.f$0, this.f$1);
+                                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\manager\ShortcutRepositoryImpl$observeFlow$1$$ExternalSyntheticLambda0.java:8: error: <identifier> expected
+   public final <unrepresentable> f$1;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\manager\ShortcutRepositoryImpl$observeFlow$1$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+      return <unrepresentable>.$r8$lambda$NBXf98sKelG3YyQxIs3J24fxu8Q(this.f$0, this.f$1);
+                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\ShortcutPluginImpl$$ExternalSyntheticLambda0.java:10: error: not a statement
+      ShortcutPluginImpl.$r8$lambda$BHMCpLS-BflwmKMrL0uH079tEYY(this.f$0, var1);
+                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\utils\DataUtils$fetchInstalledShortcuts$2$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+      return <unrepresentable>.$r8$lambda$tRd4hfz7HPGBImjl0zgZ85uFb04(this.f$0);
+                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$$ExternalSyntheticLambda0.java:9: error: not a statement
+      LockScreenInfoLayout.$r8$lambda$94TV8lisvVmtQrcQEV-euoHJQPQ(this.f$0);
+                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$4$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$4$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$fwFbsFuPqgvg_9kJBRDFxCXuBGg(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$5$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$5$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$3Bsafvk4-ykoB66I7lSFH9SGu2g(this.f$0);
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$5$$ExternalSyntheticLambda0.java:9: error: not a statement
+      <unrepresentable>.$r8$lambda$3Bsafvk4-ykoB66I7lSFH9SGu2g(this.f$0);
+                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\MiuiWallpaperManager$$ExternalSyntheticLambda2.java:9: error: not a statement
+      MiuiWallpaperManager.$r8$lambda$-CpKaenp4fLZJhFw-NEgdmj8WxM(this.f$0);
+                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\MiuiWallpaperManager$1$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+   public final <unrepresentable> f$0;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\MiuiWallpaperManager$1$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+      <unrepresentable>.$r8$lambda$OjJawpUpdBLKKFumbrRnEacXQMA(this.f$0);
+                       ^
+174 errors
+
+> Task :app:compileDebugJavaWithJavac FAILED
+
+[Incubating] Problems report is available at: file:///D:/code/MiuiAod/MiuiAod/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$$ExternalSyntheticLambda3.java:10: error: not a statement
+        MiuiClockController.$r8$lambda$-8PjrWcVHYu_YSd1Z9mTysYgQG4(this.f$0, this.f$1);
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$$ExternalSyntheticLambda6.java:9: error: not a statement
+        MiuiClockController.$r8$lambda$nxfqtFmCliL0OBbAk6WIWWZ-zFE(this.f$0);
+                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$$ExternalSyntheticLambda7.java:11: error: not a statement
+        MiuiClockController.$r8$lambda$0fQvnI02SByRtVaIWie-KtVDzhs(this.f$0);
+                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$11$$ExternalSyntheticLambda0.java:9: error: not a statement
+        <unrepresentable>.$r8$lambda$-L-0NVBRNF0HD0ZJQicA98_w-NQ(this.f$0);
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$11$$ExternalSyntheticLambda0.java:9: error: not a statement
+        <unrepresentable>.$r8$lambda$-L-0NVBRNF0HD0ZJQicA98_w-NQ(this.f$0);
+                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$2$$ExternalSyntheticLambda0.java:9: error: not a statement
+        <unrepresentable>.$r8$lambda$grxj0Zci_TwwH4THX-0-Y0KLdAw(this.f$0);
+                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$3$$ExternalSyntheticLambda0.java:9: error: not a statement
+        <unrepresentable>.$r8$lambda$hLXm4KOODzvMh3E-cApQYdoLR7w(this.f$0);
+                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$8$$ExternalSyntheticLambda0.java:9: error: not a statement
+        <unrepresentable>.$r8$lambda$l-nrAgWtMv_gvyh_3u1OTTZMrqI(this.f$0);
+                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiDualClock$$ExternalSyntheticLambda0.java:9: error: not a statement
+        MiuiDualClock.$r8$lambda$xh2gEaYmBqKr-TQz10unT2rY1H0(this.f$0, var1);
+                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiDualClock$$ExternalSyntheticLambda1.java:9: error: not a statement
+        MiuiDualClock.$r8$lambda$Wh-O7bJNuu4Q43z9Hej6EIqn6Rc(this.f$0, var1);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda17.java:15: error: not a statement
+        return TemplateApiImpl.$r8$lambda$uqQghjGnhr-3RMN-3pF1qmGhs4o(this.f$0, this.f$1, this.f$2, this.f$3, (WallpaperInfo)var1);
+                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda25.java:19: error: not a statement
+        TemplateApiImpl.$r8$lambda$4gQD-jlce0p3kqsVg0g_Bkv28fY(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, this.f$5, this.f$6);
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda7.java:17: error: not a statement
+        return TemplateApiImpl.$r8$lambda$QNqA-qpTWJI-8BT5W5C9-E0SXWo(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda0.java:12: error: not a statement
+        AllInOneTemplateView.$r8$lambda$wiHEc43-9hpE6oUwE-Y0xI4tgyI(this.f$0, this.f$1);
+                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda0.java:12: error: not a statement
+        AllInOneTemplateView.$r8$lambda$wiHEc43-9hpE6oUwE-Y0xI4tgyI(this.f$0, this.f$1);
+                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda1.java:13: error: not a statement
+        AllInOneTemplateView.$r8$lambda$fU4mTfsyv3p4T-zBph3z3Jv_acM(this.f$0, var1);
+                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda10.java:14: error: not a statement
+        AllInOneTemplateView.$r8$lambda$QArX65B1wcMdyIj-TB8YK-o1YlA(this.f$0, this.f$1, var1, var2);
+                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda11.java:9: error: not a statement
+        AllInOneTemplateView.$r8$lambda$hlFB7AjTtqdgDsG6WzEAgR-Y4xc(this.f$0);
+                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\BaseClockView$$ExternalSyntheticLambda3.java:13: error: not a statement
+        BaseClockView.$r8$lambda$ZIT2pdvC86VyMVZsd7LkhZz-hYo(this.f$0, this.f$1);
+                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\BaseClockView$$ExternalSyntheticLambda4.java:15: error: not a statement
+        BaseClockView.$r8$lambda$3lDcd6o1Ak1ukuSASiyksPI_U-s(this.f$0, this.f$1, this.f$2);
+                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView$$ExternalSyntheticLambda1.java:12: error: not a statement
+        EffectsTemplateView.$r8$lambda$ZT5T5Hvk-wHllK8ApX0y4YdysHE(this.f$0, var1);
+                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView$$ExternalSyntheticLambda10.java:12: error: not a statement
+        EffectsTemplateView.$r8$lambda$n6Y-ZejTAoAmO6okAMIwLeljhOw(this.f$0, var1);
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView$$ExternalSyntheticLambda5.java:12: error: not a statement
+        EffectsTemplateView.$r8$lambda$IHs-asN7GtpATy8AGLYAYft9iS4(this.f$0, this.f$1);
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\HomeTemplateView$$ExternalSyntheticLambda0.java:12: error: not a statement
+        HomeTemplateView.$r8$lambda$sWiph-gomH3cBmR34FGRv0Nu10w(this.f$0, var1);
+                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\HomeTemplateView$$ExternalSyntheticLambda4.java:12: error: not a statement
+        HomeTemplateView.$r8$lambda$hHv59Z229k-BWKG-EvogfGEie6Q(this.f$0, var1);
+                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$$ExternalSyntheticLambda1.java:18: error: not a statement
+        TemplateApplier.$r8$lambda$let8hjXOijt67I-8XoHy7pLUSZ0(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, var1, var2);
+                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$$ExternalSyntheticLambda5.java:14: error: not a statement
+        TemplateApplier.$r8$lambda$1qRgK-GZIXyIeVyqI5PygiatYrU(this.f$0, this.f$1, var1, var2);
+                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$onApplyTemplate$applyJob$1$$ExternalSyntheticLambda1.java:12: error: not a statement
+        <unrepresentable>.$r8$lambda$I2qK1tBSD6s3QUi5JUmSY0U-ShQ(this.f$0, (Unit)var1);
+                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$showDialogIfGalleryAvailable$1$1$$ExternalSyntheticLambda1.java:12: error: not a statement
+        <unrepresentable>.$r8$lambda$8C_nhBl-EGaNLFWi5LY8wB4fbHM(this.f$0, var1);
+                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\WallpaperEditor$$ExternalSyntheticLambda2.java:10: error: not a statement
+        WallpaperEditor.$r8$lambda$ccYUhC3R_ZPOjoIfB01-LKvGGio(var1, var2);
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView$$ExternalSyntheticLambda0.java:10: error: not a statement
+        CombinedWallpaperView.$r8$lambda$eUcU_-IkUOH7EPWI-LrOezijkcw(this.f$0);
+                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView$$ExternalSyntheticLambda5.java:13: error: not a statement
+        CombinedWallpaperView.$r8$lambda$CrvoWn57w76eRrZ-dElUvN9z-nQ(this.f$0, this.f$1);
+                                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView$$ExternalSyntheticLambda9.java:9: error: not a statement
+        CombinedWallpaperView.$r8$lambda$pW6M0RDZlKEG1_Kffm-kk-AHxhM(this.f$0);
+                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$$ExternalSyntheticLambda1.java:9: error: not a statement
+        GLTextureView.$r8$lambda$2FqNM_lWzWqtZSh5BNvCiL-XKxM(this.f$0);
+                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$$ExternalSyntheticLambda4.java:10: error: not a statement
+        GLTextureView.$r8$lambda$RVIcuxiqY-5lFVNQ2MKI0MeeEm4(this.f$0, this.f$1);
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$3$$ExternalSyntheticLambda0.java:10: error: not a statement
+        <unrepresentable>.$r8$lambda$CLH1rTtoa-foIuNdFauBreRDsG0(this.f$0, this.f$1);
+                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryFragment$$ExternalSyntheticLambda17.java:12: error: not a statement
+        HistoryFragment.$r8$lambda$Y4fNrGCnHfrqwMjE-jEqljEVs4c(this.f$0, var1, var2);
+                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$$ExternalSyntheticLambda1.java:9: error: not a statement
+        MainFragment.$r8$lambda$vg55isjhHgbwGN9795Yu5-c4rNg(this.f$0);
+                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$$ExternalSyntheticLambda13.java:12: error: not a statement
+        MainFragment.$r8$lambda$9uUe3wV-e2FvcF1E7Seocljgx58(this.f$0, (List)var1);
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$$ExternalSyntheticLambda15.java:12: error: not a statement
+        MainFragment.$r8$lambda$x9RbqJxOEHcIea0whJP7Rrz-2jE(this.f$0, this.f$1);
+                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$$ExternalSyntheticLambda5.java:21: error: not a statement
+        MainFragment.$r8$lambda$z_0uIXSWxUgk9vZ-tCEVK6EIFrE(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, this.f$5, this.f$6, this.f$7, this.f$8, var1, var2);
+                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$$ExternalSyntheticLambda1.java:19: error: not a statement
+        TemplateApplyController.$r8$lambda$JSKogI6qKhCYZhYOkzl-AOG4G8U(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, this.f$5, this.f$6, var1, var2);
+                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$$ExternalSyntheticLambda15.java:22: error: not a statement
+        TemplateApplyController.$r8$lambda$toAf5-MPEytvf9sLWiYHDa0pe4s(
+                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$$ExternalSyntheticLambda19.java:19: error: not a statement
+        TemplateApplyController.$r8$lambda$DWFAqUQFbEFfBWe-Dbf3dmDYZVc(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, this.f$5, var1, var2);
+                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$screenshotWithCurrentPreview$1$$ExternalSyntheticLambda0.java:17: error: not a statement
+        return <unrepresentable>.$r8$lambda$Qz-cXNZQ7hySizbkEF5z_ocOKmo(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, (Screenshots)var1);
+                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\BaseItemViewHolder$$ExternalSyntheticLambda1.java:12: error: not a statement
+        BaseItemViewHolder.$r8$lambda$1YT6XvMgUy1CMtlX-fHX7QvILfM(this.f$0, var1);
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\BaseItemViewHolder$$ExternalSyntheticLambda2.java:12: error: not a statement
+        BaseItemViewHolder.$r8$lambda$ShJsotE4J0w8RK-zTg6fKGlC8Hw(this.f$0, var1);
+                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\view\adapter\BaseItemViewHolder$$ExternalSyntheticLambda3.java:10: error: not a statement
+        BaseItemViewHolder.$r8$lambda$3vGkOXKas6vYnAc1b-J4-Fw70XE(var1, var2);
+                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\DeviceScreenshotHelper$$ExternalSyntheticLambda6.java:12: error: not a statement
+        DeviceScreenshotHelper.$r8$lambda$VIy0JeVJiv8xOl-OdXz46mAlMgQ(this.f$0, this.f$1);
+                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\ViewUtil$$ExternalSyntheticLambda0.java:15: error: not a statement
+        ViewUtil.$r8$lambda$q7wF-ndL_Dh-8uvnC3gebdsA1Fs(this.f$0, this.f$1, this.f$2, var1);
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\ViewUtil$$ExternalSyntheticLambda3.java:15: error: not a statement
+        ViewUtil.$r8$lambda$8XP6wdvcflLM7T6uCVy9-9cTJd8(this.f$0, this.f$1, this.f$2);
+                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda10.java:10: error: not a statement
+        FontFilterView.$r8$lambda$tRLUDFouB40CleqkfG7WC13-k-8(var1);
+                                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda10.java:10: error: not a statement
+        FontFilterView.$r8$lambda$tRLUDFouB40CleqkfG7WC13-k-8(var1);
+                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda4.java:16: error: not a statement
+        FontFilterView.$r8$lambda$wGOvt5y0JrHyq205rHY-0W2JFi4(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda5.java:16: error: not a statement
+        FontFilterView.$r8$lambda$4vstYQvCvKZxwvjb8g-dyUL0ZdE(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda6.java:10: error: not a statement
+        FontFilterView.$r8$lambda$q-03F6ZnAOH-VnHmcuNiAkRRNVI(var1);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda6.java:10: error: not a statement
+        FontFilterView.$r8$lambda$q-03F6ZnAOH-VnHmcuNiAkRRNVI(var1);
+                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda7.java:10: error: not a statement
+        FontFilterView.$r8$lambda$-kq2A81wJkq4n2fC2HXEaZDH3Ik(var1);
+                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\LockScreenTransformerLayer$$ExternalSyntheticLambda2.java:9: error: not a statement
+        LockScreenTransformerLayer.$r8$lambda$Lc_-QKKDNQK6CJJdaepsD_PqzGE(this.f$0);
+                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\LockScreenTransformerLayer$$ExternalSyntheticLambda7.java:15: error: not a statement
+        LockScreenTransformerLayer.$r8$lambda$W-2tXzz9LULyHCeLm2CoPrjoZjg(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4);
+                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\LockScreenTransformerLayer$$ExternalSyntheticLambda9.java:14: error: not a statement
+        LockScreenTransformerLayer.$r8$lambda$fgyezC0dq-1jb76lU1n4xCfQtBk(this.f$0, this.f$1, var1);
+                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$$ExternalSyntheticLambda2.java:9: error: not a statement
+        ShortcutOccludedAnimController.$r8$lambda$7TPcn79-tRLpeIJ47MfWK_PHPCM(this.f$0);
+                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$$ExternalSyntheticLambda4.java:12: error: not a statement
+        ShortcutOccludedAnimController.$r8$lambda$aWRu-qFpo15jRKsMEaUccWQc0k4(this.f$0, this.f$1);
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$$ExternalSyntheticLambda5.java:9: error: not a statement
+        ShortcutOccludedAnimController.$r8$lambda$SlxMzpGhiRB-2keysiSONSQra5s(this.f$0);
+                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForDefault$1$$ExternalSyntheticLambda1.java:9: error: not a statement
+        <unrepresentable>.$r8$lambda$CbbsxFkVMPaPlHPYUO--Z-3B__8(this.f$0);
+                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForShortcut$1$$ExternalSyntheticLambda1.java:9: error: not a statement
+        <unrepresentable>.$r8$lambda$tQKdzJIS5NsRjC-I1l6Xxmj2U5M(this.f$0);
+                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$$ExternalSyntheticLambda0.java:12: error: not a statement
+        LockScreenShortcutsSettingsActivity.$r8$lambda$CQ3Z6ZtOVtgHVa2-YOYQSDd5RaY(this.f$0, var1);
+                                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$$ExternalSyntheticLambda1.java:12: error: not a statement
+        LockScreenShortcutsSettingsActivity.$r8$lambda$nKA3Rbr4NFK9BVaYowC-kCmRTtM(this.f$0, var1);
+                                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1$$ExternalSyntheticLambda0.java:12: error: not a statement
+        return <unrepresentable>.$r8$lambda$nNX9tz7dxaDWGt7VgCEgF40-6A8(this.f$0, this.f$1);
+                                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\ShortcutPluginImpl$$ExternalSyntheticLambda0.java:10: error: not a statement
+        ShortcutPluginImpl.$r8$lambda$BHMCpLS-BflwmKMrL0uH079tEYY(this.f$0, var1);
+                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$$ExternalSyntheticLambda0.java:9: error: not a statement
+        LockScreenInfoLayout.$r8$lambda$94TV8lisvVmtQrcQEV-euoHJQPQ(this.f$0);
+                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$5$$ExternalSyntheticLambda0.java:9: error: not a statement
+        <unrepresentable>.$r8$lambda$3Bsafvk4-ykoB66I7lSFH9SGu2g(this.f$0);
+                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\MiuiWallpaperManager$$ExternalSyntheticLambda2.java:9: error: not a statement
+        MiuiWallpaperManager.$r8$lambda$-CpKaenp4fLZJhFw-NEgdmj8WxM(this.f$0);
+                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:1: error: compact source file should not have package declaration
+  package com.miui.keyguard.editor.data.preset
+  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:14: error: implicitly declared classes are not supported in -source 17
+     open public int I$0;
+                 ^
+    (use -source 25 or higher to enable implicitly declared classes)
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:13: error: class, interface, enum, or record expected
+  internal class `FontFilterSelectInfo$resetAllModifyColor$1` : SuspendLambda, Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:13: error: class, interface, enum, or record expected
+  internal class `FontFilterSelectInfo$resetAllModifyColor$1` : SuspendLambda, Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+                                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:15: error: class, interface, enum, or record expected
+     open public int I$1;
+     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:16: error: class, interface, enum, or record expected
+     open public long J$0;
+     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:17: error: class, interface, enum, or record expected
+     open public Object L$0;
+     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:18: error: class, interface, enum, or record expected
+     open public Object L$1;
+     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:19: error: class, interface, enum, or record expected
+     open public Object L$2;
+     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:20: error: class, interface, enum, or record expected
+     open public int label;
+     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:25: error: class, interface, enum, or record expected
+        this.this$0 = var1;
+        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:26: error: class, interface, enum, or record expected
+     }
+     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:35: error: class, interface, enum, or record expected
+  }
+  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$11$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$-L-0NVBRNF0HD0ZJQicA98_w-NQ(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$12$$ExternalSyntheticLambda0.java:10: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$PfJTPfJX6uzNxv6wdQXpDNP8gwY(this.f$0, this.f$1);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$13$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$RFXJTx9T5cvJJQ3Ati8oV4rFA98(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$2$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$grxj0Zci_TwwH4THX-0-Y0KLdAw(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$3$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$hLXm4KOODzvMh3E-cApQYdoLR7w(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$4$$ExternalSyntheticLambda0.java:11: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$wBxgIicrE7sXs7kbFThljmYIs1I(this.f$0, this.f$1, this.f$2);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$4$$ExternalSyntheticLambda1.java:11: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$XetduBGZ5sC6lDgWemqtqNq6eoM(this.f$0, this.f$1, this.f$2);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$8$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$l-nrAgWtMv_gvyh_3u1OTTZMrqI(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:10: error: illegal start of expression
+  @DebugMetadata(c = "com.miui.keyguard.editor.data.preset.FontFilterSelectInfo$resetAllModifyColor$1", f = "FontFilter.kt", l = [2261], m = "invokeSuspend")
+                                                                                                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView$onEdited$9$$ExternalSyntheticLambda0.java:13: error: illegal start of expression
+        return <unrepresentable>.$r8$lambda$dbcfV8CaMx3U4bP6800YgmyZOec(this.f$0, this.f$1);
+                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView$updateAiGenerateBtnStatus$1$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$wj1RuPVSiDXFtBiQJCeTp_c1qRs(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$onApplyTemplate$applyJob$1$$ExternalSyntheticLambda0.java:14: error: illegal start of expression
+        return <unrepresentable>.$r8$lambda$Hy5RuP7uT9yblQtxcjTqeFcraHA(this.f$0, this.f$1, this.f$2);
+                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$onApplyTemplate$applyJob$1$$ExternalSyntheticLambda1.java:12: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$I2qK1tBSD6s3QUi5JUmSY0U-ShQ(this.f$0, (Unit)var1);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$showDialogIfGalleryAvailable$1$1$$ExternalSyntheticLambda0.java:18: error: illegal start of expression
+        return <unrepresentable>.$r8$lambda$ESrELQviFWu0mUkdKJfHnFGsbSQ(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, (DialogInterface)var1, (Integer)var2);
+                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$showDialogIfGalleryAvailable$1$1$$ExternalSyntheticLambda1.java:12: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$8C_nhBl-EGaNLFWi5LY8wB4fbHM(this.f$0, var1);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$3$$ExternalSyntheticLambda0.java:10: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$CLH1rTtoa-foIuNdFauBreRDsG0(this.f$0, this.f$1);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$loadAllData$1$1$$ExternalSyntheticLambda0.java:13: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$ocpfKrJ7CJkX6mLl7MErHLnimSY(this.f$0, (List)var1);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$reloadAllData$1$1$$ExternalSyntheticLambda0.java:13: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$gUfZBt_bFKKJ55qy4JTMPCckLuk(this.f$0, (List)var1);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$screenshotWithCurrentPreview$1$$ExternalSyntheticLambda0.java:17: error: illegal start of expression
+        return <unrepresentable>.$r8$lambda$Qz-cXNZQ7hySizbkEF5z_ocOKmo(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, (Screenshots)var1);
+                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForDefault$1$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$UGnqBb6hWFHNTBV63GwWBdneiJw(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForDefault$1$$ExternalSyntheticLambda1.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$CbbsxFkVMPaPlHPYUO--Z-3B__8(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForShortcut$1$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$14cGpZAXcSDbtQ4cOqTeA3rlkgg(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForShortcut$1$$ExternalSyntheticLambda1.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$tQKdzJIS5NsRjC-I1l6Xxmj2U5M(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$initWallpaperManager$1$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$8qd65q7EKYeDn6I6juJEYJjVSkc(this.f$0, var1);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$initWallpaperManager$1$1$1$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+        return <unrepresentable>.$r8$lambda$OfAu_vNgcv8PCByLjWN5RLH_7rQ(this.f$0, (Bitmap)var1);
+                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$$ExternalSyntheticLambda0.java:14: error: illegal start of expression
+        return <unrepresentable>.$r8$lambda$tpey4S0Wq9VQEgMfdmhSC828FdU(this.f$0, this.f$1, this.f$2);
+                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$wallpaperCallback$1$onWallpaperChanged$1$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+        return <unrepresentable>.$r8$lambda$hxTbLxKZ0FkQmfQ2J3pUqVi6Y5g(this.f$0, (Bitmap)var1);
+                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+        return <unrepresentable>.$r8$lambda$nNX9tz7dxaDWGt7VgCEgF40-6A8(this.f$0, this.f$1);
+                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\manager\ShortcutRepositoryImpl$observeFlow$1$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+        return <unrepresentable>.$r8$lambda$NBXf98sKelG3YyQxIs3J24fxu8Q(this.f$0, this.f$1);
+                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\utils\DataUtils$fetchInstalledShortcuts$2$$ExternalSyntheticLambda0.java:12: error: illegal start of expression
+        return <unrepresentable>.$r8$lambda$tRd4hfz7HPGBImjl0zgZ85uFb04(this.f$0);
+                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$4$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$fwFbsFuPqgvg_9kJBRDFxCXuBGg(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$5$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$3Bsafvk4-ykoB66I7lSFH9SGu2g(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\MiuiWallpaperManager$1$$ExternalSyntheticLambda0.java:9: error: illegal start of expression
+        <unrepresentable>.$r8$lambda$OjJawpUpdBLKKFumbrRnEacXQMA(this.f$0);
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:13: error: illegal character: '`'
+  internal class `FontFilterSelectInfo$resetAllModifyColor$1` : SuspendLambda, Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:13: error: illegal character: '`'
+  internal class `FontFilterSelectInfo$resetAllModifyColor$1` : SuspendLambda, Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:23: error: illegal character: '`'
+     fun `FontFilterSelectInfo$resetAllModifyColor$1`(var1: FontFilterSelectInfo, var2: Continuation) {
+         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:23: error: illegal character: '`'
+     fun `FontFilterSelectInfo$resetAllModifyColor$1`(var1: FontFilterSelectInfo, var2: Continuation) {
+                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$$ExternalSyntheticLambda3.java:10: error: ';' expected
+        MiuiClockController.$r8$lambda$-8PjrWcVHYu_YSd1Z9mTysYgQG4(this.f$0, this.f$1);
+                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$11$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$11$$ExternalSyntheticLambda0.java:9: error: ';' expected
+        <unrepresentable>.$r8$lambda$-L-0NVBRNF0HD0ZJQicA98_w-NQ(this.f$0);
+                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$12$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$13$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$2$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$3$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$4$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$4$$ExternalSyntheticLambda1.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\clock\MiuiClockController$8$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:1: error: ';' expected
+  package com.miui.keyguard.editor.data.preset
+                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:3: error: ';' expected
+  import kotlin.coroutines.Continuation
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:4: error: ';' expected
+  import kotlin.coroutines.jvm.internal.DebugMetadata
+                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:5: error: ';' expected
+  import kotlin.coroutines.jvm.internal.SuspendLambda
+                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:6: error: ';' expected
+  import kotlin.jvm.functions.Function2
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:7: error: ';' expected
+  import kotlin.jvm.internal.SourceDebugExtension
+                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:8: error: ';' expected
+  import kotlinx.coroutines.CoroutineScope
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:28: error: <identifier> expected
+     override final fun create(var1: Any, var2: Continuation): Continuation {
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:32: error: <identifier> expected
+     fun invoke(var1: CoroutineScope, var2: Continuation): Any {
+                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:33: error: ')' expected
+        return (this.create(var1, var2) as FontFilterSelectInfo$resetAllModifyColor$1).invokeSuspend(Unit.INSTANCE);
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\preset\FontFilterSelectInfo$resetAllModifyColor$1.java:33: error: ';' expected
+        return (this.create(var1, var2) as FontFilterSelectInfo$resetAllModifyColor$1).invokeSuspend(Unit.INSTANCE);
+                                                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda17.java:15: error: ';' expected
+        return TemplateApiImpl.$r8$lambda$uqQghjGnhr-3RMN-3pF1qmGhs4o(this.f$0, this.f$1, this.f$2, this.f$3, (WallpaperInfo)var1);
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda17.java:15: error: ';' expected
+        return TemplateApiImpl.$r8$lambda$uqQghjGnhr-3RMN-3pF1qmGhs4o(this.f$0, this.f$1, this.f$2, this.f$3, (WallpaperInfo)var1);
+                                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl$$ExternalSyntheticLambda7.java:17: error: ';' expected
+        return TemplateApiImpl.$r8$lambda$QNqA-qpTWJI-8BT5W5C9-E0SXWo(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\allinone\AllInOneTemplateView$$ExternalSyntheticLambda0.java:12: error: ';' expected
+        AllInOneTemplateView.$r8$lambda$wiHEc43-9hpE6oUwE-Y0xI4tgyI(this.f$0, this.f$1);
+                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FunctionButtonBar$$ExternalSyntheticLambda3.java:11: error: ';' expected
+        return FunctionButtonBar.$r8$lambda$fsT4jO6dZ--Aiis4X5RpL1gIyic(this.f$0);
+                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\TemplateApplier$$ExternalSyntheticLambda1.java:18: error: ';' expected
+        TemplateApplier.$r8$lambda$let8hjXOijt67I-8XoHy7pLUSZ0(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4, var1, var2);
+                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView$$ExternalSyntheticLambda10.java:9: error: ';' expected
+        CombinedWallpaperView.$r8$lambda$yQT4F5syLf--tQBlZcRGqkZmXAQ(this.f$0);
+                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$$ExternalSyntheticLambda4.java:10: error: ';' expected
+        GLTextureView.$r8$lambda$RVIcuxiqY-5lFVNQ2MKI0MeeEm4(this.f$0, this.f$1);
+                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\GLTextureView$3$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment$$ExternalSyntheticLambda15.java:12: error: ';' expected
+        MainFragment.$r8$lambda$x9RbqJxOEHcIea0whJP7Rrz-2jE(this.f$0, this.f$1);
+                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$$ExternalSyntheticLambda13.java:13: error: ';' expected
+        return TemplateApplyController.$r8$lambda$vOLTmiA7JNT_mqOJKyTl-5XsZhI(this.f$0, this.f$1);
+                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController$$ExternalSyntheticLambda16.java:15: error: ';' expected
+        return TemplateApplyController.$r8$lambda$Ou5NiK90NeFrSHB5Mopdh-8Gd8Q(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\ViewUtil$$ExternalSyntheticLambda0.java:15: error: ';' expected
+        ViewUtil.$r8$lambda$q7wF-ndL_Dh-8uvnC3gebdsA1Fs(this.f$0, this.f$1, this.f$2, var1);
+                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\ViewUtil$$ExternalSyntheticLambda3.java:15: error: ';' expected
+        ViewUtil.$r8$lambda$8XP6wdvcflLM7T6uCVy9-9cTJd8(this.f$0, this.f$1, this.f$2);
+                                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda10.java:10: error: ';' expected
+        FontFilterView.$r8$lambda$tRLUDFouB40CleqkfG7WC13-k-8(var1);
+                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda10.java:10: error: ';' expected
+        FontFilterView.$r8$lambda$tRLUDFouB40CleqkfG7WC13-k-8(var1);
+                                                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda4.java:16: error: ';' expected
+        FontFilterView.$r8$lambda$wGOvt5y0JrHyq205rHY-0W2JFi4(this.f$0, this.f$1, this.f$2, this.f$3);
+                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\FontFilterView$$ExternalSyntheticLambda6.java:10: error: ';' expected
+        FontFilterView.$r8$lambda$q-03F6ZnAOH-VnHmcuNiAkRRNVI(var1);
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\LockScreenTransformerLayer$$ExternalSyntheticLambda7.java:15: error: ';' expected
+        LockScreenTransformerLayer.$r8$lambda$W-2tXzz9LULyHCeLm2CoPrjoZjg(this.f$0, this.f$1, this.f$2, this.f$3, this.f$4);
+                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\LockScreenTransformerLayer$$ExternalSyntheticLambda9.java:14: error: ';' expected
+        LockScreenTransformerLayer.$r8$lambda$fgyezC0dq-1jb76lU1n4xCfQtBk(this.f$0, this.f$1, var1);
+                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$$ExternalSyntheticLambda5.java:9: error: ';' expected
+        ShortcutOccludedAnimController.$r8$lambda$SlxMzpGhiRB-2keysiSONSQra5s(this.f$0);
+                                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForDefault$1$$ExternalSyntheticLambda1.java:9: error: ';' expected
+        <unrepresentable>.$r8$lambda$CbbsxFkVMPaPlHPYUO--Z-3B__8(this.f$0);
+                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController$doOccludedAnimationForDefault$1$$ExternalSyntheticLambda1.java:9: error: ';' expected
+        <unrepresentable>.$r8$lambda$CbbsxFkVMPaPlHPYUO--Z-3B__8(this.f$0);
+                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$$ExternalSyntheticLambda0.java:10: error: <identifier> expected
+     public final <unrepresentable> f$2;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1$$ExternalSyntheticLambda0.java:8: error: <identifier> expected
+     public final <unrepresentable> f$1;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1$$ExternalSyntheticLambda0.java:12: error: ';' expected
+        return <unrepresentable>.$r8$lambda$nNX9tz7dxaDWGt7VgCEgF40-6A8(this.f$0, this.f$1);
+                                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\manager\ShortcutRepositoryImpl$observeFlow$1$$ExternalSyntheticLambda0.java:8: error: <identifier> expected
+     public final <unrepresentable> f$1;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$4$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\lockscreeninfo\LockScreenInfoLayout$5$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\miwallpaper\MiuiWallpaperManager$1$$ExternalSyntheticLambda0.java:5: error: <identifier> expected
+     public final <unrepresentable> f$0;
+                                       ^
+  174 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 33s
+16 actionable tasks: 16 executed

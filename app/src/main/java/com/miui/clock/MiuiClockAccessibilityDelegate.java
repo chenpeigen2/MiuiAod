@@ -1,0 +1,57 @@
+package com.miui.clock;
+
+import android.content.Context;
+import android.text.TextUtils;
+import android.view.View;
+import android.view.accessibility.AccessibilityEvent;
+import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.TextView;
+
+/* loaded from: classes.dex */
+class MiuiClockAccessibilityDelegate extends View.AccessibilityDelegate {
+    public final String mFancyColon;
+
+    public MiuiClockAccessibilityDelegate(Context context) {
+        this.mFancyColon = context.getString(R.string.miui_clock_fancy_colon);
+    }
+
+    @Override // android.view.View.AccessibilityDelegate
+    public void onInitializeAccessibilityEvent(View view, AccessibilityEvent accessibilityEvent) {
+        super.onInitializeAccessibilityEvent(view, accessibilityEvent);
+        CharSequence contentDescription = accessibilityEvent.getContentDescription();
+        if (TextUtils.isEmpty(contentDescription)) {
+            return;
+        }
+        accessibilityEvent.setContentDescription(replaceFancyColon(contentDescription));
+    }
+
+    @Override // android.view.View.AccessibilityDelegate
+    public void onPopulateAccessibilityEvent(View view, AccessibilityEvent accessibilityEvent) {
+        CharSequence contentDescription;
+        if (view instanceof TextView) {
+            contentDescription = ((TextView) view).getText();
+        } else {
+            contentDescription = accessibilityEvent.getContentDescription();
+        }
+        if (TextUtils.isEmpty(contentDescription)) {
+            return;
+        }
+        accessibilityEvent.getText().add(replaceFancyColon(contentDescription));
+    }
+
+    @Override // android.view.View.AccessibilityDelegate
+    public void onInitializeAccessibilityNodeInfo(View view, AccessibilityNodeInfo accessibilityNodeInfo) {
+        super.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
+        if (!TextUtils.isEmpty(accessibilityNodeInfo.getText())) {
+            accessibilityNodeInfo.setText(replaceFancyColon(accessibilityNodeInfo.getText()));
+        }
+        if (TextUtils.isEmpty(accessibilityNodeInfo.getContentDescription())) {
+            return;
+        }
+        accessibilityNodeInfo.setContentDescription(replaceFancyColon(accessibilityNodeInfo.getContentDescription()));
+    }
+
+    public final CharSequence replaceFancyColon(CharSequence charSequence) {
+        return charSequence.toString().replace(this.mFancyColon, ":");
+    }
+}

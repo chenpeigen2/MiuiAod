@@ -1,0 +1,547 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.9.0) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.
+> Task :app:clean
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :app:checkDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:mergeDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+
+> Task :app:processDebugMainManifest
+package="com.miui.aod" found in source AndroidManifest.xml: D:\code\MiuiAod\MiuiAod\app\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="com.miui.aod" from the source AndroidManifest.xml: D:\code\MiuiAod\MiuiAod\app\src\main\AndroidManifest.xml.
+D:\code\MiuiAod\MiuiAod\app\src\main\AndroidManifest.xml:46:293-325 Warning:
+	android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
+The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
+
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugResources
+
+> Task :app:compileDebugJavaWithJavac FAILED
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\base\ForwardTransitionConsumer.java:187: error: illegal start of expression
+                ForwardTransitionConsumer.accept$lambda$5$lambda$4$lambda$0(final, booleanRef, outlineElement);
+                                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\base\ForwardTransitionConsumer.java:187: error: illegal start of type
+                ForwardTransitionConsumer.accept$lambda$5$lambda$4$lambda$0(final, booleanRef, outlineElement);
+                                                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\base\ForwardTransitionConsumer.java:187: error: ';' expected
+                ForwardTransitionConsumer.accept$lambda$5$lambda$4$lambda$0(final, booleanRef, outlineElement);
+                                                                                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: illegal start of expression
+                    addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: illegal start of type
+                    addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: <identifier> expected
+                    addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: not a statement
+                    addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: ';' expected
+                    addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: not a statement
+                    addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: ';' expected
+                    addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:119: error: illegal start of expression
+                    FastPlayerManager.startNormalVideo$lambda$5$lambda$4$lambda$2(final);
+                                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:119: error: illegal start of type
+                    FastPlayerManager.startNormalVideo$lambda$5$lambda$4$lambda$2(final);
+                                                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:125: error: illegal start of type
+                    final.onFirstFrame(str);
+                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:206: error: illegal start of expression
+                    FastPlayerManager.startDepthVideo$lambda$10$lambda$9$lambda$7(final);
+                                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:206: error: illegal start of type
+                    FastPlayerManager.startDepthVideo$lambda$10$lambda$9$lambda$7(final);
+                                                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:212: error: illegal start of type
+                    final.onFirstFrame();
+                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView.java:254: error: illegal start of type
+                final.setBackground(null);
+                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView.java:1161: error: illegal start of expression
+                CombinedWallpaperView.onDrawFrame$lambda$31$lambda$30(final);
+                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView.java:1161: error: illegal start of type
+                CombinedWallpaperView.onDrawFrame$lambda$31$lambda$30(final);
+                                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView.java:1174: error: illegal start of expression
+                    CombinedWallpaperView.onDrawFrame$lambda$31$lambda$30$lambda$29(final);
+                                                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView.java:1174: error: illegal start of type
+                    CombinedWallpaperView.onDrawFrame$lambda$31$lambda$30$lambda$29(final);
+                                                                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryAdapter.java:535: error: illegal start of expression
+                HistoryAdapter.onBind$lambda$6$lambda$5$lambda$4(final, context, baseTemplateView, baseTemplateView2, historyItemBean);
+                                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryAdapter.java:535: error: illegal start of type
+                HistoryAdapter.onBind$lambda$6$lambda$5$lambda$4(final, context, baseTemplateView, baseTemplateView2, historyItemBean);
+                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryAdapter.java:535: error: ';' expected
+                HistoryAdapter.onBind$lambda$6$lambda$5$lambda$4(final, context, baseTemplateView, baseTemplateView2, historyItemBean);
+                                                                                                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment.java:1441: error: illegal start of expression
+                refreshWithDefaultData$lambda$32$lambda$31 = MainFragment.refreshWithDefaultData$lambda$32$lambda$31(final);
+                                                                                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment.java:1441: error: illegal start of type
+                refreshWithDefaultData$lambda$32$lambda$31 = MainFragment.refreshWithDefaultData$lambda$32$lambda$31(final);
+                                                                                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment.java:1464: error: illegal start of expression
+                    MainFragment.refreshWithDefaultData$lambda$32$lambda$31$lambda$30$lambda$29(final, baseTemplateView);
+                                                                                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment.java:1464: error: illegal start of type
+                    MainFragment.refreshWithDefaultData$lambda$32$lambda$31$lambda$30$lambda$29(final, baseTemplateView);
+                                                                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment.java:1464: error: ';' expected
+                    MainFragment.refreshWithDefaultData$lambda$32$lambda$31$lambda$30$lambda$29(final, baseTemplateView);
+                                                                                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:192: error: illegal start of expression
+                CrossListDataModel.thirdPartyThemeTask_delegate$lambda$4$lambda$3(final);
+                                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:192: error: illegal start of type
+                CrossListDataModel.thirdPartyThemeTask_delegate$lambda$4$lambda$3(final);
+                                                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:240: error: illegal start of expression
+                CrossListDataModel.currentTemplateTask_delegate$lambda$9$lambda$8(final, context);
+                                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:240: error: illegal start of type
+                CrossListDataModel.currentTemplateTask_delegate$lambda$9$lambda$8(final, context);
+                                                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:240: error: ';' expected
+                CrossListDataModel.currentTemplateTask_delegate$lambda$9$lambda$8(final, context);
+                                                                                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:313: error: illegal start of expression
+                CrossListDataModel.allHistoryTemplatesTask_delegate$lambda$12$lambda$11(final);
+                                                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:313: error: illegal start of type
+                CrossListDataModel.allHistoryTemplatesTask_delegate$lambda$12$lambda$11(final);
+                                                                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:380: error: illegal start of expression
+                CrossListDataModel.allPresetTemplateTask_delegate$lambda$15$lambda$14(final);
+                                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:380: error: illegal start of type
+                CrossListDataModel.allPresetTemplateTask_delegate$lambda$15$lambda$14(final);
+                                                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:137: error: illegal start of expression
+                thirdPartyThemeSupplier_delegate$lambda$1$lambda$0 = CrossListDataProvider.thirdPartyThemeSupplier_delegate$lambda$1$lambda$0(final);
+                                                                                                                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:137: error: illegal start of type
+                thirdPartyThemeSupplier_delegate$lambda$1$lambda$0 = CrossListDataProvider.thirdPartyThemeSupplier_delegate$lambda$1$lambda$0(final);
+                                                                                                                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:163: error: illegal start of expression
+                currentTemplateSupplier_delegate$lambda$4$lambda$3 = CrossListDataProvider.currentTemplateSupplier_delegate$lambda$4$lambda$3(final, context);
+                                                                                                                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:163: error: illegal start of type
+                currentTemplateSupplier_delegate$lambda$4$lambda$3 = CrossListDataProvider.currentTemplateSupplier_delegate$lambda$4$lambda$3(final, context);
+                                                                                                                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:163: error: ';' expected
+                currentTemplateSupplier_delegate$lambda$4$lambda$3 = CrossListDataProvider.currentTemplateSupplier_delegate$lambda$4$lambda$3(final, context);
+                                                                                                                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:195: error: illegal start of expression
+                allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6 = CrossListDataProvider.allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6(final, context);
+                                                                                                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:195: error: illegal start of type
+                allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6 = CrossListDataProvider.allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6(final, context);
+                                                                                                                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:195: error: ';' expected
+                allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6 = CrossListDataProvider.allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6(final, context);
+                                                                                                                                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:237: error: illegal start of expression
+                allPresetTemplateSupplier_delegate$lambda$11$lambda$10 = CrossListDataProvider.allPresetTemplateSupplier_delegate$lambda$11$lambda$10(final, context);
+                                                                                                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:237: error: illegal start of type
+                allPresetTemplateSupplier_delegate$lambda$11$lambda$10 = CrossListDataProvider.allPresetTemplateSupplier_delegate$lambda$11$lambda$10(final, context);
+                                                                                                                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:237: error: ';' expected
+                allPresetTemplateSupplier_delegate$lambda$11$lambda$10 = CrossListDataProvider.allPresetTemplateSupplier_delegate$lambda$11$lambda$10(final, context);
+                                                                                                                                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:105: error: illegal start of expression
+                CrossListPreloader.preload$lambda$1$lambda$0(final);
+                                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:105: error: illegal start of type
+                CrossListPreloader.preload$lambda$1$lambda$0(final);
+                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:124: error: illegal start of expression
+                CrossListPreloader.thirdPartyThemeTask_delegate$lambda$5$lambda$4(final);
+                                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:124: error: illegal start of type
+                CrossListPreloader.thirdPartyThemeTask_delegate$lambda$5$lambda$4(final);
+                                                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:192: error: illegal start of expression
+                CrossListPreloader.currentTemplateTask_delegate$lambda$9$lambda$8(final, application);
+                                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:192: error: illegal start of type
+                CrossListPreloader.currentTemplateTask_delegate$lambda$9$lambda$8(final, application);
+                                                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:192: error: ';' expected
+                CrossListPreloader.currentTemplateTask_delegate$lambda$9$lambda$8(final, application);
+                                                                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:264: error: illegal start of expression
+                CrossListPreloader.allHistoryTemplatesTask_delegate$lambda$12$lambda$11(final);
+                                                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:264: error: illegal start of type
+                CrossListPreloader.allHistoryTemplatesTask_delegate$lambda$12$lambda$11(final);
+                                                                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:307: error: illegal start of expression
+                CrossListPreloader.allPresetTemplateTask_delegate$lambda$15$lambda$14(final);
+                                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:307: error: illegal start of type
+                CrossListPreloader.allPresetTemplateTask_delegate$lambda$15$lambda$14(final);
+                                                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController.java:388: error: illegal start of expression
+                    checkOrApplyCurrentTemplate$lambda$7$lambda$5 = TemplateApplyController.checkOrApplyCurrentTemplate$lambda$7$lambda$5(final, templateItemBean);
+                                                                                                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController.java:388: error: illegal start of type
+                    checkOrApplyCurrentTemplate$lambda$7$lambda$5 = TemplateApplyController.checkOrApplyCurrentTemplate$lambda$7$lambda$5(final, templateItemBean);
+                                                                                                                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController.java:388: error: ';' expected
+                    checkOrApplyCurrentTemplate$lambda$7$lambda$5 = TemplateApplyController.checkOrApplyCurrentTemplate$lambda$7$lambda$5(final, templateItemBean);
+                                                                                                                                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController.java:394: error: illegal start of type
+                    final.currentTemplateApplyCompleted(templateItemBean, true);
+                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateView.java:741: error: illegal start of expression
+                    startDeleteTemplateAnim$lambda$27$lambda$26 = SettingsTemplateView.startDeleteTemplateAnim$lambda$27$lambda$26(final);
+                                                                                                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateView.java:741: error: illegal start of type
+                    startDeleteTemplateAnim$lambda$27$lambda$26 = SettingsTemplateView.startDeleteTemplateAnim$lambda$27$lambda$26(final);
+                                                                                                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\DeviceScreenshotHelper.java:1271: error: class expected
+                boolean.onScreenshotPreviewLoaded(imageView);
+                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\DeviceScreenshotHelper.java:1271: error: ';' expected
+                boolean.onScreenshotPreviewLoaded(imageView);
+                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\DeviceScreenshotHelper.java:1271: error: not a statement
+                boolean.onScreenshotPreviewLoaded(imageView);
+                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\DeviceScreenshotHelper.java:1271: error: ';' expected
+                boolean.onScreenshotPreviewLoaded(imageView);
+                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:710: error: illegal start of expression
+                onShowListener2 = final.onShowListener;
+                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:710: error: illegal start of type
+                onShowListener2 = final.onShowListener;
+                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:710: error: not a statement
+                onShowListener2 = final.onShowListener;
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:712: error: illegal start of expression
+                onShowListener3 = final.onShowListener;
+                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:712: error: illegal start of type
+                onShowListener3 = final.onShowListener;
+                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:712: error: not a statement
+                onShowListener3 = final.onShowListener;
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController.java:370: error: illegal start of expression
+                    checkOccludedRemoteAnimation$lambda$4$lambda$3 = ShortcutOccludedAnimController.checkOccludedRemoteAnimation$lambda$4$lambda$3(final);
+                                                                                                                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController.java:370: error: illegal start of type
+                    checkOccludedRemoteAnimation$lambda$4$lambda$3 = ShortcutOccludedAnimController.checkOccludedRemoteAnimation$lambda$4$lambda$3(final);
+                                                                                                                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutUnoccludedAnimController.java:149: error: illegal start of expression
+                checkUnoccludedRemoteAnimation$lambda$2$lambda$1 = ShortcutUnoccludedAnimController.checkUnoccludedRemoteAnimation$lambda$2$lambda$1(final);
+                                                                                                                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutUnoccludedAnimController.java:149: error: illegal start of type
+                checkUnoccludedRemoteAnimation$lambda$2$lambda$1 = ShortcutUnoccludedAnimController.checkUnoccludedRemoteAnimation$lambda$2$lambda$1(final);
+                                                                                                                                                          ^
+80 errors
+
+[Incubating] Problems report is available at: file:///D:/code/MiuiAod/MiuiAod/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: not a statement
+                      addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: not a statement
+                      addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\DeviceScreenshotHelper.java:1271: error: not a statement
+                  boolean.onScreenshotPreviewLoaded(imageView);
+                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:710: error: not a statement
+                  onShowListener2 = final.onShowListener;
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:712: error: not a statement
+                  onShowListener3 = final.onShowListener;
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\base\ForwardTransitionConsumer.java:187: error: illegal start of expression
+                  ForwardTransitionConsumer.accept$lambda$5$lambda$4$lambda$0(final, booleanRef, outlineElement);
+                                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: illegal start of expression
+                      addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:119: error: illegal start of expression
+                      FastPlayerManager.startNormalVideo$lambda$5$lambda$4$lambda$2(final);
+                                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:206: error: illegal start of expression
+                      FastPlayerManager.startDepthVideo$lambda$10$lambda$9$lambda$7(final);
+                                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView.java:1161: error: illegal start of expression
+                  CombinedWallpaperView.onDrawFrame$lambda$31$lambda$30(final);
+                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView.java:1174: error: illegal start of expression
+                      CombinedWallpaperView.onDrawFrame$lambda$31$lambda$30$lambda$29(final);
+                                                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryAdapter.java:535: error: illegal start of expression
+                  HistoryAdapter.onBind$lambda$6$lambda$5$lambda$4(final, context, baseTemplateView, baseTemplateView2, historyItemBean);
+                                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment.java:1441: error: illegal start of expression
+                  refreshWithDefaultData$lambda$32$lambda$31 = MainFragment.refreshWithDefaultData$lambda$32$lambda$31(final);
+                                                                                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment.java:1464: error: illegal start of expression
+                      MainFragment.refreshWithDefaultData$lambda$32$lambda$31$lambda$30$lambda$29(final, baseTemplateView);
+                                                                                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:192: error: illegal start of expression
+                  CrossListDataModel.thirdPartyThemeTask_delegate$lambda$4$lambda$3(final);
+                                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:240: error: illegal start of expression
+                  CrossListDataModel.currentTemplateTask_delegate$lambda$9$lambda$8(final, context);
+                                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:313: error: illegal start of expression
+                  CrossListDataModel.allHistoryTemplatesTask_delegate$lambda$12$lambda$11(final);
+                                                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:380: error: illegal start of expression
+                  CrossListDataModel.allPresetTemplateTask_delegate$lambda$15$lambda$14(final);
+                                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:137: error: illegal start of expression
+                  thirdPartyThemeSupplier_delegate$lambda$1$lambda$0 = CrossListDataProvider.thirdPartyThemeSupplier_delegate$lambda$1$lambda$0(final);
+                                                                                                                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:163: error: illegal start of expression
+                  currentTemplateSupplier_delegate$lambda$4$lambda$3 = CrossListDataProvider.currentTemplateSupplier_delegate$lambda$4$lambda$3(final, context);
+                                                                                                                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:195: error: illegal start of expression
+                  allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6 = CrossListDataProvider.allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6(final, context);
+                                                                                                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:237: error: illegal start of expression
+                  allPresetTemplateSupplier_delegate$lambda$11$lambda$10 = CrossListDataProvider.allPresetTemplateSupplier_delegate$lambda$11$lambda$10(final, context);
+                                                                                                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:105: error: illegal start of expression
+                  CrossListPreloader.preload$lambda$1$lambda$0(final);
+                                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:124: error: illegal start of expression
+                  CrossListPreloader.thirdPartyThemeTask_delegate$lambda$5$lambda$4(final);
+                                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:192: error: illegal start of expression
+                  CrossListPreloader.currentTemplateTask_delegate$lambda$9$lambda$8(final, application);
+                                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:264: error: illegal start of expression
+                  CrossListPreloader.allHistoryTemplatesTask_delegate$lambda$12$lambda$11(final);
+                                                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:307: error: illegal start of expression
+                  CrossListPreloader.allPresetTemplateTask_delegate$lambda$15$lambda$14(final);
+                                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController.java:388: error: illegal start of expression
+                      checkOrApplyCurrentTemplate$lambda$7$lambda$5 = TemplateApplyController.checkOrApplyCurrentTemplate$lambda$7$lambda$5(final, templateItemBean);
+                                                                                                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateView.java:741: error: illegal start of expression
+                      startDeleteTemplateAnim$lambda$27$lambda$26 = SettingsTemplateView.startDeleteTemplateAnim$lambda$27$lambda$26(final);
+                                                                                                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:710: error: illegal start of expression
+                  onShowListener2 = final.onShowListener;
+                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:712: error: illegal start of expression
+                  onShowListener3 = final.onShowListener;
+                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController.java:370: error: illegal start of expression
+                      checkOccludedRemoteAnimation$lambda$4$lambda$3 = ShortcutOccludedAnimController.checkOccludedRemoteAnimation$lambda$4$lambda$3(final);
+                                                                                                                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutUnoccludedAnimController.java:149: error: illegal start of expression
+                  checkUnoccludedRemoteAnimation$lambda$2$lambda$1 = ShortcutUnoccludedAnimController.checkUnoccludedRemoteAnimation$lambda$2$lambda$1(final);
+                                                                                                                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\base\ForwardTransitionConsumer.java:187: error: illegal start of type
+                  ForwardTransitionConsumer.accept$lambda$5$lambda$4$lambda$0(final, booleanRef, outlineElement);
+                                                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: illegal start of type
+                      addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:119: error: illegal start of type
+                      FastPlayerManager.startNormalVideo$lambda$5$lambda$4$lambda$2(final);
+                                                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:125: error: illegal start of type
+                      final.onFirstFrame(str);
+                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:206: error: illegal start of type
+                      FastPlayerManager.startDepthVideo$lambda$10$lambda$9$lambda$7(final);
+                                                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\FastPlayerManager.java:212: error: illegal start of type
+                      final.onFirstFrame();
+                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView.java:254: error: illegal start of type
+                  final.setBackground(null);
+                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView.java:1161: error: illegal start of type
+                  CombinedWallpaperView.onDrawFrame$lambda$31$lambda$30(final);
+                                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\wallpaper\CombinedWallpaperView.java:1174: error: illegal start of type
+                      CombinedWallpaperView.onDrawFrame$lambda$31$lambda$30$lambda$29(final);
+                                                                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryAdapter.java:535: error: illegal start of type
+                  HistoryAdapter.onBind$lambda$6$lambda$5$lambda$4(final, context, baseTemplateView, baseTemplateView2, historyItemBean);
+                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment.java:1441: error: illegal start of type
+                  refreshWithDefaultData$lambda$32$lambda$31 = MainFragment.refreshWithDefaultData$lambda$32$lambda$31(final);
+                                                                                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment.java:1464: error: illegal start of type
+                      MainFragment.refreshWithDefaultData$lambda$32$lambda$31$lambda$30$lambda$29(final, baseTemplateView);
+                                                                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:192: error: illegal start of type
+                  CrossListDataModel.thirdPartyThemeTask_delegate$lambda$4$lambda$3(final);
+                                                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:240: error: illegal start of type
+                  CrossListDataModel.currentTemplateTask_delegate$lambda$9$lambda$8(final, context);
+                                                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:313: error: illegal start of type
+                  CrossListDataModel.allHistoryTemplatesTask_delegate$lambda$12$lambda$11(final);
+                                                                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:380: error: illegal start of type
+                  CrossListDataModel.allPresetTemplateTask_delegate$lambda$15$lambda$14(final);
+                                                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:137: error: illegal start of type
+                  thirdPartyThemeSupplier_delegate$lambda$1$lambda$0 = CrossListDataProvider.thirdPartyThemeSupplier_delegate$lambda$1$lambda$0(final);
+                                                                                                                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:163: error: illegal start of type
+                  currentTemplateSupplier_delegate$lambda$4$lambda$3 = CrossListDataProvider.currentTemplateSupplier_delegate$lambda$4$lambda$3(final, context);
+                                                                                                                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:195: error: illegal start of type
+                  allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6 = CrossListDataProvider.allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6(final, context);
+                                                                                                                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:237: error: illegal start of type
+                  allPresetTemplateSupplier_delegate$lambda$11$lambda$10 = CrossListDataProvider.allPresetTemplateSupplier_delegate$lambda$11$lambda$10(final, context);
+                                                                                                                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:105: error: illegal start of type
+                  CrossListPreloader.preload$lambda$1$lambda$0(final);
+                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:124: error: illegal start of type
+                  CrossListPreloader.thirdPartyThemeTask_delegate$lambda$5$lambda$4(final);
+                                                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:192: error: illegal start of type
+                  CrossListPreloader.currentTemplateTask_delegate$lambda$9$lambda$8(final, application);
+                                                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:264: error: illegal start of type
+                  CrossListPreloader.allHistoryTemplatesTask_delegate$lambda$12$lambda$11(final);
+                                                                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:307: error: illegal start of type
+                  CrossListPreloader.allPresetTemplateTask_delegate$lambda$15$lambda$14(final);
+                                                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController.java:388: error: illegal start of type
+                      checkOrApplyCurrentTemplate$lambda$7$lambda$5 = TemplateApplyController.checkOrApplyCurrentTemplate$lambda$7$lambda$5(final, templateItemBean);
+                                                                                                                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController.java:394: error: illegal start of type
+                      final.currentTemplateApplyCompleted(templateItemBean, true);
+                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\settings\SettingsTemplateView.java:741: error: illegal start of type
+                      startDeleteTemplateAnim$lambda$27$lambda$26 = SettingsTemplateView.startDeleteTemplateAnim$lambda$27$lambda$26(final);
+                                                                                                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:710: error: illegal start of type
+                  onShowListener2 = final.onShowListener;
+                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\view\AutoBottomSheet.java:712: error: illegal start of type
+                  onShowListener3 = final.onShowListener;
+                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutOccludedAnimController.java:370: error: illegal start of type
+                      checkOccludedRemoteAnimation$lambda$4$lambda$3 = ShortcutOccludedAnimController.checkOccludedRemoteAnimation$lambda$4$lambda$3(final);
+                                                                                                                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\controller\ShortcutUnoccludedAnimController.java:149: error: illegal start of type
+                  checkUnoccludedRemoteAnimation$lambda$2$lambda$1 = ShortcutUnoccludedAnimController.checkUnoccludedRemoteAnimation$lambda$2$lambda$1(final);
+                                                                                                                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\base\ForwardTransitionConsumer.java:187: error: ';' expected
+                  ForwardTransitionConsumer.accept$lambda$5$lambda$4$lambda$0(final, booleanRef, outlineElement);
+                                                                                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: <identifier> expected
+                      addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: ';' expected
+                      addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\edit\base\EffectsTemplateView.java:700: error: ';' expected
+                      addAIGenerateButton$lambda$12$lambda$10 = EffectsTemplateView.addAIGenerateButton$lambda$12$lambda$10(final, (WallpaperInfo) obj);
+                                                                                                                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\history\HistoryAdapter.java:535: error: ';' expected
+                  HistoryAdapter.onBind$lambda$6$lambda$5$lambda$4(final, context, baseTemplateView, baseTemplateView2, historyItemBean);
+                                                                                                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\MainFragment.java:1464: error: ';' expected
+                      MainFragment.refreshWithDefaultData$lambda$32$lambda$31$lambda$30$lambda$29(final, baseTemplateView);
+                                                                                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataModel.java:240: error: ';' expected
+                  CrossListDataModel.currentTemplateTask_delegate$lambda$9$lambda$8(final, context);
+                                                                                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:163: error: ';' expected
+                  currentTemplateSupplier_delegate$lambda$4$lambda$3 = CrossListDataProvider.currentTemplateSupplier_delegate$lambda$4$lambda$3(final, context);
+                                                                                                                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:195: error: ';' expected
+                  allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6 = CrossListDataProvider.allHistoryTemplatesSupplier_delegate$lambda$7$lambda$6(final, context);
+                                                                                                                                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListDataProvider.java:237: error: ';' expected
+                  allPresetTemplateSupplier_delegate$lambda$11$lambda$10 = CrossListDataProvider.allPresetTemplateSupplier_delegate$lambda$11$lambda$10(final, context);
+                                                                                                                                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\model\CrossListPreloader.java:192: error: ';' expected
+                  CrossListPreloader.currentTemplateTask_delegate$lambda$9$lambda$8(final, application);
+                                                                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\homepage\util\TemplateApplyController.java:388: error: ';' expected
+                      checkOrApplyCurrentTemplate$lambda$7$lambda$5 = TemplateApplyController.checkOrApplyCurrentTemplate$lambda$7$lambda$5(final, templateItemBean);
+                                                                                                                                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\DeviceScreenshotHelper.java:1271: error: class expected
+                  boolean.onScreenshotPreviewLoaded(imageView);
+                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\DeviceScreenshotHelper.java:1271: error: ';' expected
+                  boolean.onScreenshotPreviewLoaded(imageView);
+                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\utils\DeviceScreenshotHelper.java:1271: error: ';' expected
+                  boolean.onScreenshotPreviewLoaded(imageView);
+                                                             ^
+  80 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 34s
+16 actionable tasks: 16 executed

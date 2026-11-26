@@ -1,0 +1,134 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.9.0) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4279: error: cannot find symbol
+                            Log.w("Keyguard-Editor-TemplateApiImpl", "require VideoDeep LockScreenWallpaper lockWallpaperFromWMS:" + z8 + " homeWallpaperFromMiuiWMS=" + false + " lockWallpaperFromMiuiWMS=" + false + " isThirdPartyTheme()=" + templateApiImpl.isThirdPartyTheme());
+                                                                                                                                     ^
+  symbol:   variable z8
+  location: class TemplateApiImpl
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4452: error: cannot find symbol
+                        Log.w("Keyguard-Editor-TemplateApiImpl", "require VideoDeep LockScreenWallpaper lockWallpaperFromWMS:" + z8 + " homeWallpaperFromMiuiWMS=" + false + " lockWallpaperFromMiuiWMS=" + false + " isThirdPartyTheme()=" + templateApiImpl.isThirdPartyTheme());
+                                                                                                                                 ^
+  symbol:   variable z8
+  location: class TemplateApiImpl
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4566: error: cannot find symbol
+                    Log.w("Keyguard-Editor-TemplateApiImpl", "require VideoDeep LockScreenWallpaper lockWallpaperFromWMS:" + z8 + " homeWallpaperFromMiuiWMS=" + false + " lockWallpaperFromMiuiWMS=" + false + " isThirdPartyTheme()=" + templateApiImpl.isThirdPartyTheme());
+                                                                                                                             ^
+  symbol:   variable z8
+  location: class TemplateApiImpl
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4687: error: cannot find symbol
+            Log.w("Keyguard-Editor-TemplateApiImpl", "require VideoDeep LockScreenWallpaper lockWallpaperFromWMS:" + z8 + " homeWallpaperFromMiuiWMS=" + false + " lockWallpaperFromMiuiWMS=" + false + " isThirdPartyTheme()=" + templateApiImpl.isThirdPartyTheme());
+                                                                                                                     ^
+  symbol:   variable z8
+  location: class TemplateApiImpl
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6562: error: incompatible types: boolean cannot be converted to int
+                            WallpaperInfo wallpaperInfo26 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams, false, galleryContent, false, null, isSupportLoop, false, null, null, null, null, null, 0, false, false, 0, wallpaperInfo25 == null ? wallpaperInfo25.getExtraInfo() : null, false, Boolean.valueOf(z11));
+                                                                                                                                                                                                                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: incompatible types: boolean cannot be converted to int
+            WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, false, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                                                                                                                                                                                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:7808: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+            declaredMethod.invoke(newInstance, new String[]{"Wallpaper BBQ wrapper"});
+                                               ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+6 errors
+1 warning
+
+> Task :app:compileDebugJavaWithJavac FAILED
+
+[Incubating] Problems report is available at: file:///D:/code/MiuiAod/MiuiAod/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:7808: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+              declaredMethod.invoke(newInstance, new String[]{"Wallpaper BBQ wrapper"});
+                                                 ^
+    cast to Object for a varargs call
+    cast to Object[] for a non-varargs call and to suppress this warning
+  Note: Recompile with -Xlint:deprecation for details.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6562: error: incompatible types: boolean cannot be converted to int
+                              WallpaperInfo wallpaperInfo26 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams, false, galleryContent, false, null, isSupportLoop, false, null, null, null, null, null, 0, false, false, 0, wallpaperInfo25 == null ? wallpaperInfo25.getExtraInfo() : null, false, Boolean.valueOf(z11));
+                                                                                                                                                                                                                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: incompatible types: boolean cannot be converted to int
+              WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, false, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                                                                                                                                                                                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4279: error: cannot find symbol
+                              Log.w("Keyguard-Editor-TemplateApiImpl", "require VideoDeep LockScreenWallpaper lockWallpaperFromWMS:" + z8 + " homeWallpaperFromMiuiWMS=" + false + " lockWallpaperFromMiuiWMS=" + false + " isThirdPartyTheme()=" + templateApiImpl.isThirdPartyTheme());
+                                                                                                                                       ^
+    symbol:   variable z8
+    location: class TemplateApiImpl
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4452: error: cannot find symbol
+                          Log.w("Keyguard-Editor-TemplateApiImpl", "require VideoDeep LockScreenWallpaper lockWallpaperFromWMS:" + z8 + " homeWallpaperFromMiuiWMS=" + false + " lockWallpaperFromMiuiWMS=" + false + " isThirdPartyTheme()=" + templateApiImpl.isThirdPartyTheme());
+                                                                                                                                   ^
+    symbol:   variable z8
+    location: class TemplateApiImpl
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4566: error: cannot find symbol
+                      Log.w("Keyguard-Editor-TemplateApiImpl", "require VideoDeep LockScreenWallpaper lockWallpaperFromWMS:" + z8 + " homeWallpaperFromMiuiWMS=" + false + " lockWallpaperFromMiuiWMS=" + false + " isThirdPartyTheme()=" + templateApiImpl.isThirdPartyTheme());
+                                                                                                                               ^
+    symbol:   variable z8
+    location: class TemplateApiImpl
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4687: error: cannot find symbol
+              Log.w("Keyguard-Editor-TemplateApiImpl", "require VideoDeep LockScreenWallpaper lockWallpaperFromWMS:" + z8 + " homeWallpaperFromMiuiWMS=" + false + " lockWallpaperFromMiuiWMS=" + false + " isThirdPartyTheme()=" + templateApiImpl.isThirdPartyTheme());
+                                                                                                                       ^
+    symbol:   variable z8
+    location: class TemplateApiImpl
+  Note: Recompile with -Xlint:unchecked for details.
+  Note: Some input files use or override a deprecated API.
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  Note: Some input files use unchecked or unsafe operations.
+  6 errors
+  1 warning
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 5s
+15 actionable tasks: 1 executed, 14 up-to-date

@@ -1,0 +1,31 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.miui.lockscreeninfo;
+
+public final class R {
+
+    public static final class dimen {
+        public static final int blur_radius = 2131165483;
+        public static final int height_a = 2131165810;
+        public static final int height_b = 2131165811;
+        public static final int layout_padding_left_a_h = 2131166791;
+        public static final int layout_padding_right_a = 2131166792;
+        public static final int layout_padding_right_a_h = 2131166793;
+        public static final int layout_padding_top_a = 2131166794;
+        public static final int layout_padding_top_a_h = 2131166795;
+        public static final int layout_padding_top_b = 2131166796;
+        public static final int layout_padding_top_b_l18 = 2131166797;
+        public static final int layout_padding_top_b_long_screen = 2131166798;
+        public static final int padding_bottom_b = 2131169389;
+        public static final int textsize_a_h = 2131169528;
+        public static final int textsize_a_v = 2131169529;
+        public static final int textsize_b = 2131169530;
+        public static final int textsize_max_a = 2131169531;
+        public static final int textsize_max_b = 2131169532;
+        public static final int width_a = 2131169918;
+        public static final int width_a_h = 2131169919;
+        public static final int width_b = 2131169920;
+    }
+}
+

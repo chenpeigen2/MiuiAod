@@ -72,6 +72,12 @@ dependencies {
     // android/* 框架桩、systemui.miui、effect_engine、appfunctions 等），见 README「依赖边界」。
     implementation(files("libs/classes.jar"))
     compileOnly(files("libs/hiddenapi-stubs.jar"))
+    // Compile-time-only stand-ins for `org.libpag` (the PAG animation SDK): the
+    // original APK never embeds it, the host process supplies it at runtime.
+    // A prebuilt jar (instead of a source dir) keeps the stubs out of the dex,
+    // so the rebuilt APK's class set matches the original exactly.
+    //   source: pag-stubs/src, rebuild with tools/build_pag_stubs.py
+    compileOnly(files("libs/pag-stubs.jar"))
     compileOnly(files("libs/lombok.jar"))
     annotationProcessor(files("libs/lombok.jar"))
 
@@ -83,9 +89,10 @@ dependencies {
     implementation("org.greenrobot:greendao:3.3.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-guava:1.9.0") {
-        exclude(group = "com.google.guava", module = "guava")
-    }
+    // kotlinx-coroutines-guava 不在此处声明：Maven 的 1.9.0 产物需要 Guava 核心
+    // （Futures / internal.InternalFutures），而原包从未包含 Guava 核心类。
+    // 原包的 R8 收缩版 kotlinx/coroutines/guava/* 完整保留在 libs/classes.jar 中
+    // （见 tools/trim_classes_jar.py 的 KEEP_FROM_JAR），引用图与原包一致。
     implementation("com.squareup.okio:okio:1.17.4")
 }
 

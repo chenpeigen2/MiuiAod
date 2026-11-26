@@ -1,0 +1,113 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.miui.support.cardview;
+
+public final class R {
+
+    public static final class array {
+    }
+
+    public static final class attr {
+        public static final int cardViewStyle = 2130968919;
+        public static final int isLightTheme = 2130969687;
+    }
+
+    public static final class bool {
+    }
+
+    public static final class color {
+    }
+
+    public static final class dimen {
+    }
+
+    public static final class drawable {
+    }
+
+    public static final class fraction {
+    }
+
+    public static final class id {
+    }
+
+    public static final class integer {
+    }
+
+    public static final class layout {
+    }
+
+    public static final class string {
+    }
+
+    public static final class style {
+    }
+
+    public static final class styleable {
+        public static final int[] ActionIconDrawable = new int[]{2130968661, 2130968662, 2130968663, 2130968664, 2130968665};
+        public static final int[] BackgroundOutline = new int[]{0x1010003, 16843551};
+        public static final int BackgroundOutline_android_alpha = 1;
+        public static final int[] Capability = new int[]{2130970350, 2130970465};
+        public static final int[] CardDrawable = new int[]{2130968767, 2130968917, 2130970194, 2130970198, 2130970201, 2130970205, 2130970359, 2130970626};
+        public static final int CardDrawable_backgroundColor = 0;
+        public static final int CardDrawable_cardRadius = 1;
+        public static final int CardDrawable_paddingBottom = 2;
+        public static final int CardDrawable_paddingLeft = 3;
+        public static final int CardDrawable_paddingRight = 4;
+        public static final int CardDrawable_paddingTop = 5;
+        public static final int CardDrawable_radiusMode = 6;
+        public static final int CardDrawable_supportOutline = 7;
+        public static final int[] CardStateDrawable = new int[]{2130968707, 2130968960, 2130969520, 2130969583, 2130969619, 2130969621, 2130969622, 2130970149, 2130970313, 2130970816, 2130970819, 2130970940};
+        public static final int CardStateDrawable_activatedAlpha = 0;
+        public static final int CardStateDrawable_checkedAlpha = 1;
+        public static final int CardStateDrawable_focusedAlpha = 2;
+        public static final int CardStateDrawable_height = 3;
+        public static final int CardStateDrawable_hoveredAlpha = 5;
+        public static final int CardStateDrawable_hoveredCheckedAlpha = 6;
+        public static final int CardStateDrawable_normalAlpha = 7;
+        public static final int CardStateDrawable_pressedAlpha = 8;
+        public static final int CardStateDrawable_tintColor = 9;
+        public static final int CardStateDrawable_tintRadius = 10;
+        public static final int CardStateDrawable_width = 11;
+        public static final int[] CardView = new int[]{16843071, 0x1010140, 0x1010161, 16843106, 16843107, 16843108, 2130968893, 2130968894, 2130968895, 2130968896, 2130968897, 2130968915, 2130968916, 2130968918, 2130969182, 2130969183, 2130969185, 2130969186, 2130969188, 2130970059, 2130970060, 2130970061, 2130970062, 2130970064, 2130970065, 2130970066, 2130970067, 2130970068, 2130970069, 2130970187};
+        public static final int CardView_android_shadowColor = 2;
+        public static final int CardView_android_shadowDx = 3;
+        public static final int CardView_android_shadowDy = 4;
+        public static final int CardView_android_shadowRadius = 5;
+        public static final int CardView_cardBlendColorModes = 7;
+        public static final int CardView_cardBlendColors = 8;
+        public static final int CardView_miuix_blurRadius = 19;
+        public static final int CardView_miuix_blurSelfBackground = 20;
+        public static final int CardView_miuix_drawStrokeOverlay = 21;
+        public static final int CardView_miuix_shadowDispersion = 22;
+        public static final int CardView_miuix_strokeColor = 23;
+        public static final int CardView_miuix_strokeGradientColors = 24;
+        public static final int CardView_miuix_strokeGradientPositions = 25;
+        public static final int CardView_miuix_strokeWidth = 26;
+        public static final int CardView_miuix_useCompatShadow = 27;
+        public static final int CardView_miuix_useSmooth = 28;
+        public static final int CardView_outlineStyle = 29;
+        public static final int[] ColorStateListItem = new int[]{16843173, 16843551, 16844359, 2130968724, 2130969734};
+        public static final int[] FontFamily = new int[]{2130969529, 2130969530, 2130969531, 2130969532, 2130969533, 2130969534, 2130969535};
+        public static final int[] FontFamilyFont = new int[]{16844082, 16844083, 16844095, 16844143, 16844144, 2130969522, 2130969536, 2130969537, 2130969538, 2130970894};
+        public static final int[] GradientColor = new int[]{16843165, 16843166, 0x10101A1, 16843170, 16843171, 16843172, 0x1010201, 16843275, 0x1010510, 0x1010511, 16844050, 16844051};
+        public static final int[] GradientColorItem = new int[]{16843173, 16844052};
+        public static final int[] Level = new int[]{2130969948, 2130969973, 2130970689};
+        public static final int[] MiuixInsets = new int[]{2130970032, 2130970033, 2130970034, 2130970035, 2130970036, 2130970037, 2130970038};
+        public static final int[] MiuixManifest = new int[]{2130969827, 2130970077, 2130970126};
+        public static final int[] MiuixManifestModule = new int[]{2130969251, 2130969948, 2130969973, 2130970126, 2130970689};
+        public static final int[] MiuixManifestUsesSdk = new int[]{2130969948, 2130969973, 2130970689};
+        public static final int[] MiuixSmoothContainerDrawable = new int[]{16843176, 16843177, 0x10101AA, 16843179, 16843180, 16843604, 2130970064, 2130970067, 2130970069};
+        public static final int[] MiuixSmoothContainerDrawable2 = new int[]{16843176, 16843177, 0x10101AA, 16843179, 16843180, 16843604, 2130970063, 2130970064, 2130970067, 2130970069};
+        public static final int[] MiuixSmoothFrameLayout = new int[]{16843176, 16843177, 0x10101AA, 16843179, 16843180, 16843604, 2130970064, 2130970067};
+        public static final int[] MiuixSmoothFrameLayout2 = new int[]{16843176, 16843177, 0x10101AA, 16843179, 16843180, 16843604, 2130970063, 2130970064, 2130970067, 2130970069};
+        public static final int[] MiuixSmoothGradientDrawable = new int[]{16843604, 2130970063, 2130970064, 2130970067, 2130970069};
+        public static final int[] OutlineProvider = new int[]{0x1010003};
+        public static final int OutlineProvider_android_name = 0;
+        public static final int[] ResponsiveSpec = new int[]{0x10100D0, 2130969348, 2130969589};
+        public static final int[] ShadowWrapperLayout = new int[]{0x1010161, 16843106, 16843107, 16843108, 2130970970};
+        public static final int[] SymbolDrawable = new int[]{16843692, 2130970638, 2130970639, 2130970640, 2130970641, 2130970642, 2130970643, 2130970644, 2130970645, 2130970646, 2130970647, 2130970648, 2130970649, 2130970650, 2130970651, 2130970652, 2130970653, 2130970654, 2130970655};
+        public static final int[] Theme = new int[]{2130969068, 2130969069, 2130969071, 2130969076, 2130969077, 2130969079, 2130969080, 2130969082, 2130969085, 2130969087, 2130969092, 2130969096, 2130969097, 2130969099, 2130969100, 2130969101, 2130969102, 2130969103, 2130969105, 2130969109, 2130969111, 2130969119, 2130969124, 2130969126, 2130969127, 2130969129, 2130969131, 2130969133, 2130969134, 2130969136, 2130969137, 2130969138, 2130969141, 2130970369};
+    }
+}
+

@@ -1,0 +1,129 @@
+package com.miui.keyguard.shortcuts.manager;
+
+import android.content.Context;
+import android.net.Uri;
+import android.os.Bundle;
+import com.miui.keyguard.shortcuts.data.ShortcutEntity;
+import com.miui.keyguard.shortcuts.utils.LogUtils;
+import java.util.List;
+import kotlin.Metadata;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.collections.CollectionsKt;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.SourceDebugExtension;
+import kotlinx.coroutines.BuildersKt;
+import kotlinx.coroutines.Dispatchers;
+
+/* compiled from: ShortcutOverlayRepositoryImpl.kt */
+@Metadata
+@SourceDebugExtension
+/* loaded from: classes2.dex */
+public final class ShortcutOverlayRepositoryImpl implements ShortcutOverlayRepository {
+    public final Context context;
+    public static final Companion Companion = new Companion(null);
+    public static final Uri CONTENT_URI = Uri.parse("content://com.android.keyguard.shortcut.MiuiShortcutProvider");
+
+    public ShortcutOverlayRepositoryImpl(Context context) {
+        Intrinsics.checkNotNullParameter(context, "context");
+        this.context = context;
+    }
+
+    /* compiled from: ShortcutOverlayRepositoryImpl.kt */
+    @Metadata
+    public static final class Companion {
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        public Companion() {
+        }
+
+        public final Uri getCONTENT_URI() {
+            return ShortcutOverlayRepositoryImpl.CONTENT_URI;
+        }
+    }
+
+    @Override // com.miui.keyguard.shortcuts.manager.ShortcutOverlayRepository
+    public Object getShortcuts(String str, Continuation continuation) {
+        return getShortcutsInner(str, null, continuation);
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:12:0x0058  */
+    /* JADX WARN: Removed duplicated region for block: B:15:0x005f A[RETURN] */
+    /* JADX WARN: Removed duplicated region for block: B:18:0x0032  */
+    /* JADX WARN: Removed duplicated region for block: B:8:0x0024  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+    */
+    public Object getShortcut(String str, String str2, Continuation continuation) {
+        ShortcutOverlayRepositoryImpl$getShortcut$1 shortcutOverlayRepositoryImpl$getShortcut$1;
+        int i;
+        List list;
+        if (continuation instanceof ShortcutOverlayRepositoryImpl$getShortcut$1) {
+            shortcutOverlayRepositoryImpl$getShortcut$1 = (ShortcutOverlayRepositoryImpl$getShortcut$1) continuation;
+            int i2 = shortcutOverlayRepositoryImpl$getShortcut$1.label;
+            if ((i2 & Integer.MIN_VALUE) != 0) {
+                shortcutOverlayRepositoryImpl$getShortcut$1.label = i2 - Integer.MIN_VALUE;
+                Object obj = shortcutOverlayRepositoryImpl$getShortcut$1.result;
+                Object coroutine_suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+                i = shortcutOverlayRepositoryImpl$getShortcut$1.label;
+                if (i != 0) {
+                    ResultKt.throwOnFailure(obj);
+                    if (str == null || str.length() == 0 || str2 == null || str2.length() == 0) {
+                        LogUtils.logE$default(LogUtils.INSTANCE, "ShortcutOverlayRepositoryImpl", "getShortcut " + str + "-" + str2 + " error, packageName or tag is empty", null, 4, null);
+                        return null;
+                    }
+                    shortcutOverlayRepositoryImpl$getShortcut$1.label = 1;
+                    obj = getShortcutsInner(str, str2, shortcutOverlayRepositoryImpl$getShortcut$1);
+                    if (obj == coroutine_suspended) {
+                        return coroutine_suspended;
+                    }
+                } else {
+                    if (i != 1) {
+                        throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                    }
+                    ResultKt.throwOnFailure(obj);
+                }
+                list = (List) obj;
+                if (list.isEmpty()) {
+                    return (ShortcutEntity) CollectionsKt.first(list);
+                }
+                return null;
+            }
+        }
+        shortcutOverlayRepositoryImpl$getShortcut$1 = new ShortcutOverlayRepositoryImpl$getShortcut$1(this, continuation);
+        Object obj2 = shortcutOverlayRepositoryImpl$getShortcut$1.result;
+        Object coroutine_suspended2 = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        i = shortcutOverlayRepositoryImpl$getShortcut$1.label;
+        if (i != 0) {
+        }
+        list = (List) obj2;
+        if (list.isEmpty()) {
+        }
+    }
+
+    public Object deleteShortcuts(String str, Continuation continuation) {
+        Object deleteInner = deleteInner(str, continuation);
+        return deleteInner == IntrinsicsKt.getCOROUTINE_SUSPENDED() ? deleteInner : Unit.INSTANCE;
+    }
+
+    public final Object deleteInner(String str, Continuation continuation) {
+        Object withContext = BuildersKt.withContext(Dispatchers.getIO(), new ShortcutOverlayRepositoryImpl$deleteInner$2(str, this, null), continuation);
+        return withContext == IntrinsicsKt.getCOROUTINE_SUSPENDED() ? withContext : Unit.INSTANCE;
+    }
+
+    public final Object getShortcutsInner(String str, String str2, Continuation continuation) {
+        Bundle bundle = new Bundle();
+        if (str != null) {
+            bundle.putString("package", str);
+        }
+        if (str2 != null) {
+            bundle.putString("tag", str2);
+        }
+        return BuildersKt.withContext(Dispatchers.getIO(), new ShortcutOverlayRepositoryImpl$getShortcutsInner$4(this, bundle, str, str2, null), continuation);
+    }
+}

@@ -1,0 +1,13 @@
+gradle.projectsEvaluated {
+    def p = rootProject.findProject(':app')
+    if (p != null) {
+        def f = new File(rootProject.projectDir, '../_depwork/cp_gradle.txt')
+        def out = []
+        p.configurations.each { c ->
+            if (c.canBeResolved) {
+                try { out.addAll(c.files.collect { it.absolutePath }) } catch (e) { }
+            }
+        }
+        f.text = out.unique().join('\n')
+    }
+}

@@ -1,0 +1,28 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.miui.keyguardtemplate;
+
+public final class R {
+
+    public static final class dimen {
+        public static final int doodle_width = 2131165758;
+        public static final int sf_shape_height = 2131169417;
+        public static final int sf_shape_margin_bottom = 2131169418;
+        public static final int sf_shape_margin_left = 2131169419;
+        public static final int sf_shape_margin_top = 2131169420;
+        public static final int sf_shape_width = 2131169421;
+    }
+
+    public static final class drawable {
+        public static final int doodle_background_cn = 2131231927;
+        public static final int doodle_background_en = 2131231928;
+        public static final int sf_shape1 = 2131234654;
+        public static final int sf_shape2 = 2131234655;
+        public static final int sf_shape3 = 2131234656;
+        public static final int sf_shape4 = 2131234657;
+        public static final int sf_shape5 = 2131234658;
+        public static final int sf_shape6 = 2131234659;
+    }
+}
+

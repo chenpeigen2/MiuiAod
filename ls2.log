@@ -1,0 +1,518 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.9.0) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac FAILED
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$finalShortcutsFlow$1.java:18: error: LockScreenShortcutsSettingsActivity$finalShortcutsFlow$1 is not abstract and does not override abstract method invoke(Object,Object,Object,Object) in Function4
+public final class LockScreenShortcutsSettingsActivity$finalShortcutsFlow$1 extends SuspendLambda implements Function4<List<? extends ShortcutEntity>, List<? extends String>, List<? extends ShortcutEntity>, Continuation<? super List<? extends ShortcutEntity>>, Object> {
+             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$finalShortcutsFlow$1.java:31: error: method does not override or implement a method from a supertype
+    @Override // kotlin.jvm.functions.Function4
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:120: error: cannot find symbol
+            shortcutOverlayRepository_delegate$lambda$1 = LockScreenShortcutsSettingsActivity.shortcutOverlayRepository_delegate$lambda$1(this.this$0);
+                                                                                                                                              ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:144: error: cannot find symbol
+                job = this.this$0.createAndUpdateWallpaperJob;
+                          ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:146: error: cannot find symbol
+                    Job.DefaultImpls.cancel(job, null);
+                                    ^
+  symbol:   method cancel(Job,<null>)
+  location: class DefaultImpls
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:148: error: cannot find symbol
+                LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity = this.this$0;
+                                                                                              ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:149: error: cannot find symbol
+                launch$default = BuildersKt.launch(LifecycleOwnerKt.getLifecycleScope(lockScreenShortcutsSettingsActivity), Dispatchers.getIO(), null, new LockScreenShortcutsSettingsActivity$wallpaperCallback$1$onWallpaperChanged$1(this.this$0, null));
+                                                                                                                                                                                                                                            ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:136: error: incompatible types: <anonymous WallpaperCallback> cannot be converted to LockScreenShortcutsSettingsActivity$wallpaperCallback$1
+        this.wallpaperCallback = new MiuiWallpaperCallbackWrapper.WallpaperCallback() { // from class: com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$wallpaperCallback$1
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:163: error: cannot find symbol
+                    LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity = this.this$0;
+                                                                                                  ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:175: error: cannot find symbol
+                    LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity = this.this$0;
+                                                                                                  ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:186: error: cannot find symbol
+                this.this$0.handlePackageRemoved(packageName);
+                    ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:153: error: incompatible types: <anonymous PackageChangedCallback> cannot be converted to LockScreenShortcutsSettingsActivity$packageChangedCallback$1
+        this.packageChangedCallback = new MiuiShortcutManager.PackageChangedCallback() { // from class: com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$packageChangedCallback$1
+                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:194: error: method WhileSubscribed in class Companion cannot be applied to given types;
+        StateFlow stateIn2 = FlowKt.stateIn(FlowKt.callbackFlow(new LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1(this, null)), LifecycleOwnerKt.getLifecycleScope(this), SharingStarted.Companion.WhileSubscribed(companion, 0L, 0L), CollectionsKt.emptyList());
+                                                                                                                                                                                                               ^
+  required: long,long
+  found:    Companion,long,long
+  reason: actual and formal argument lists differ in length
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:229: error: non-static variable this cannot be referenced from a static context
+                        return AnonymousClass2.this.emit(null, this);
+                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:455: error: cannot find symbol
+            Job.DefaultImpls.cancel(job, null);
+                            ^
+  symbol:   method cancel(Job,<null>)
+  location: class DefaultImpls
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:483: error: incompatible types: int cannot be converted to boolean
+        recyclerView.addItemDecoration(new GridSpaceItemDecoration(3, recyclerView.getResources().getDimensionPixelSize(R.dimen.keyguard_shortcut_item_horizontal_margin), recyclerView.getResources().getDimensionPixelSize(R.dimen.keyguard_shortcut_item_vertical_margin)));
+                                                                                                                                                                                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:512: error: cannot find symbol
+                LockScreenShortcutsSettingsActivity.initView$lambda$16(this.this$0, view);
+                                                                           ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:524: error: cannot find symbol
+                LockScreenShortcutsSettingsActivity.initView$lambda$17(this.this$0, view);
+                                                                           ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:582: error: cannot find symbol
+                LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity = this.this$0;
+                                                                                              ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:684: error: cannot find symbol
+                LockScreenShortcutsSettingsActivity.refreshListChangedItem$lambda$24(this.this$0, i, positionIdBySelectId);
+                                                                                         ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:744: error: cannot find symbol
+                    this.this$0.displayShowIconAnimation(imageView, drawable);
+                        ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$initWallpaperManager$1$1$1.java:67: error: cannot find symbol
+                invokeSuspend$lambda$0 = LockScreenShortcutsSettingsActivity$initWallpaperManager$1$1$1.invokeSuspend$lambda$0(this.this$0, (Bitmap) obj2);
+                                                                                                                                   ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$initWallpaperManager$1.java:60: error: cannot find symbol
+                LockScreenShortcutsSettingsActivity$initWallpaperManager$1.invokeSuspend$lambda$0(this.this$0, miuiWallpaperManager);
+                                                                                                      ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$initWallpaperManager$1.java:79: error: cannot find symbol
+            Job.DefaultImpls.cancel(job, null);
+                            ^
+  symbol:   method cancel(Job,<null>)
+  location: class DefaultImpls
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:63: error: not an enclosing class: Flow
+                        Object collect = Flow.this.collect(new AnonymousClass2(flowCollector), continuation);
+                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:90: error: non-static variable this cannot be referenced from a static context
+                                return AnonymousClass2.this.emit(null, this);
+                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:144: error: <anonymous com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$4$2> is not abstract and does not override abstract method emit(Object,Continuation) in FlowCollector
+                FlowCollector flowCollector = new FlowCollector() { // from class: com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$4.2
+                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:145: error: method does not override or implement a method from a supertype
+                    @Override // kotlinx.coroutines.flow.FlowCollector
+                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:150: error: cannot find symbol
+                        str = this.this$0.initialLeftName;
+                                  ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:152: error: cannot find symbol
+                            LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity2 = this.this$0;
+                                                                                                           ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:158: error: cannot find symbol
+                            this.this$0.recordShortcutEnter();
+                                ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:160: error: cannot find symbol
+                        i2 = this.this$0.currentLeftSelectedIndex;
+                                 ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:161: error: cannot find symbol
+                        this.this$0.updateLeftIcon(shortcutEntity.getDrawableWithAvailable(), i2 == 0);
+                            ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:162: error: cannot find symbol
+                        this.this$0.refreshCurrentSelectedItems();
+                            ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:63: error: not an enclosing class: Flow
+                        Object collect = Flow.this.collect(new AnonymousClass2(flowCollector), continuation);
+                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:90: error: non-static variable this cannot be referenced from a static context
+                                return AnonymousClass2.this.emit(null, this);
+                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:144: error: <anonymous com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$5$2> is not abstract and does not override abstract method emit(Object,Continuation) in FlowCollector
+                FlowCollector flowCollector = new FlowCollector() { // from class: com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$5.2
+                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:145: error: method does not override or implement a method from a supertype
+                    @Override // kotlinx.coroutines.flow.FlowCollector
+                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:150: error: cannot find symbol
+                        str = this.this$0.initialRightName;
+                                  ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:152: error: cannot find symbol
+                            LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity2 = this.this$0;
+                                                                                                           ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:158: error: cannot find symbol
+                            this.this$0.recordShortcutEnter();
+                                ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:160: error: cannot find symbol
+                        i2 = this.this$0.currentRightSelectedIndex;
+                                 ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:161: error: cannot find symbol
+                        this.this$0.updateRightIcon(shortcutEntity.getDrawableWithAvailable(), i2 == 0);
+                            ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:162: error: cannot find symbol
+                        this.this$0.refreshCurrentSelectedItems();
+                            ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$6.java:53: error: <anonymous com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$6$1> is not abstract and does not override abstract method emit(Object,Continuation) in FlowCollector
+            FlowCollector flowCollector = new FlowCollector() { // from class: com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$6.1
+                                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$6.java:54: error: method does not override or implement a method from a supertype
+                @Override // kotlinx.coroutines.flow.FlowCollector
+                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$6.java:56: error: cannot find symbol
+                    this.this$0.updateAllShortcuts(pair);
+                        ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1.java:187: error: cannot find symbol
+                        producerScope.mo1221trySendJP2dKIU(list);
+                                     ^
+  symbol:   method mo1221trySendJP2dKIU(List)
+  location: variable producerScope of type ProducerScope
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1.java:222: error: cannot find symbol
+                    th = th2;
+                    ^
+  symbol:   variable th
+  location: class LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1.java:225: error: cannot find symbol
+                    throw th;
+                          ^
+  symbol:   variable th
+  location: class LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1.java:234: error: cannot find symbol
+            shortcuts$default = ShortcutOverlayRepository.DefaultImpls.getShortcuts(shortcutOverlayRepository, null, this);
+                                                                      ^
+  symbol:   method getShortcuts(ShortcutOverlayRepositoryImpl,<null>,LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1)
+  location: class DefaultImpls
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1.java:248: error: cannot find symbol
+            th = th3;
+            ^
+  symbol:   variable th
+  location: class LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1.java:40: error: cannot find symbol
+            Job.DefaultImpls.cancel(job, null);
+                            ^
+  symbol:   method cancel(Job,<null>)
+  location: class DefaultImpls
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$wallpaperCallback$1$onWallpaperChanged$1.java:67: error: cannot find symbol
+                invokeSuspend$lambda$0 = LockScreenShortcutsSettingsActivity$wallpaperCallback$1$onWallpaperChanged$1.invokeSuspend$lambda$0(this.this$0, (Bitmap) obj2);
+                                                                                                                                                 ^
+  symbol: variable this$0
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1.java:65: error: cannot find symbol
+                    producerScope.mo1221trySendJP2dKIU(whiteList);
+                                 ^
+  symbol:   method mo1221trySendJP2dKIU(List)
+  location: variable producerScope of type ProducerScope
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1.java:71: error: cannot find symbol
+            producerScope.mo1221trySendJP2dKIU(shortcutManager2.getWhiteList());
+                         ^
+  symbol:   method mo1221trySendJP2dKIU(List)
+  location: variable producerScope of type ProducerScope
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1.java:77: error: cannot find symbol
+                    invokeSuspend$lambda$0 = LockScreenShortcutsSettingsActivity$whileListChangeFlow$1.invokeSuspend$lambda$0(this.this$0, r1);
+                                                                                                                                  ^
+  symbol: variable this$0
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+57 errors
+
+[Incubating] Problems report is available at: file:///D:/code/MiuiAod/MiuiAod/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:194: error: method WhileSubscribed in class Companion cannot be applied to given types;
+          StateFlow stateIn2 = FlowKt.stateIn(FlowKt.callbackFlow(new LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1(this, null)), LifecycleOwnerKt.getLifecycleScope(this), SharingStarted.Companion.WhileSubscribed(companion, 0L, 0L), CollectionsKt.emptyList());
+                                                                                                                                                                                                                 ^
+    required: long,long
+    found:    Companion,long,long
+    reason: actual and formal argument lists differ in length
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:63: error: not an enclosing class: Flow
+                          Object collect = Flow.this.collect(new AnonymousClass2(flowCollector), continuation);
+                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:63: error: not an enclosing class: Flow
+                          Object collect = Flow.this.collect(new AnonymousClass2(flowCollector), continuation);
+                                               ^
+  Note: Recompile with -Xlint:deprecation for details.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1.java:222: error: cannot find symbol
+                      th = th2;
+                      ^
+    symbol:   variable th
+    location: class LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1.java:225: error: cannot find symbol
+                      throw th;
+                            ^
+    symbol:   variable th
+    location: class LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1.java:248: error: cannot find symbol
+              th = th3;
+              ^
+    symbol:   variable th
+    location: class LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1
+  Note: Recompile with -Xlint:unchecked for details.
+  Note: Some input files use or override a deprecated API.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$finalShortcutsFlow$1.java:31: error: method does not override or implement a method from a supertype
+      @Override // kotlin.jvm.functions.Function4
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:145: error: method does not override or implement a method from a supertype
+                      @Override // kotlinx.coroutines.flow.FlowCollector
+                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:145: error: method does not override or implement a method from a supertype
+                      @Override // kotlinx.coroutines.flow.FlowCollector
+                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$6.java:54: error: method does not override or implement a method from a supertype
+                  @Override // kotlinx.coroutines.flow.FlowCollector
+                  ^
+  Note: Some input files use unchecked or unsafe operations.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:146: error: cannot find symbol
+                      Job.DefaultImpls.cancel(job, null);
+                                      ^
+    symbol:   method cancel(Job,<null>)
+    location: class DefaultImpls
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:455: error: cannot find symbol
+              Job.DefaultImpls.cancel(job, null);
+                              ^
+    symbol:   method cancel(Job,<null>)
+    location: class DefaultImpls
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$initWallpaperManager$1.java:79: error: cannot find symbol
+              Job.DefaultImpls.cancel(job, null);
+                              ^
+    symbol:   method cancel(Job,<null>)
+    location: class DefaultImpls
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1.java:187: error: cannot find symbol
+                          producerScope.mo1221trySendJP2dKIU(list);
+                                       ^
+    symbol:   method mo1221trySendJP2dKIU(List)
+    location: variable producerScope of type ProducerScope
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1.java:234: error: cannot find symbol
+              shortcuts$default = ShortcutOverlayRepository.DefaultImpls.getShortcuts(shortcutOverlayRepository, null, this);
+                                                                        ^
+    symbol:   method getShortcuts(ShortcutOverlayRepositoryImpl,<null>,LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1$onChange$1)
+    location: class DefaultImpls
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$overlayShortcutsFlow$1$overlayObserver$1.java:40: error: cannot find symbol
+              Job.DefaultImpls.cancel(job, null);
+                              ^
+    symbol:   method cancel(Job,<null>)
+    location: class DefaultImpls
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1.java:65: error: cannot find symbol
+                      producerScope.mo1221trySendJP2dKIU(whiteList);
+                                   ^
+    symbol:   method mo1221trySendJP2dKIU(List)
+    location: variable producerScope of type ProducerScope
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1.java:71: error: cannot find symbol
+              producerScope.mo1221trySendJP2dKIU(shortcutManager2.getWhiteList());
+                           ^
+    symbol:   method mo1221trySendJP2dKIU(List)
+    location: variable producerScope of type ProducerScope
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:136: error: incompatible types: <anonymous WallpaperCallback> cannot be converted to LockScreenShortcutsSettingsActivity$wallpaperCallback$1
+          this.wallpaperCallback = new MiuiWallpaperCallbackWrapper.WallpaperCallback() { // from class: com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$wallpaperCallback$1
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:153: error: incompatible types: <anonymous PackageChangedCallback> cannot be converted to LockScreenShortcutsSettingsActivity$packageChangedCallback$1
+          this.packageChangedCallback = new MiuiShortcutManager.PackageChangedCallback() { // from class: com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$packageChangedCallback$1
+                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:483: error: incompatible types: int cannot be converted to boolean
+          recyclerView.addItemDecoration(new GridSpaceItemDecoration(3, recyclerView.getResources().getDimensionPixelSize(R.dimen.keyguard_shortcut_item_horizontal_margin), recyclerView.getResources().getDimensionPixelSize(R.dimen.keyguard_shortcut_item_vertical_margin)));
+                                                                                                                                                                                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$finalShortcutsFlow$1.java:18: error: LockScreenShortcutsSettingsActivity$finalShortcutsFlow$1 is not abstract and does not override abstract method invoke(Object,Object,Object,Object) in Function4
+  public final class LockScreenShortcutsSettingsActivity$finalShortcutsFlow$1 extends SuspendLambda implements Function4<List<? extends ShortcutEntity>, List<? extends String>, List<? extends ShortcutEntity>, Continuation<? super List<? extends ShortcutEntity>>, Object> {
+               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:144: error: <anonymous com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$4$2> is not abstract and does not override abstract method emit(Object,Continuation) in FlowCollector
+                  FlowCollector flowCollector = new FlowCollector() { // from class: com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$4.2
+                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:144: error: <anonymous com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$5$2> is not abstract and does not override abstract method emit(Object,Continuation) in FlowCollector
+                  FlowCollector flowCollector = new FlowCollector() { // from class: com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$5.2
+                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$6.java:53: error: <anonymous com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$6$1> is not abstract and does not override abstract method emit(Object,Continuation) in FlowCollector
+              FlowCollector flowCollector = new FlowCollector() { // from class: com.miui.keyguard.shortcuts.list.LockScreenShortcutsSettingsActivity$onCreate$6.1
+                                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:229: error: non-static variable this cannot be referenced from a static context
+                          return AnonymousClass2.this.emit(null, this);
+                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:90: error: non-static variable this cannot be referenced from a static context
+                                  return AnonymousClass2.this.emit(null, this);
+                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:90: error: non-static variable this cannot be referenced from a static context
+                                  return AnonymousClass2.this.emit(null, this);
+                                                        ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:120: error: cannot find symbol
+              shortcutOverlayRepository_delegate$lambda$1 = LockScreenShortcutsSettingsActivity.shortcutOverlayRepository_delegate$lambda$1(this.this$0);
+                                                                                                                                                ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:144: error: cannot find symbol
+                  job = this.this$0.createAndUpdateWallpaperJob;
+                            ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:148: error: cannot find symbol
+                  LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity = this.this$0;
+                                                                                                ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:149: error: cannot find symbol
+                  launch$default = BuildersKt.launch(LifecycleOwnerKt.getLifecycleScope(lockScreenShortcutsSettingsActivity), Dispatchers.getIO(), null, new LockScreenShortcutsSettingsActivity$wallpaperCallback$1$onWallpaperChanged$1(this.this$0, null));
+                                                                                                                                                                                                                                              ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:163: error: cannot find symbol
+                      LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity = this.this$0;
+                                                                                                    ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:175: error: cannot find symbol
+                      LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity = this.this$0;
+                                                                                                    ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:186: error: cannot find symbol
+                  this.this$0.handlePackageRemoved(packageName);
+                      ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:512: error: cannot find symbol
+                  LockScreenShortcutsSettingsActivity.initView$lambda$16(this.this$0, view);
+                                                                             ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:524: error: cannot find symbol
+                  LockScreenShortcutsSettingsActivity.initView$lambda$17(this.this$0, view);
+                                                                             ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:582: error: cannot find symbol
+                  LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity = this.this$0;
+                                                                                                ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:684: error: cannot find symbol
+                  LockScreenShortcutsSettingsActivity.refreshListChangedItem$lambda$24(this.this$0, i, positionIdBySelectId);
+                                                                                           ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity.java:744: error: cannot find symbol
+                      this.this$0.displayShowIconAnimation(imageView, drawable);
+                          ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$initWallpaperManager$1$1$1.java:67: error: cannot find symbol
+                  invokeSuspend$lambda$0 = LockScreenShortcutsSettingsActivity$initWallpaperManager$1$1$1.invokeSuspend$lambda$0(this.this$0, (Bitmap) obj2);
+                                                                                                                                     ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$initWallpaperManager$1.java:60: error: cannot find symbol
+                  LockScreenShortcutsSettingsActivity$initWallpaperManager$1.invokeSuspend$lambda$0(this.this$0, miuiWallpaperManager);
+                                                                                                        ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:150: error: cannot find symbol
+                          str = this.this$0.initialLeftName;
+                                    ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:152: error: cannot find symbol
+                              LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity2 = this.this$0;
+                                                                                                             ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:158: error: cannot find symbol
+                              this.this$0.recordShortcutEnter();
+                                  ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:160: error: cannot find symbol
+                          i2 = this.this$0.currentLeftSelectedIndex;
+                                   ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:161: error: cannot find symbol
+                          this.this$0.updateLeftIcon(shortcutEntity.getDrawableWithAvailable(), i2 == 0);
+                              ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$4.java:162: error: cannot find symbol
+                          this.this$0.refreshCurrentSelectedItems();
+                              ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:150: error: cannot find symbol
+                          str = this.this$0.initialRightName;
+                                    ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:152: error: cannot find symbol
+                              LockScreenShortcutsSettingsActivity lockScreenShortcutsSettingsActivity2 = this.this$0;
+                                                                                                             ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:158: error: cannot find symbol
+                              this.this$0.recordShortcutEnter();
+                                  ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:160: error: cannot find symbol
+                          i2 = this.this$0.currentRightSelectedIndex;
+                                   ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:161: error: cannot find symbol
+                          this.this$0.updateRightIcon(shortcutEntity.getDrawableWithAvailable(), i2 == 0);
+                              ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$5.java:162: error: cannot find symbol
+                          this.this$0.refreshCurrentSelectedItems();
+                              ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$onCreate$6.java:56: error: cannot find symbol
+                      this.this$0.updateAllShortcuts(pair);
+                          ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$wallpaperCallback$1$onWallpaperChanged$1.java:67: error: cannot find symbol
+                  invokeSuspend$lambda$0 = LockScreenShortcutsSettingsActivity$wallpaperCallback$1$onWallpaperChanged$1.invokeSuspend$lambda$0(this.this$0, (Bitmap) obj2);
+                                                                                                                                                   ^
+    symbol: variable this$0
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\shortcuts\list\LockScreenShortcutsSettingsActivity$whileListChangeFlow$1.java:77: error: cannot find symbol
+                      invokeSuspend$lambda$0 = LockScreenShortcutsSettingsActivity$whileListChangeFlow$1.invokeSuspend$lambda$0(this.this$0, r1);
+                                                                                                                                    ^
+    symbol: variable this$0
+  57 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 3s
+15 actionable tasks: 1 executed, 14 up-to-date

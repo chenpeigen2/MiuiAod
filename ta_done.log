@@ -1,0 +1,884 @@
+Picked up JAVA_TOOL_OPTIONS: -Duser.language=en -Duser.country=US
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 36
+
+This Android Gradle plugin (8.9.0) was tested up to compileSdk = 35.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 36.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 36 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=36
+to this project's gradle.properties.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+
+> Task :app:compileDebugJavaWithJavac
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:7808: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+            declaredMethod.invoke(newInstance, new String[]{"Wallpaper BBQ wrapper"});
+                                               ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1152: error: missing return statement
+    }
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2547: error: unreachable statement
+            long currentTimeMillis22 = System.currentTimeMillis();
+                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2579: error: missing return statement
+    }
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5320: error: unreachable statement
+                        Log.e("Keyguard-Editor-TemplateApiImpl", "currentTemplate: " + e, e);
+                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5323: error: unreachable statement
+                    sb = new StringBuilder();
+                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6163: error: unreachable statement
+                    if (!sharedPreferences.getBoolean("os4_history_clock_migrated", false)) {
+                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6183: error: missing return statement
+    }
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:7413: error: missing return statement
+    }
+    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:796: error: variable templateApiImpl might not have been initialized
+                            templateApiImpl.showCantApplyThirdPartyWallpaperToast();
+                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:878: error: variable templateApiImpl might not have been initialized
+                            templateApiImpl.copyVideoForLivePhotoResource(commonConfig2);
+                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1130: error: variable z6 might not have been initialized
+            Log.i("Keyguard-Editor-TemplateApiImpl", "applyTemplate: apply template from main " + z6);
+                                                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1131: error: variable i4 might not have been initialized
+            int i82 = i4;
+                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1132: error: variable z4 might not have been initialized
+            boolean z152 = z4;
+                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1133: error: variable j2 might not have been initialized
+            long j42 = j2;
+                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1134: error: variable z5 might not have been initialized
+            boolean z162 = z5;
+                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1135: error: variable str2 might not have been initialized
+            String str32 = str2;
+                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1136: error: variable i5 might not have been initialized
+            KeyguardEditorMiSightUtil.INSTANCE.templateApplyStart(str32, z152, j42, z6, z162, i5, i82);
+                                                                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1569: error: variable templateApiImpl might not have been initialized
+                        TemplateHistoryConfig historyTemplate = templateApiImpl.getHistoryTemplate(j2);
+                                                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1666: error: variable objectRef might not have been initialized
+                                                    applyEditPageTemplate$lambda$50$lambda$13 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$13(objectRef, templateApiImpl, bitmap4, positionInfo2);
+                                                                                                                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1681: error: variable objectRef might not have been initialized
+                                                            applyEditPageTemplate$lambda$50$lambda$14 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$14(objectRef, templateApiImpl, bitmap5, positionInfo3);
+                                                                                                                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1826: error: variable wallpaperInfo5 might already have been assigned
+                                                        wallpaperInfo5 = wallpaperInfo5;
+                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1865: error: variable positionInfo might not have been initialized
+                                                                    applyEditPageTemplate$lambda$50$lambda$44 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$44(positionInfo, wallpaperInfo5, templateApiImpl3, bitmap13, commonConfig5, generateCurrentTemplateFilePath2, objectRef20);
+                                                                                                                                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1869: error: variable wallpaperInfo5 might already have been assigned
+                                                            wallpaperInfo5 = wallpaperInfo5;
+                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1870: error: variable templateApiImpl3 might already have been assigned
+                                                            templateApiImpl3 = templateApiImpl3;
+                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1963: error: variable templateApiImpl might already have been assigned
+                                                    templateApiImpl = templateApiImpl5;
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1991: error: variable z16 might not have been initialized
+                                            if (z16) {
+                                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2000: error: variable templateApiImpl2 might not have been initialized
+                                                    applyEditPageTemplate$lambda$50$lambda$17 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$17(commonConfig52, objectRef102, bitmap7, templateApiImpl2, wallpaperInfo9, objectRef7, objectRef6);
+                                                                                                                                                                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2005: error: variable templateApiImpl2 might not have been initialized
+                                            final TemplateApiImpl templateApiImpl42 = templateApiImpl2;
+                                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2009: error: variable objectRef might not have been initialized
+                                            final Ref.ObjectRef objectRef122 = objectRef;
+                                                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2010: error: variable objectRef2 might not have been initialized
+                                            final Ref.ObjectRef objectRef132 = objectRef2;
+                                                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2011: error: variable wallpaperInfo5 might already have been assigned
+                                            wallpaperInfo5 = wallpaperInfo9;
+                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2059: error: variable str3 might not have been initialized
+                                            String str62 = str3;
+                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2091: error: variable templateApiImpl3 might not have been initialized
+                                            arrayList.add(templateApiImpl3.runAsync(new Function0() { // from class: com.miui.keyguard.editor.data.template.TemplateApiImpl$$ExternalSyntheticLambda6
+                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2095: error: variable commonConfig3 might not have been initialized
+                                                    applyEditPageTemplate$lambda$50$lambda$46 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$46(TemplateApiImpl.this, commonConfig3);
+                                                                                                                                                                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2102: error: variable commonConfig3 might not have been initialized
+                                            wallpaperInfo6 = commonConfig3.getLockscreenInfo().getWallpaperInfo();
+                                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2107: error: variable objectRef3 might not have been initialized
+                                            objectRef5 = objectRef3;
+                                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2145: error: variable z16 might not have been initialized
+                                    if (z16) {
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2154: error: variable bitmap7 might not have been initialized
+                                            applyEditPageTemplate$lambda$50$lambda$17 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$17(commonConfig522, objectRef1022, bitmap7, templateApiImpl2, wallpaperInfo9, objectRef7, objectRef6);
+                                                                                                                                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2154: error: variable templateApiImpl2 might not have been initialized
+                                            applyEditPageTemplate$lambda$50$lambda$17 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$17(commonConfig522, objectRef1022, bitmap7, templateApiImpl2, wallpaperInfo9, objectRef7, objectRef6);
+                                                                                                                                                                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2158: error: variable bitmap7 might not have been initialized
+                                    Bitmap bitmap1022 = bitmap7;
+                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2159: error: variable templateApiImpl2 might not have been initialized
+                                    final TemplateApiImpl templateApiImpl422 = templateApiImpl2;
+                                                                               ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2163: error: variable objectRef might not have been initialized
+                                    final Ref.ObjectRef objectRef1222 = objectRef;
+                                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2164: error: variable objectRef2 might not have been initialized
+                                    final Ref.ObjectRef objectRef1322 = objectRef2;
+                                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2213: error: variable str3 might not have been initialized
+                                    String str622 = str3;
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2245: error: variable templateApiImpl3 might not have been initialized
+                                    arrayList.add(templateApiImpl3.runAsync(new Function0() { // from class: com.miui.keyguard.editor.data.template.TemplateApiImpl$$ExternalSyntheticLambda6
+                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2249: error: variable commonConfig3 might not have been initialized
+                                            applyEditPageTemplate$lambda$50$lambda$46 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$46(TemplateApiImpl.this, commonConfig3);
+                                                                                                                                                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2256: error: variable commonConfig3 might not have been initialized
+                                    wallpaperInfo6 = commonConfig3.getLockscreenInfo().getWallpaperInfo();
+                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2261: error: variable objectRef3 might not have been initialized
+                                    objectRef5 = objectRef3;
+                                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2332: error: variable offset might not have been initialized
+                                if (offset.length == 4) {
+                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2333: error: variable positionInfo might not have been initialized
+                                    float[] matrixArr3 = positionInfo.getMatrixArr();
+                                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2352: error: variable wallpaperChangedListener might not have been initialized
+                            if (wallpaperChangedListener != null) {
+                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2354: error: variable homeWallpaperChangedListener might not have been initialized
+                            if (homeWallpaperChangedListener != null) {
+                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2359: error: variable l might not have been initialized
+                            templateApiImpl.tryDeleteHistoryTemplateFiles(l);
+                                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2395: error: variable wallpaperChangedListener might not have been initialized
+                            if (wallpaperChangedListener != null) {
+                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2397: error: variable homeWallpaperChangedListener might not have been initialized
+                            if (homeWallpaperChangedListener != null) {
+                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2402: error: variable l might not have been initialized
+                            templateApiImpl.tryDeleteHistoryTemplateFiles(l);
+                                                                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2427: error: variable wallpaperChangedListener might not have been initialized
+                        if (wallpaperChangedListener != null) {
+                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2429: error: variable homeWallpaperChangedListener might not have been initialized
+                        if (homeWallpaperChangedListener != null) {
+                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2434: error: variable l might not have been initialized
+                        templateApiImpl.tryDeleteHistoryTemplateFiles(l);
+                                                                      ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2443: error: variable j2 might not have been initialized
+                if (TemplateSource.INSTANCE.isFromCurrentTemplate(j2)) {
+                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2445: error: variable templateApiImpl might not have been initialized
+                    Context context22 = templateApiImpl.context;
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2446: error: variable commonConfig2 might not have been initialized
+                    WallpaperInfo wallpaperInfo722 = commonConfig2.getLockscreenInfo().getWallpaperInfo();
+                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2454: error: variable isThirdPartyWallpaper might not have been initialized
+                    Log.i("Keyguard-Editor-TemplateApiImpl", "applyTemplate: isThirdPartyWallpaper=" + isThirdPartyWallpaper);
+                                                                                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2470: error: variable wallpaperChangedListener might not have been initialized
+                    if (wallpaperChangedListener != null) {
+                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2472: error: variable homeWallpaperChangedListener might not have been initialized
+                    if (homeWallpaperChangedListener != null) {
+                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2477: error: variable l might not have been initialized
+                    templateApiImpl.tryDeleteHistoryTemplateFiles(l);
+                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2482: error: variable mutex might not have been initialized
+                    mutex.unlock(null);
+                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2486: error: variable templateApiImpl might not have been initialized
+                templateApiImpl.makeCurrentTemplateToHistory(j2);
+                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2490: error: variable commonConfig2 might not have been initialized
+                WallpaperInfo wallpaperInfo7222 = commonConfig2.getLockscreenInfo().getWallpaperInfo();
+                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2498: error: variable isThirdPartyWallpaper might not have been initialized
+                Log.i("Keyguard-Editor-TemplateApiImpl", "applyTemplate: isThirdPartyWallpaper=" + isThirdPartyWallpaper);
+                                                                                                   ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2514: error: variable wallpaperChangedListener might not have been initialized
+                if (wallpaperChangedListener != null) {
+                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2516: error: variable homeWallpaperChangedListener might not have been initialized
+                if (homeWallpaperChangedListener != null) {
+                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2521: error: variable l might not have been initialized
+                templateApiImpl.tryDeleteHistoryTemplateFiles(l);
+                                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2526: error: variable mutex might not have been initialized
+                mutex.unlock(null);
+                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2544: error: variable mutex might not have been initialized
+                mutex.unlock(null);
+                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:3138: error: variable templateApiImpl might not have been initialized
+                    templateApiImpl.updateCurrentTemplate(currentTemplateConfigInternal$default, "clearInvalidWallpaper", false, false);
+                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:3146: error: variable templateApiImpl might not have been initialized
+                FileUtil.delete(templateApiImpl.filePathGenerator.generateCurrentTemplateFilePath(TemplateFilePathGenerator.TemplateFileType.CROP_SUBJECT));
+                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4156: error: variable objectRef9 might already have been assigned
+                                        objectRef9 = objectRef14;
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4208: error: variable wallpaperInfo might not have been initialized
+                                        wallpaperInfo.setOriginResourcePath(copyFile$default);
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4258: error: variable objectRef2 might not have been initialized
+                            objectRef3 = objectRef2;
+                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4262: error: variable valueOf might not have been initialized
+                            sb2.append(valueOf);
+                                       ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4334: error: variable i3 might not have been initialized
+                                if (i3 == 3) {
+                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4391: error: variable i3 might not have been initialized
+                            if (i3 == 3) {
+                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4432: error: variable objectRef2 might not have been initialized
+                        objectRef3 = objectRef2;
+                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4436: error: variable valueOf might not have been initialized
+                        sb22.append(valueOf);
+                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4508: error: variable i3 might not have been initialized
+                        if (i3 == 3) {
+                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4546: error: variable objectRef2 might not have been initialized
+                    objectRef3 = objectRef2;
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4550: error: variable valueOf might not have been initialized
+                    sb222.append(valueOf);
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4622: error: variable i3 might not have been initialized
+                    if (i3 == 3) {
+                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4667: error: variable objectRef2 might not have been initialized
+            objectRef3 = objectRef2;
+                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4671: error: variable valueOf might not have been initialized
+            sb2222.append(valueOf);
+                          ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4743: error: variable i3 might not have been initialized
+            if (i3 == 3) {
+                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5148: error: variable z9 might not have been initialized
+                                                        z8 = z9;
+                                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5163: error: variable templateApiImpl might not have been initialized
+                                                    templateApiImpl.updateCurrentTemplate(commonConfig3, "diff home in common", false, false);
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5166: error: variable templateApiImpl might not have been initialized
+                                                    templateApiImpl.updateOuterWallpaperInfo(commonConfig3, wallpaperTypeInfo, str2);
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5171: error: variable templateApiImpl might not have been initialized
+                                                    templateApiImpl.updateCurrentTemplateWallpaper(wallpaperInfo12, z2);
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5178: error: variable templateApiImpl might not have been initialized
+                                                    templateApiImpl.updateCurrentTemplateWallpaper(wallpaperInfo13, z2);
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5190: error: variable templateApiImpl might not have been initialized
+                                                    templateApiImpl.updateCurrentTemplateWallpaper(wallpaperInfo14, z2);
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5209: error: variable lockWallpaper4 might not have been initialized
+                                        if (lockWallpaper4 != null) {
+                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5211: error: variable z8 might not have been initialized
+                                        if (z8) {
+                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5221: error: variable commonConfig3 might not have been initialized
+                                        WallpaperInfo wallpaperInfo122 = commonConfig3.getHomeInfo().getWallpaperInfo();
+                                                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5223: error: variable templateApiImpl might not have been initialized
+                                        templateApiImpl.updateCurrentTemplateWallpaper(wallpaperInfo122, z2);
+                                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5245: error: variable lockWallpaper4 might not have been initialized
+                                if (lockWallpaper4 != null) {
+                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5247: error: variable z8 might not have been initialized
+                                if (z8) {
+                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5257: error: variable commonConfig3 might not have been initialized
+                                WallpaperInfo wallpaperInfo1222 = commonConfig3.getHomeInfo().getWallpaperInfo();
+                                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5259: error: variable templateApiImpl might not have been initialized
+                                templateApiImpl.updateCurrentTemplateWallpaper(wallpaperInfo1222, z2);
+                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5295: error: variable sb might not have been initialized
+                        sb.append("reset auto color on outer wallpaper change, target=");
+                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5302: error: variable bitmap3 might not have been initialized
+                        bitmap = bitmap3;
+                                 ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5315: error: variable commonConfig2 might not have been initialized
+                        darkenCurWallpaperIfNeed(z3, commonConfig2, z2, !z);
+                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5343: error: variable commonConfig2 might not have been initialized
+            darkenCurWallpaperIfNeed(z3, commonConfig2, z2, !z);
+                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5791: error: variable lockscreenInfo6 might not have been initialized
+                            lockscreenInfo6.setRandomColorType(RandomColorUtil.INSTANCE.getCurrentRandomColorType(templateApiImpl.context));
+                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5796: error: variable wallpaperInfo4 might not have been initialized
+                            wallpaperInfo4.updateMagicType(templateApiImpl.getCurrentMagicType(WallpaperWhich.LockWhich.INSTANCE.getWhich()));
+                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5799: error: variable wallpaperInfo3 might not have been initialized
+                            wallpaperInfo3.updateMagicType(templateApiImpl.getCurrentMagicType(WallpaperWhich.HomeWhich.INSTANCE.getWhich()));
+                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5802: error: variable lockscreenInfo4 might not have been initialized
+                            DataUtil.INSTANCE.updateClockInfoWhenBlurOff(lockscreenInfo4);
+                                                                         ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5807: error: variable wallpaperInfo5 might not have been initialized
+                            num = Integer.valueOf(wallpaperInfo5.getMagicType());
+                                                  ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5824: error: variable fromOTA might not have been initialized
+        templateApiImpl.updateConfigForOTA(fromOTA);
+                                           ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5995: error: variable templateApiImpl might not have been initialized
+                                sharedPreferences = templateApiImpl.context.getSharedPreferences("editor_migration", 0);
+                                                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6154: error: variable templateApiImpl might not have been initialized
+                        templateApiImpl.otaMigrationInProgress = false;
+                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6156: error: variable mutex might not have been initialized
+                        mutex.unlock(null);
+                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6160: error: variable mutex might not have been initialized
+                        mutex.unlock(obj);
+                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6167: error: variable templateApiImpl might not have been initialized
+                    templateApiImpl.otaMigrationInProgress = z;
+                    ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6748: error: variable objectRef might already have been assigned
+            objectRef = new Ref.ObjectRef();
+            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6749: error: variable objectRef2 might already have been assigned
+            objectRef2 = new Ref.ObjectRef();
+            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6789: error: variable bool2 might not have been initialized
+            if (bool2 == null) {
+                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6792: error: variable lockWhich might not have been initialized
+            boolean isSupportLoop2 = companion3.isSupportLoop(lockWhich.getWhich());
+                                                              ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: variable str6 might not have been initialized
+            WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, 0, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                     ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: variable i might not have been initialized
+            WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, 0, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: variable str7 might not have been initialized
+            WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, 0, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                                                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: variable str4 might not have been initialized
+            WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, 0, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                                                            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: variable galleryContent might not have been initialized
+            WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, 0, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                                                                                                             ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6820: error: variable z8 might not have been initialized
+            if (z8) {
+                ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:7411: error: variable templateBitmapByProvider$default might not have been initialized
+        if (templateBitmapByProvider$default == null) {
+            ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2963: error: unreported exception IOException; must be caught or declared to be thrown
+                r0.close();
+                        ^
+D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:7687: error: unreported exception FileNotFoundException; must be caught or declared to be thrown
+        return BitmapUtil.INSTANCE.parcelFileDescriptorToBitmap(context.getContentResolver().openFileDescriptor(Uri.parse(str), "r"), -1, -1, android.graphics.Bitmap.Config.ARGB_8888, android.graphics.ColorSpace.get(android.graphics.ColorSpace.Named.SRGB));
+                                                                                                               ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+134 errors
+1 warning
+
+> Task :app:compileDebugJavaWithJavac FAILED
+
+[Incubating] Problems report is available at: file:///D:/code/MiuiAod/MiuiAod/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugJavaWithJavac'.
+> Compilation failed; see the compiler output below.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:7808: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+              declaredMethod.invoke(newInstance, new String[]{"Wallpaper BBQ wrapper"});
+                                                 ^
+    cast to Object for a varargs call
+    cast to Object[] for a non-varargs call and to suppress this warning
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2963: error: unreported exception IOException; must be caught or declared to be thrown
+                  r0.close();
+                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:7687: error: unreported exception FileNotFoundException; must be caught or declared to be thrown
+          return BitmapUtil.INSTANCE.parcelFileDescriptorToBitmap(context.getContentResolver().openFileDescriptor(Uri.parse(str), "r"), -1, -1, android.graphics.Bitmap.Config.ARGB_8888, android.graphics.ColorSpace.get(android.graphics.ColorSpace.Named.SRGB));
+                                                                                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:796: error: variable templateApiImpl might not have been initialized
+                              templateApiImpl.showCantApplyThirdPartyWallpaperToast();
+                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:878: error: variable templateApiImpl might not have been initialized
+                              templateApiImpl.copyVideoForLivePhotoResource(commonConfig2);
+                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1130: error: variable z6 might not have been initialized
+              Log.i("Keyguard-Editor-TemplateApiImpl", "applyTemplate: apply template from main " + z6);
+                                                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1131: error: variable i4 might not have been initialized
+              int i82 = i4;
+                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1132: error: variable z4 might not have been initialized
+              boolean z152 = z4;
+                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1133: error: variable j2 might not have been initialized
+              long j42 = j2;
+                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1134: error: variable z5 might not have been initialized
+              boolean z162 = z5;
+                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1135: error: variable str2 might not have been initialized
+              String str32 = str2;
+                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1136: error: variable i5 might not have been initialized
+              KeyguardEditorMiSightUtil.INSTANCE.templateApplyStart(str32, z152, j42, z6, z162, i5, i82);
+                                                                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1569: error: variable templateApiImpl might not have been initialized
+                          TemplateHistoryConfig historyTemplate = templateApiImpl.getHistoryTemplate(j2);
+                                                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1666: error: variable objectRef might not have been initialized
+                                                      applyEditPageTemplate$lambda$50$lambda$13 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$13(objectRef, templateApiImpl, bitmap4, positionInfo2);
+                                                                                                                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1681: error: variable objectRef might not have been initialized
+                                                              applyEditPageTemplate$lambda$50$lambda$14 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$14(objectRef, templateApiImpl, bitmap5, positionInfo3);
+                                                                                                                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1865: error: variable positionInfo might not have been initialized
+                                                                      applyEditPageTemplate$lambda$50$lambda$44 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$44(positionInfo, wallpaperInfo5, templateApiImpl3, bitmap13, commonConfig5, generateCurrentTemplateFilePath2, objectRef20);
+                                                                                                                                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1991: error: variable z16 might not have been initialized
+                                              if (z16) {
+                                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2000: error: variable templateApiImpl2 might not have been initialized
+                                                      applyEditPageTemplate$lambda$50$lambda$17 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$17(commonConfig52, objectRef102, bitmap7, templateApiImpl2, wallpaperInfo9, objectRef7, objectRef6);
+                                                                                                                                                                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2005: error: variable templateApiImpl2 might not have been initialized
+                                              final TemplateApiImpl templateApiImpl42 = templateApiImpl2;
+                                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2009: error: variable objectRef might not have been initialized
+                                              final Ref.ObjectRef objectRef122 = objectRef;
+                                                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2010: error: variable objectRef2 might not have been initialized
+                                              final Ref.ObjectRef objectRef132 = objectRef2;
+                                                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2059: error: variable str3 might not have been initialized
+                                              String str62 = str3;
+                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2091: error: variable templateApiImpl3 might not have been initialized
+                                              arrayList.add(templateApiImpl3.runAsync(new Function0() { // from class: com.miui.keyguard.editor.data.template.TemplateApiImpl$$ExternalSyntheticLambda6
+                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2095: error: variable commonConfig3 might not have been initialized
+                                                      applyEditPageTemplate$lambda$50$lambda$46 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$46(TemplateApiImpl.this, commonConfig3);
+                                                                                                                                                                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2102: error: variable commonConfig3 might not have been initialized
+                                              wallpaperInfo6 = commonConfig3.getLockscreenInfo().getWallpaperInfo();
+                                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2107: error: variable objectRef3 might not have been initialized
+                                              objectRef5 = objectRef3;
+                                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2145: error: variable z16 might not have been initialized
+                                      if (z16) {
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2154: error: variable bitmap7 might not have been initialized
+                                              applyEditPageTemplate$lambda$50$lambda$17 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$17(commonConfig522, objectRef1022, bitmap7, templateApiImpl2, wallpaperInfo9, objectRef7, objectRef6);
+                                                                                                                                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2154: error: variable templateApiImpl2 might not have been initialized
+                                              applyEditPageTemplate$lambda$50$lambda$17 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$17(commonConfig522, objectRef1022, bitmap7, templateApiImpl2, wallpaperInfo9, objectRef7, objectRef6);
+                                                                                                                                                                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2158: error: variable bitmap7 might not have been initialized
+                                      Bitmap bitmap1022 = bitmap7;
+                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2159: error: variable templateApiImpl2 might not have been initialized
+                                      final TemplateApiImpl templateApiImpl422 = templateApiImpl2;
+                                                                                 ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2163: error: variable objectRef might not have been initialized
+                                      final Ref.ObjectRef objectRef1222 = objectRef;
+                                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2164: error: variable objectRef2 might not have been initialized
+                                      final Ref.ObjectRef objectRef1322 = objectRef2;
+                                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2213: error: variable str3 might not have been initialized
+                                      String str622 = str3;
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2245: error: variable templateApiImpl3 might not have been initialized
+                                      arrayList.add(templateApiImpl3.runAsync(new Function0() { // from class: com.miui.keyguard.editor.data.template.TemplateApiImpl$$ExternalSyntheticLambda6
+                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2249: error: variable commonConfig3 might not have been initialized
+                                              applyEditPageTemplate$lambda$50$lambda$46 = TemplateApiImpl.applyEditPageTemplate$lambda$50$lambda$46(TemplateApiImpl.this, commonConfig3);
+                                                                                                                                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2256: error: variable commonConfig3 might not have been initialized
+                                      wallpaperInfo6 = commonConfig3.getLockscreenInfo().getWallpaperInfo();
+                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2261: error: variable objectRef3 might not have been initialized
+                                      objectRef5 = objectRef3;
+                                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2332: error: variable offset might not have been initialized
+                                  if (offset.length == 4) {
+                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2333: error: variable positionInfo might not have been initialized
+                                      float[] matrixArr3 = positionInfo.getMatrixArr();
+                                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2352: error: variable wallpaperChangedListener might not have been initialized
+                              if (wallpaperChangedListener != null) {
+                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2354: error: variable homeWallpaperChangedListener might not have been initialized
+                              if (homeWallpaperChangedListener != null) {
+                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2359: error: variable l might not have been initialized
+                              templateApiImpl.tryDeleteHistoryTemplateFiles(l);
+                                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2395: error: variable wallpaperChangedListener might not have been initialized
+                              if (wallpaperChangedListener != null) {
+                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2397: error: variable homeWallpaperChangedListener might not have been initialized
+                              if (homeWallpaperChangedListener != null) {
+                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2402: error: variable l might not have been initialized
+                              templateApiImpl.tryDeleteHistoryTemplateFiles(l);
+                                                                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2427: error: variable wallpaperChangedListener might not have been initialized
+                          if (wallpaperChangedListener != null) {
+                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2429: error: variable homeWallpaperChangedListener might not have been initialized
+                          if (homeWallpaperChangedListener != null) {
+                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2434: error: variable l might not have been initialized
+                          templateApiImpl.tryDeleteHistoryTemplateFiles(l);
+                                                                        ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2443: error: variable j2 might not have been initialized
+                  if (TemplateSource.INSTANCE.isFromCurrentTemplate(j2)) {
+                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2445: error: variable templateApiImpl might not have been initialized
+                      Context context22 = templateApiImpl.context;
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2446: error: variable commonConfig2 might not have been initialized
+                      WallpaperInfo wallpaperInfo722 = commonConfig2.getLockscreenInfo().getWallpaperInfo();
+                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2454: error: variable isThirdPartyWallpaper might not have been initialized
+                      Log.i("Keyguard-Editor-TemplateApiImpl", "applyTemplate: isThirdPartyWallpaper=" + isThirdPartyWallpaper);
+                                                                                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2470: error: variable wallpaperChangedListener might not have been initialized
+                      if (wallpaperChangedListener != null) {
+                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2472: error: variable homeWallpaperChangedListener might not have been initialized
+                      if (homeWallpaperChangedListener != null) {
+                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2477: error: variable l might not have been initialized
+                      templateApiImpl.tryDeleteHistoryTemplateFiles(l);
+                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2482: error: variable mutex might not have been initialized
+                      mutex.unlock(null);
+                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2486: error: variable templateApiImpl might not have been initialized
+                  templateApiImpl.makeCurrentTemplateToHistory(j2);
+                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2490: error: variable commonConfig2 might not have been initialized
+                  WallpaperInfo wallpaperInfo7222 = commonConfig2.getLockscreenInfo().getWallpaperInfo();
+                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2498: error: variable isThirdPartyWallpaper might not have been initialized
+                  Log.i("Keyguard-Editor-TemplateApiImpl", "applyTemplate: isThirdPartyWallpaper=" + isThirdPartyWallpaper);
+                                                                                                     ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2514: error: variable wallpaperChangedListener might not have been initialized
+                  if (wallpaperChangedListener != null) {
+                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2516: error: variable homeWallpaperChangedListener might not have been initialized
+                  if (homeWallpaperChangedListener != null) {
+                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2521: error: variable l might not have been initialized
+                  templateApiImpl.tryDeleteHistoryTemplateFiles(l);
+                                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2526: error: variable mutex might not have been initialized
+                  mutex.unlock(null);
+                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2544: error: variable mutex might not have been initialized
+                  mutex.unlock(null);
+                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:3138: error: variable templateApiImpl might not have been initialized
+                      templateApiImpl.updateCurrentTemplate(currentTemplateConfigInternal$default, "clearInvalidWallpaper", false, false);
+                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:3146: error: variable templateApiImpl might not have been initialized
+                  FileUtil.delete(templateApiImpl.filePathGenerator.generateCurrentTemplateFilePath(TemplateFilePathGenerator.TemplateFileType.CROP_SUBJECT));
+                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4208: error: variable wallpaperInfo might not have been initialized
+                                          wallpaperInfo.setOriginResourcePath(copyFile$default);
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4258: error: variable objectRef2 might not have been initialized
+                              objectRef3 = objectRef2;
+                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4262: error: variable valueOf might not have been initialized
+                              sb2.append(valueOf);
+                                         ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4334: error: variable i3 might not have been initialized
+                                  if (i3 == 3) {
+                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4391: error: variable i3 might not have been initialized
+                              if (i3 == 3) {
+                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4432: error: variable objectRef2 might not have been initialized
+                          objectRef3 = objectRef2;
+                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4436: error: variable valueOf might not have been initialized
+                          sb22.append(valueOf);
+                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4508: error: variable i3 might not have been initialized
+                          if (i3 == 3) {
+                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4546: error: variable objectRef2 might not have been initialized
+                      objectRef3 = objectRef2;
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4550: error: variable valueOf might not have been initialized
+                      sb222.append(valueOf);
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4622: error: variable i3 might not have been initialized
+                      if (i3 == 3) {
+                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4667: error: variable objectRef2 might not have been initialized
+              objectRef3 = objectRef2;
+                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4671: error: variable valueOf might not have been initialized
+              sb2222.append(valueOf);
+                            ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4743: error: variable i3 might not have been initialized
+              if (i3 == 3) {
+                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5148: error: variable z9 might not have been initialized
+                                                          z8 = z9;
+                                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5163: error: variable templateApiImpl might not have been initialized
+                                                      templateApiImpl.updateCurrentTemplate(commonConfig3, "diff home in common", false, false);
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5166: error: variable templateApiImpl might not have been initialized
+                                                      templateApiImpl.updateOuterWallpaperInfo(commonConfig3, wallpaperTypeInfo, str2);
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5171: error: variable templateApiImpl might not have been initialized
+                                                      templateApiImpl.updateCurrentTemplateWallpaper(wallpaperInfo12, z2);
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5178: error: variable templateApiImpl might not have been initialized
+                                                      templateApiImpl.updateCurrentTemplateWallpaper(wallpaperInfo13, z2);
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5190: error: variable templateApiImpl might not have been initialized
+                                                      templateApiImpl.updateCurrentTemplateWallpaper(wallpaperInfo14, z2);
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5209: error: variable lockWallpaper4 might not have been initialized
+                                          if (lockWallpaper4 != null) {
+                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5211: error: variable z8 might not have been initialized
+                                          if (z8) {
+                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5221: error: variable commonConfig3 might not have been initialized
+                                          WallpaperInfo wallpaperInfo122 = commonConfig3.getHomeInfo().getWallpaperInfo();
+                                                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5223: error: variable templateApiImpl might not have been initialized
+                                          templateApiImpl.updateCurrentTemplateWallpaper(wallpaperInfo122, z2);
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5245: error: variable lockWallpaper4 might not have been initialized
+                                  if (lockWallpaper4 != null) {
+                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5247: error: variable z8 might not have been initialized
+                                  if (z8) {
+                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5257: error: variable commonConfig3 might not have been initialized
+                                  WallpaperInfo wallpaperInfo1222 = commonConfig3.getHomeInfo().getWallpaperInfo();
+                                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5259: error: variable templateApiImpl might not have been initialized
+                                  templateApiImpl.updateCurrentTemplateWallpaper(wallpaperInfo1222, z2);
+                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5295: error: variable sb might not have been initialized
+                          sb.append("reset auto color on outer wallpaper change, target=");
+                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5302: error: variable bitmap3 might not have been initialized
+                          bitmap = bitmap3;
+                                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5315: error: variable commonConfig2 might not have been initialized
+                          darkenCurWallpaperIfNeed(z3, commonConfig2, z2, !z);
+                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5343: error: variable commonConfig2 might not have been initialized
+              darkenCurWallpaperIfNeed(z3, commonConfig2, z2, !z);
+                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5791: error: variable lockscreenInfo6 might not have been initialized
+                              lockscreenInfo6.setRandomColorType(RandomColorUtil.INSTANCE.getCurrentRandomColorType(templateApiImpl.context));
+                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5796: error: variable wallpaperInfo4 might not have been initialized
+                              wallpaperInfo4.updateMagicType(templateApiImpl.getCurrentMagicType(WallpaperWhich.LockWhich.INSTANCE.getWhich()));
+                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5799: error: variable wallpaperInfo3 might not have been initialized
+                              wallpaperInfo3.updateMagicType(templateApiImpl.getCurrentMagicType(WallpaperWhich.HomeWhich.INSTANCE.getWhich()));
+                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5802: error: variable lockscreenInfo4 might not have been initialized
+                              DataUtil.INSTANCE.updateClockInfoWhenBlurOff(lockscreenInfo4);
+                                                                           ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5807: error: variable wallpaperInfo5 might not have been initialized
+                              num = Integer.valueOf(wallpaperInfo5.getMagicType());
+                                                    ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5824: error: variable fromOTA might not have been initialized
+          templateApiImpl.updateConfigForOTA(fromOTA);
+                                             ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5995: error: variable templateApiImpl might not have been initialized
+                                  sharedPreferences = templateApiImpl.context.getSharedPreferences("editor_migration", 0);
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6154: error: variable templateApiImpl might not have been initialized
+                          templateApiImpl.otaMigrationInProgress = false;
+                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6156: error: variable mutex might not have been initialized
+                          mutex.unlock(null);
+                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6160: error: variable mutex might not have been initialized
+                          mutex.unlock(obj);
+                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6167: error: variable templateApiImpl might not have been initialized
+                      templateApiImpl.otaMigrationInProgress = z;
+                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6789: error: variable bool2 might not have been initialized
+              if (bool2 == null) {
+                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6792: error: variable lockWhich might not have been initialized
+              boolean isSupportLoop2 = companion3.isSupportLoop(lockWhich.getWhich());
+                                                                ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: variable str6 might not have been initialized
+              WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, 0, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                       ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: variable i might not have been initialized
+              WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, 0, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: variable str7 might not have been initialized
+              WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, 0, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                                                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: variable str4 might not have been initialized
+              WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, 0, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6803: error: variable galleryContent might not have been initialized
+              WallpaperInfo wallpaperInfo262 = new WallpaperInfo(null, str6, null, null, null, i, str7, null, str4, str3, false, sensorWallpaperPrams3, false, galleryContent, false, null, isSupportLoop2, false, null, null, null, null, null, 0, false, 0, 0, wallpaperInfo252 == null ? wallpaperInfo252.getExtraInfo() : null, false, Boolean.valueOf(z112));
+                                                                                                                                                               ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6820: error: variable z8 might not have been initialized
+              if (z8) {
+                  ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:7411: error: variable templateBitmapByProvider$default might not have been initialized
+          if (templateBitmapByProvider$default == null) {
+              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1152: error: missing return statement
+      }
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2579: error: missing return statement
+      }
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6183: error: missing return statement
+      }
+      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:7413: error: missing return statement
+      }
+      ^
+  Note: Recompile with -Xlint:deprecation for details.
+  Note: Recompile with -Xlint:unchecked for details.
+  Note: Some input files use or override a deprecated API.
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2547: error: unreachable statement
+              long currentTimeMillis22 = System.currentTimeMillis();
+                   ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5320: error: unreachable statement
+                          Log.e("Keyguard-Editor-TemplateApiImpl", "currentTemplate: " + e, e);
+                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:5323: error: unreachable statement
+                      sb = new StringBuilder();
+                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6163: error: unreachable statement
+                      if (!sharedPreferences.getBoolean("os4_history_clock_migrated", false)) {
+                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1826: error: variable wallpaperInfo5 might already have been assigned
+                                                          wallpaperInfo5 = wallpaperInfo5;
+                                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1869: error: variable wallpaperInfo5 might already have been assigned
+                                                              wallpaperInfo5 = wallpaperInfo5;
+                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1870: error: variable templateApiImpl3 might already have been assigned
+                                                              templateApiImpl3 = templateApiImpl3;
+                                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:1963: error: variable templateApiImpl might already have been assigned
+                                                      templateApiImpl = templateApiImpl5;
+                                                      ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:2011: error: variable wallpaperInfo5 might already have been assigned
+                                              wallpaperInfo5 = wallpaperInfo9;
+                                              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:4156: error: variable objectRef9 might already have been assigned
+                                          objectRef9 = objectRef14;
+                                          ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6748: error: variable objectRef might already have been assigned
+              objectRef = new Ref.ObjectRef();
+              ^
+  D:\code\MiuiAod\MiuiAod\app\src\main\java\com\miui\keyguard\editor\data\template\TemplateApiImpl.java:6749: error: variable objectRef2 might already have been assigned
+              objectRef2 = new Ref.ObjectRef();
+              ^
+  Note: Some input files use unchecked or unsafe operations.
+  134 errors
+  1 warning
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 3s
+15 actionable tasks: 1 executed, 14 up-to-date

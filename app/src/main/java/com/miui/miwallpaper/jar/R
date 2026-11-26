@@ -1,0 +1,164 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.miui.miwallpaper.jar;
+
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+import java.nio.IntBuffer;
+import java.nio.LongBuffer;
+import java.nio.ShortBuffer;
+
+public final class R {
+
+    public static final class anim {
+    }
+
+    public static final class animator {
+    }
+
+    public static final class attr {
+    }
+
+    public static final class bool {
+    }
+
+    public static final class color {
+    }
+
+    public static final class dimen {
+    }
+
+    public static final class drawable {
+    }
+
+    public static final class id {
+    }
+
+    public static final class integer {
+    }
+
+    public static final class interpolator {
+    }
+
+    public static final class layout {
+    }
+
+    public static final class string {
+    }
+
+    public static final class style {
+    }
+
+    public static final class styleable {
+        public static final int[] ActionBar = new int[]{0x1010002, 16842964, 0x1010120, 16843049, 0x1010140, 0x1010155, 0x10101E1, 16843454, 16843471, 16843472, 16843473, 16843474, 16843512, 16843513, 16843545, 16843549, 16843565, 16843658, 16843659, 2130968595, 2130968605, 2130968632, 2130968766, 2130968777, 2130968778, 2130969176, 2130969177, 2130969178, 2130969179, 2130969180, 2130969181, 2130969224, 2130969228, 2130969291, 2130969292, 2130969349, 2130969398, 2130969399, 2130969401, 2130969424, 2130969583, 2130969592, 2130969607, 2130969608, 2130969638, 2130969668, 2130969704, 2130969860, 2130969892, 2130969893, 2130969958, 2130969960, 2130970130, 2130970138, 2130970139, 2130970243, 2130970330, 2130970331, 2130970378, 2130970480, 2130970612, 2130970616, 2130970662, 2130970820, 2130970822, 2130970824, 2130970838, 2130970887};
+        public static final int[] ActionBarLayout = new int[]{16842931};
+        public static final int[] ActionMenuItemView = new int[]{16843071, 2130969742};
+        public static final int[] ActionMenuView = new int[0];
+        public static final int[] ActionMode = new int[]{16842964, 0x1010140, 0x1010155, 16843512, 16843513, 16843659, 2130968670, 2130968766, 2130968777, 2130969049, 2130969401, 2130969583, 2130969960, 2130970616, 2130970838};
+        public static final int[] ActivityChooserView = new int[]{2130969396, 2130969678};
+        public static final int[] AlertDialog = new int[]{16842994, 2130968871, 2130968881, 2130969615, 2130969749, 2130969841, 2130969842, 2130970124, 2130970333, 2130970486, 2130970501};
+        public static final int[] AnimatedStateListDrawableCompat = new int[]{0x101011C, 16843156, 16843157, 16843158, 16843532, 16843533};
+        public static final int[] AnimatedStateListDrawableItem = new int[]{0x10100D0, 0x1010199};
+        public static final int[] AnimatedStateListDrawableTransition = new int[]{0x1010199, 16843849, 16843850, 16843851};
+        public static final int[] AppCompatEmojiHelper = new int[0];
+        public static final int[] AppCompatImageView = new int[]{0x1010119, 2130970558, 2130970815, 2130970817};
+        public static final int[] AppCompatSeekBar = new int[]{16843074, 2130970808, 2130970809, 2130970810};
+        public static final int[] AppCompatTextHelper = new int[]{16842804, 16843117, 16843118, 16843119, 0x1010170, 16843666, 16843667};
+        public static final int[] AppCompatTextView = new int[]{16842804, 2130968759, 2130968760, 2130968761, 2130968762, 2130968763, 2130969316, 2130969317, 2130969318, 2130969319, 2130969321, 2130969322, 2130969323, 2130969324, 2130969353, 2130969467, 2130969523, 2130969537, 2130969747, 2130969833, 2130970695, 2130970769};
+        public static final int[] AppCompatTheme = styleable.$d2j$hex$3ba7b271$decode_I("57000101ae0001010f00047f1b00047f2500047f3300047f3600047f3c00047f4100047f4400047f4800047f4900047f5100047f5200047f5300047f5c00047f5d00047f5f00047f6200047f6300047f6400047f6600047f6700047f6800047f6a00047f6b00047f6c00047f6e00047f6f00047f7000047f7100047f7300047f7400047f7500047f8700047f8c00047f8d00047f8e00047f8f00047fb200047ffb00047f1c01047f1e01047f1f01047f2001047f2201047f3501047f3601047f7f01047f8d01047fe901047fea01047feb01047ff001047ff101047ff201047ff401047f1702047f1902047f3402047f6802047faf02047fbb02047fc002047fce02047fd602047ff102047ff402047ff902047ffa02047f0203047f0704047f3404047fed04047fee04047fef04047ff004047ff504047ff704047ff804047ff904047ffa04047ffb04047ffc04047ffd04047ffe04047f6106047f6406047f6506047f8106047f8806047ff406047ffa06047ffb06047ffc06047f3c07047f4607047f4c07047f4d07047fa707047fab07047f0808047f5e08047f6008047f6108047f6208047f6408047f6508047f6608047f6708047f7508047f8208047fdb08047fdc08047fde08047fdf08047f2909047f3d09047f3f09047f4009047f4709047f4809047f4909047f4a09047f5209047f5309047f5409047f");
+        public static final int[] ButtonBarLayout = new int[]{2130968723};
+        public static final int[] Capability = new int[]{2130970350, 2130970465};
+        public static final int[] CheckedTextView = new int[]{0x1010108, 2130968940, 2130968941, 2130968942};
+        public static final int[] ColorStateListItem = new int[]{16843173, 16843551, 16844359, 2130968724, 2130969734};
+        public static final int[] CompoundButton = new int[]{0x1010107, 2130968868, 2130968887, 2130968888};
+        public static final int[] DrawerArrowToggle = new int[]{2130968745, 2130968749, 2130968803, 2130969064, 2130969320, 2130969558, 2130970532, 2130970789};
+        public static final int[] FontFamily = new int[]{2130969529, 2130969530, 2130969531, 2130969532, 2130969533, 2130969534, 2130969535};
+        public static final int[] FontFamilyFont = new int[]{16844082, 16844083, 16844095, 16844143, 16844144, 2130969522, 2130969536, 2130969537, 2130969538, 2130970894};
+        public static final int[] Fragment = new int[]{0x1010003, 0x10100D0, 0x10100D1};
+        public static final int[] FragmentContainerView = new int[]{0x1010003, 0x10100D1};
+        public static final int[] GradientColor = new int[]{16843165, 16843166, 0x10101A1, 16843170, 16843171, 16843172, 0x1010201, 16843275, 0x1010510, 0x1010511, 16844050, 16844051};
+        public static final int[] GradientColorItem = new int[]{16843173, 16844052};
+        public static final int[] LinearLayoutCompat = new int[]{16842927, 16842948, 16843046, 16843047, 16843048, 2130969292, 2130969297, 2130969957, 2130970475};
+        public static final int[] LinearLayoutCompat_Layout = new int[]{16842931, 16842996, 16842997, 0x1010181};
+        public static final int[] ListPopupWindow = new int[]{16843436, 16843437};
+        public static final int[] MenuGroup = new int[]{0x101000E, 0x10100D0, 16843156, 16843230, 16843231, 0x10101E0};
+        public static final int[] MenuItem = new int[]{0x1010002, 0x101000E, 0x10100D0, 0x1010106, 16843156, 16843230, 16843231, 0x10101E1, 16843234, 16843235, 16843236, 16843237, 16843375, 2130968666, 2130968694, 2130968704, 2130968726, 2130969173, 2130969647, 2130969648, 2130970166, 2130970469, 2130970849};
+        public static final int[] MenuView = new int[]{16842926, 16843052, 16843053, 16843054, 16843055, 0x1010130, 0x1010131, 2130970312, 2130970606};
+        public static final int[] PopupWindow = new int[]{16842836, 16843126, 16843465, 2130969664, 2130970192, 2130970244, 2130970245};
+        public static final int[] PopupWindowBackgroundState = new int[]{2130970573};
+        public static final int[] RecycleListView = new int[]{2130970195, 2130970206};
+        public static final int[] SearchView = new int[]{16842804, 16842970, 0x101011F, 16843087, 0x1010150, 16843269, 0x1010220, 16843364, 2130968732, 2130968733, 2130968758, 2130968765, 2130968779, 2130969041, 2130969151, 2130969243, 2130969560, 2130969581, 2130969591, 2130969649, 2130969749, 2130970348, 2130970349, 2130970425, 2130970426, 2130970427, 2130970470, 2130970471, 2130970482, 2130970611, 2130970620, 2130970906, 2130970928};
+        public static final int[] Spinner = new int[]{16842930, 16843126, 16843131, 16843362, 2130969284, 2130969330, 2130969331, 2130970243, 2130970538};
+        public static final int[] StateListDrawable = new int[]{0x101011C, 16843156, 16843157, 16843158, 16843532, 16843533};
+        public static final int[] StateListDrawableItem = new int[]{0x1010199};
+        public static final int[] SwitchCompat = new int[]{16843044, 16843045, 16843074, 2130970484, 2130970549, 2130970628, 2130970629, 2130970633, 2130970800, 2130970801, 2130970802, 2130970864, 2130970876, 2130970877};
+        public static final int[] TextAppearance = new int[]{16842901, 16842902, 16842903, 16842904, 16842906, 16842907, 0x1010161, 16843106, 16843107, 16843108, 16843692, 16844165, 2130969523, 2130969537, 2130970695, 2130970769};
+        public static final int[] Toolbar = new int[]{16842927, 0x1010140, 2130968869, 2130969050, 2130969051, 2130969176, 2130969177, 2130969178, 2130969179, 2130969180, 2130969181, 2130969860, 2130969862, 2130969943, 2130969962, 2130970127, 2130970128, 2130970243, 2130970612, 2130970614, 2130970615, 2130970820, 2130970827, 2130970828, 2130970829, 2130970830, 2130970831, 2130970832, 2130970835, 2130970836};
+        public static final int[] View = new int[]{0x1010000, 16842970, 2130970197, 2130970203, 2130970788};
+        public static final int[] ViewBackgroundHelper = new int[]{16842964, 2130968779, 2130968780};
+        public static final int[] ViewStubCompat = new int[]{0x10100D0, 16842994, 16842995};
+
+        private static long[] $d2j$hex$3ba7b271$decode_J(String src) {
+            byte[] d = styleable.$d2j$hex$3ba7b271$decode_B(src);
+            ByteBuffer b2 = ByteBuffer.wrap(d);
+            b2.order(ByteOrder.LITTLE_ENDIAN);
+            LongBuffer s = b2.asLongBuffer();
+            long[] data2 = new long[d.length / 8];
+            s.get(data2);
+            return data2;
+        }
+
+        private static int[] $d2j$hex$3ba7b271$decode_I(String src) {
+            byte[] d = styleable.$d2j$hex$3ba7b271$decode_B(src);
+            ByteBuffer b2 = ByteBuffer.wrap(d);
+            b2.order(ByteOrder.LITTLE_ENDIAN);
+            IntBuffer s = b2.asIntBuffer();
+            int[] data2 = new int[d.length / 4];
+            s.get(data2);
+            return data2;
+        }
+
+        private static short[] $d2j$hex$3ba7b271$decode_S(String src) {
+            byte[] d = styleable.$d2j$hex$3ba7b271$decode_B(src);
+            ByteBuffer b2 = ByteBuffer.wrap(d);
+            b2.order(ByteOrder.LITTLE_ENDIAN);
+            ShortBuffer s = b2.asShortBuffer();
+            short[] data2 = new short[d.length / 2];
+            s.get(data2);
+            return data2;
+        }
+
+        private static byte[] $d2j$hex$3ba7b271$decode_B(String src) {
+            char[] d = src.toCharArray();
+            byte[] ret = new byte[src.length() / 2];
+            for (int i = 0; i < ret.length; ++i) {
+                int ll;
+                int hh;
+                char h = d[2 * i];
+                char l = d[2 * i + 1];
+                if (h >= '0' && h <= '9') {
+                    hh = h - 48;
+                } else if (h >= 'a' && h <= 'f') {
+                    hh = h - 97 + 10;
+                } else if (h >= 'A' && h <= 'F') {
+                    hh = h - 65 + 10;
+                } else {
+                    throw new RuntimeException();
+                }
+                if (l >= '0' && l <= '9') {
+                    ll = l - 48;
+                } else if (l >= 'a' && l <= 'f') {
+                    ll = l - 97 + 10;
+                } else if (l >= 'A' && l <= 'F') {
+                    ll = l - 65 + 10;
+                } else {
+                    throw new RuntimeException();
+                }
+                ret[i] = (byte)(hh << 4 | ll);
+            }
+            return ret;
+        }
+    }
+}
+
