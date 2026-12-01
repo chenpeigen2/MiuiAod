@@ -840,3 +840,73 @@ Debug 不分片压缩是为了让 `--resource-ids` 与悬挂引用校验跑在�
 * 下一批建议：`BaseTemplateView` 家族、`TemplateApiImpl`、`AllInOneTemplateView`、
   `ShortcutRepositoryImpl`、`MiuiClockController`（这些类的 Kotlin
   `copy()`/协程状态机需要按字节码整体重建）。
+
+---
+
+## 第十六轮：源码化推进到 99.3%（中间态），工具链定型
+
+### 本轮结论
+
+* 把剩余 149 个类批量装入工程并逐类修复，源码化一度达到 **1503 / 1514
+  （99.3%）**；由于剩余的是 Kotlin 协程状态机与 data class `copy()` 的
+  结构级损坏，最终交付仍以 **1365 / 1514（90.2%）** 的已验证绿色状态为准
+  （提交 `3d47b47`）。
+* 本轮的主要成果是**一整套可复用的修复工具链**（见下），下一次推进可以直接
+  使用，不必重新摸索。
+
+### 新增工具（`_depwork/`）
+
+| 工具 | 作用 |
+| --- | --- |
+| `fullcompile.py` | 独立 javac 全量编译（`-Xmaxerrs 100000`）。Gradle 的 javac 遇到语法错会提前停止，只报前若干条错误，无法作为修复依据；这个脚本给出**完整**错误清单。 |
+| `pipeline.py` / `fix_all.py` | 一键流水线：候选树修复 -> 安装候选 -> 工程内修复 -> 编译。 |
+| `install_cands.py` | 安装候选源码（`_depwork/rem15/jadx_work` 优先，`_depwork/rem15/jadx` 补齐 `Outer$Inner` 文件），绿色快照已有的文件不动。 |
+| `install_nested.py` | 补齐源码引用到的 `Outer$Inner` 文件：外层类一旦源码化，其内部类也必须源码化，否则 javac 会报 "bad class file"。 |
+| `rollback_candidates.py` / `rollback_with_jar.py` | 把无法修复的候选类回退到 jar；回退时把 class 文件补回 `classes.jar`（trim 已经把它们移除了）。 |
+| `inc_compile.py` | 单文件增量编译（4 秒 vs 40 秒），用于快速定位单类错误。 |
+| `repair_all.py` | 逐类修复循环（用 fullcompile 判定，避免增量编译掩盖依赖错误）。 |
+| `test_scripts.py` / `test_cum.py` | 验证每个修复脚本无回归 —— 有几个脚本单独有效、组合却会互相破坏。 |
+| `fix_rn.py` / `find_rn.py` | 处理 jadx 未解析的 `rNN` 局部变量（先剥离注释与字符串，避免误报）。 |
+| `fix_jadx_vars.py` | 声明 `th` / `e` / `this$0` / `objectRef` 等 jadx 辅助变量。 |
+| `fix_catch_param.py` / `fix_self_assign.py` | 处理 `catch (Throwable th2) { th2 = th2; ... }` 这类重命名残留。 |
+| `fix_object_calls.py` | 把 jadx 错渲染成静态形式的 Kotlin `object` 成员调用改回实例调用。 |
+| `fix_static_this.py` / `fix_this0_use.py` / `fix_qualified_this0.py` / `fix_this0_final.py` | 处理 `Outer.this` / `this.this$0` / `Outer$Inner.this$0` 的作用域问题（85 处 `this$0` 一次清零）。 |
+| `fix_inner_this_call.py` | 处理 jadx 把内部类的实例方法写成静态方法导致的调用不匹配。 |
+| `promote_static_helpers.py` | 把 jadx 抽成 static 的内部类 lambda 还原为实例方法并改写调用点。 |
+| `fix_default_bridge.py` / `fix_default_bridges.py` | 内联 Kotlin 的 `$default` 桥接调用（本轮内联 281 处）。 |
+| `fix_default_impls.py` / `fix_default_impls_all.py` | 内联 Kotlin 的 `DefaultImpls` 调用。 |
+| `fix_copy_call.py` / `fix_copy_calls.py` | 把 data class 的 `copy((mask & n) != 0 ? a : b, ...)` 展开成真实参数。 |
+| `fix_switch_map.py` | 从 `<unrepresentable>` 恢复 Kotlin 的 `when` 枚举 switch map。 |
+| `fix_gl_classes.py` | 修复 jadx 把类声明拆成两行（`public class X` + `ram extends Y {`）的四类形态。 |
+| `fix_package_order.py` | 把 `package` 语句移到 `import` 之前（jadx 偶尔把第一个 import 放在 package 之上）。 |
+| `fix_r_class.py` | 修复 `com.miui.keyguard.editor.R$string` 这类二进制名引用（Java 只能用 `R.string`）。 |
+| `fix_ambiguous.py` | 解决 `android.os.Build` 与 `miui.os.Build` 的重名导入。 |
+| `fix_private_access.py` | 放宽 data class 合成 `copy()` 展开后需要访问的字段可见性。 |
+| `fix_boxed_call.py` | 为 `map.get(k).intValue()` 这类装箱调用补 `(Integer)` 转换（一次消掉 117 个错误）。 |
+| `fix_inner_classes.py` | 修复 `Outer$Inner` 独立文件里的 `Outer.this`、`super.interfaceMethod()`、`Job.DefaultImpls.cancel` 等。 |
+| `gen_android_r.py` | 生成 `android.R` 桩（源码里的 `R` 类引用 `android.R.attr.*`，SDK 的 `android.jar` 没有 `R`）。 |
+
+### 关键经验
+
+1. **javac 会在第一个语法错误后停止归因**。判断真实错误量必须用独立 javac +
+   `-Xmaxerrs 100000`，否则会误以为"只剩几个错误"。
+2. **外层类源码化后，它的内部类也必须源码化**。jar 里残留的 `Outer$Inner.class`
+   会让 javac 报 "bad class file"，并把外层类的引用判为缺失。
+3. **`trim_classes_jar.py` 必须在回退之后跑**，否则被回退的类会从 jar 里消失。
+4. **增量编译会掩盖依赖错误**：单文件编译通过，不代表全工程通过。判定一律用
+   `fullcompile.py` 或 Gradle。
+5. **修复脚本之间会互相破坏**。`fix_sneaky_throws` 单独能把 967 降到 386，
+   和别的脚本组合却会升到 969 —— 用 `test_cum.py` 逐个验证累积效果。
+6. **Vineflower 适合重建结构（无 `rNN`、无 catch 损坏），但它会丢掉 Kotlin 的
+   lambda 方法**，只输出独立的 `$$ExternalSyntheticLambda` 类，与 jadx 的父类
+   不兼容。CFR 的输出语法更差。**jadx + 字节码对照**仍然是主力。
+
+### 交付状态
+
+* 提交 `3d47b47`：1365 / 1514（90.2%），`assembleDebug` / `assembleRelease` /
+  `checkDebugDuplicateClasses` 全部通过。
+* `verify_apk.py` → `RESULT OK`（missing 33 / extra 61 全为 synthetic，0 real）；
+  `compare_res_xml.py` / `compare_res_binary.py` → `RESULT OK`；
+  `apkcheck.py` → `class_defs 22702 / distinct 22702 / dups 0`。
+* 剩余 149 个类（约 10%）的源码化需要逐个按字节码重建 Kotlin 协程状态机、
+  data class 的 `copy()` 与 `when` 表达式，工具链已经就绪，可直接继续。
